@@ -1,10 +1,10 @@
 {
   "rom_id": "lineageos",
   "branch": "lineage-24.0",
-  "generated_at": "2026-12-02T19:59:14.335860+00:00",
-  "since_date": "2026-09-03",
+  "generated_at": "2026-12-03T23:39:13.602979+00:00",
+  "since_date": "2026-09-04",
   "total_projects": 180,
-  "total_commits": 1786,
+  "total_commits": 1788,
   "projects": [
     {
       "name": "LineageOS/android_frameworks_base",
@@ -13,6 +13,22 @@
       "remote": "github",
       "commit_count": 100,
       "commits": [
+        {
+          "sha": "a50a09ec",
+          "message": "Avoid caching empty audio product strategies",
+          "author": "Oscar Azucena",
+          "date": "Thu Dec 3 13:40:43 2026 +0100",
+          "timestamp": 1796301643,
+          "url": "https://github.com/LineageOS/android_frameworks_base/commit/a50a09ec"
+        },
+        {
+          "sha": "c8462f3f",
+          "message": "Revert \"fix audio product strategies cache preventing retry on failure\"",
+          "author": "Matsvei Niaverau",
+          "date": "Thu Dec 3 13:36:45 2026 +0100",
+          "timestamp": 1796301405,
+          "url": "https://github.com/LineageOS/android_frameworks_base/commit/c8462f3f"
+        },
         {
           "sha": "d544295f",
           "message": "Disallow static shared library with different declaring package name",
@@ -796,22 +812,6 @@
           "date": "Mon Oct 5 13:45:47 2026 -0400",
           "timestamp": 1791222347,
           "url": "https://github.com/LineageOS/android_frameworks_base/commit/8f075c8a"
-        },
-        {
-          "sha": "6ac55d2d",
-          "message": "Fix security vulnerabilities in PduParser.java",
-          "author": "Aishwarya Mallampati",
-          "date": "Mon Oct 5 13:45:38 2026 -0400",
-          "timestamp": 1791222338,
-          "url": "https://github.com/LineageOS/android_frameworks_base/commit/6ac55d2d"
-        },
-        {
-          "sha": "0599b140",
-          "message": "CharacterPickerDialog: Use DeviceDefault dialog style",
-          "author": "Nicholas Lim",
-          "date": "Mon Oct 5 18:28:56 2026 +0200",
-          "timestamp": 1791217736,
-          "url": "https://github.com/LineageOS/android_frameworks_base/commit/0599b140"
         }
       ]
     },
@@ -1632,6 +1632,38 @@
       "commit_count": 100,
       "commits": [
         {
+          "sha": "e1df374",
+          "message": "Red headed step-child SoC finally lives",
+          "author": "Nolen Johnson",
+          "date": "Thu Dec 3 15:11:32 2026 +0000",
+          "timestamp": 1796310692,
+          "url": "https://github.com/LineageOS/hudson/commit/e1df374"
+        },
+        {
+          "sha": "ed1813c",
+          "message": "The dead rise, more alive than ever",
+          "author": "Nolen Johnson",
+          "date": "Thu Dec 3 14:36:01 2026 +0000",
+          "timestamp": 1796308561,
+          "url": "https://github.com/LineageOS/hudson/commit/ed1813c"
+        },
+        {
+          "sha": "df969a6",
+          "message": "oppen'ing the door to other AMLogic",
+          "author": "Nolen Johnson",
+          "date": "Thu Dec 3 06:40:17 2026 +0000",
+          "timestamp": 1796280017,
+          "url": "https://github.com/LineageOS/hudson/commit/df969a6"
+        },
+        {
+          "sha": "d1b86f4",
+          "message": "Regenerate device dependency mappings",
+          "author": "LineageOS Infra",
+          "date": "Wed Dec 2 23:30:49 2026 +0000",
+          "timestamp": 1796254249,
+          "url": "https://github.com/LineageOS/hudson/commit/d1b86f4"
+        },
+        {
           "sha": "4212f9a",
           "message": "Regenerate device dependency mappings",
           "author": "LineageOS Infra",
@@ -2398,38 +2430,6 @@
           "date": "Sun Sep 13 22:28:56 2026 +0000",
           "timestamp": 1789338536,
           "url": "https://github.com/LineageOS/hudson/commit/3e5003a"
-        },
-        {
-          "sha": "8eb2582",
-          "message": "Don’t rest on your laurels.",
-          "author": "Skyblueborb",
-          "date": "Sun Sep 13 17:48:51 2026 +0000",
-          "timestamp": 1789321731,
-          "url": "https://github.com/LineageOS/hudson/commit/8eb2582"
-        },
-        {
-          "sha": "fa69411",
-          "message": "Regenerate device dependency mappings",
-          "author": "LineageOS Infra",
-          "date": "Sat Sep 12 23:30:56 2026 +0000",
-          "timestamp": 1789255856,
-          "url": "https://github.com/LineageOS/hudson/commit/fa69411"
-        },
-        {
-          "sha": "99bdc8e",
-          "message": "Regenerate device dependency mappings",
-          "author": "LineageOS Infra",
-          "date": "Fri Sep 11 23:31:04 2026 +0000",
-          "timestamp": 1789169464,
-          "url": "https://github.com/LineageOS/hudson/commit/99bdc8e"
-        },
-        {
-          "sha": "808755a",
-          "message": "Regenerate device dependency mappings",
-          "author": "LineageOS Infra",
-          "date": "Thu Sep 10 23:30:53 2026 +0000",
-          "timestamp": 1789083053,
-          "url": "https://github.com/LineageOS/hudson/commit/808755a"
         }
       ]
     },
@@ -2440,6 +2440,46 @@
       "remote": "github",
       "commit_count": 100,
       "commits": [
+        {
+          "sha": "0c585d8",
+          "message": "devices: g12*/sm1: Uprev kernel to 5.15",
+          "author": "Nolen Johnson",
+          "date": "Thu Dec 3 15:10:21 2026 -0500",
+          "timestamp": 1796328621,
+          "url": "https://github.com/LineageOS/lineage_wiki/commit/0c585d8"
+        },
+        {
+          "sha": "166cd1c",
+          "message": "devices: radxa02pro: Correct Tuan's name spelling",
+          "author": "Nolen Johnson",
+          "date": "Thu Dec 3 10:27:08 2026 -0500",
+          "timestamp": 1796311628,
+          "url": "https://github.com/LineageOS/lineage_wiki/commit/166cd1c"
+        },
+        {
+          "sha": "d84fd8c",
+          "message": "devices: Import Radxa Zero 2 Pro (G12B) | 24.0",
+          "author": "Nolen Johnson",
+          "date": "Thu Dec 3 15:11:22 2026 +0000",
+          "timestamp": 1796310682,
+          "url": "https://github.com/LineageOS/lineage_wiki/commit/d84fd8c"
+        },
+        {
+          "sha": "76a15b5",
+          "message": "devices: Promote the g12a/sm1 family | 24.0",
+          "author": "Nolen Johnson",
+          "date": "Thu Dec 3 14:36:03 2026 +0000",
+          "timestamp": 1796308563,
+          "url": "https://github.com/LineageOS/lineage_wiki/commit/76a15b5"
+        },
+        {
+          "sha": "a61b396",
+          "message": "devices: Add DroidLogic NE S905Y4 Devkits (oppen) | 24.0",
+          "author": "Nolen Johnson",
+          "date": "Thu Dec 3 06:39:23 2026 +0000",
+          "timestamp": 1796279963,
+          "url": "https://github.com/LineageOS/lineage_wiki/commit/a61b396"
+        },
         {
           "sha": "8b6c5db",
           "message": "wiki: Fix beast kernel source code link",
@@ -3199,46 +3239,6 @@
           "date": "Sat Oct 10 20:12:40 2026 +0200",
           "timestamp": 1791655960,
           "url": "https://github.com/LineageOS/lineage_wiki/commit/f788cf9"
-        },
-        {
-          "sha": "f3aa44d",
-          "message": "Initial 24.0 promotions",
-          "author": "Nolen Johnson",
-          "date": "Sat Oct 10 20:12:40 2026 +0200",
-          "timestamp": 1791655960,
-          "url": "https://github.com/LineageOS/lineage_wiki/commit/f3aa44d"
-        },
-        {
-          "sha": "273b154",
-          "message": "LineageOS 24.0",
-          "author": "Nolen Johnson",
-          "date": "Sat Oct 10 12:33:38 2026 -0400",
-          "timestamp": 1791650018,
-          "url": "https://github.com/LineageOS/lineage_wiki/commit/273b154"
-        },
-        {
-          "sha": "a91f6dc",
-          "message": "devices: Add more missing peripherals to Galaxy Tab S7",
-          "author": "Bruno Martins",
-          "date": "Thu Oct 8 21:44:45 2026 +0100",
-          "timestamp": 1791492285,
-          "url": "https://github.com/LineageOS/lineage_wiki/commit/a91f6dc"
-        },
-        {
-          "sha": "5d57aa2",
-          "message": "devices: Add \"DP over USB-C\" feature on Galaxy Tab S7",
-          "author": "Bruno Martins",
-          "date": "Thu Oct 8 21:35:48 2026 +0100",
-          "timestamp": 1791491748,
-          "url": "https://github.com/LineageOS/lineage_wiki/commit/5d57aa2"
-        },
-        {
-          "sha": "30cd8f3",
-          "message": "devices: Update maintainer list of odin2portal",
-          "author": "Bruno Martins",
-          "date": "Wed Oct 7 17:24:02 2026 +0000",
-          "timestamp": 1791393842,
-          "url": "https://github.com/LineageOS/lineage_wiki/commit/30cd8f3"
         }
       ]
     },
@@ -5122,8 +5122,16 @@
       "path": "lineage/mirror",
       "repo_url": "https://github.com/LineageOS/mirror",
       "remote": "github",
-      "commit_count": 58,
+      "commit_count": 59,
       "commits": [
+        {
+          "sha": "c9e1a49",
+          "message": "Updated lineage-minimal to 03-Dec-2026 12:04 UTC",
+          "author": "LineageOS Infra",
+          "date": "Thu Dec 3 12:04:02 2026 +0000",
+          "timestamp": 1796299442,
+          "url": "https://github.com/LineageOS/mirror/commit/c9e1a49"
+        },
         {
           "sha": "07d6685",
           "message": "Updated lineage-minimal to 02-Dec-2026 18:03 UTC",
@@ -7023,7 +7031,7 @@
       "path": "external/exfatprogs",
       "repo_url": "https://github.com/LineageOS/android_external_exfatprogs",
       "remote": "github",
-      "commit_count": 35,
+      "commit_count": 33,
       "commits": [
         {
           "sha": "40f9699",
@@ -7288,22 +7296,6 @@
           "date": "Mon Oct 12 11:18:27 2026 +0900",
           "timestamp": 1791771507,
           "url": "https://github.com/LineageOS/android_external_exfatprogs/commit/20e6929"
-        },
-        {
-          "sha": "2399fbe",
-          "message": "mkfs: set perc_in_use to 0xFF",
-          "author": "David Timber",
-          "date": "Fri Sep 4 10:27:45 2026 +0900",
-          "timestamp": 1788485265,
-          "url": "https://github.com/LineageOS/android_external_exfatprogs/commit/2399fbe"
-        },
-        {
-          "sha": "d842386",
-          "message": "libexfat, fsck: add volume flags definitions",
-          "author": "David Timber",
-          "date": "Fri Sep 4 09:46:07 2026 +0900",
-          "timestamp": 1788482767,
-          "url": "https://github.com/LineageOS/android_external_exfatprogs/commit/d842386"
         }
       ]
     },
@@ -8716,139 +8708,139 @@
       ]
     },
     {
-      "name": "LineageOS/android_device_qcom_sepolicy_vndr",
-      "path": "device/qcom/sepolicy_vndr/legacy-um",
-      "repo_url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr",
+      "name": "LineageOS/android_device_lineage_sepolicy",
+      "path": "device/lineage/sepolicy",
+      "repo_url": "https://github.com/LineageOS/android_device_lineage_sepolicy",
       "remote": "github",
       "commit_count": 16,
       "commits": [
         {
-          "sha": "526280b",
-          "message": "common: Label LSM client wakeup node",
+          "sha": "b99c7d1",
+          "message": "atv: system_ext: Dontaudit Netflix relabeling its app data",
+          "author": "Nolen Johnson",
+          "date": "Thu Dec 3 06:37:18 2026 +0000",
+          "timestamp": 1796279838,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/b99c7d1"
+        },
+        {
+          "sha": "1c53132",
+          "message": "atv: system_ext: Extend Netflix dontaudit's",
+          "author": "Nolen Johnson",
+          "date": "Wed Nov 25 14:13:00 2026 -0500",
+          "timestamp": 1795633980,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/1c53132"
+        },
+        {
+          "sha": "dbf2ed7",
+          "message": "libperfmgr: sepolicy: Drop pixelstats service rule",
+          "author": "armdebug",
+          "date": "Sun Nov 22 17:05:56 2026 +0000",
+          "timestamp": 1795367156,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/dbf2ed7"
+        },
+        {
+          "sha": "67b03ec",
+          "message": "common: Label ro.bootanim.set_orientation_logical_0",
+          "author": "LuK1337",
+          "date": "Tue Nov 17 15:32:59 2026 +0100",
+          "timestamp": 1794925979,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/67b03ec"
+        },
+        {
+          "sha": "dcb3eff",
+          "message": "atv: Keep Netflix in the ignorance",
+          "author": "Nolen Johnson",
+          "date": "Mon Nov 16 17:16:36 2026 +0000",
+          "timestamp": 1794849396,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/dcb3eff"
+        },
+        {
+          "sha": "058a97c",
+          "message": "sepolicy: Allow overlay_remounter to search cache",
           "author": "Bruno Martins",
-          "date": "Sat Nov 21 15:34:37 2026 +0000",
-          "timestamp": 1795275277,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/526280b"
+          "date": "Fri Nov 13 19:36:13 2026 +0000",
+          "timestamp": 1794598573,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/058a97c"
         },
         {
-          "sha": "c769fb7",
-          "message": "sdm845: Label SDM710 devfreq nodes",
-          "author": "LuK1337",
-          "date": "Sat Nov 14 17:20:34 2026 +0000",
-          "timestamp": 1794676834,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/c769fb7"
+          "sha": "3ea94dc",
+          "message": "atv: sepolicy: private: Extend netflix_app's dontaudit",
+          "author": "Nolen Johnson",
+          "date": "Fri Nov 13 02:07:02 2026 -0500",
+          "timestamp": 1794553622,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/3ea94dc"
         },
         {
-          "sha": "cfedeeb",
-          "message": "sdm845: Label SDM710 wakeup nodes",
-          "author": "LuK1337",
-          "date": "Sat Nov 14 17:20:31 2026 +0000",
-          "timestamp": 1794676831,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/cfedeeb"
+          "sha": "b5b91f8",
+          "message": "sepolicy: system_ext: Allow setupwraith_app some things",
+          "author": "Nolen Johnson",
+          "date": "Sat Nov 7 01:00:25 2026 -0500",
+          "timestamp": 1794031225,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/b5b91f8"
         },
         {
-          "sha": "77edaef",
-          "message": "sdm845: Label SDM710 lpass nodes",
-          "author": "LuK1337",
-          "date": "Sat Nov 14 17:20:29 2026 +0000",
-          "timestamp": 1794676829,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/77edaef"
-        },
-        {
-          "sha": "1dd8946",
-          "message": "sdm845: Label SDM710 gralloc/vulkan HALs",
-          "author": "LuK1337",
-          "date": "Sat Nov 14 17:20:26 2026 +0000",
-          "timestamp": 1794676826,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/1dd8946"
-        },
-        {
-          "sha": "eb66522",
-          "message": "sdm845: Label eMMC nodes",
-          "author": "LuK1337",
-          "date": "Sat Nov 14 17:20:23 2026 +0000",
-          "timestamp": 1794676823,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/eb66522"
-        },
-        {
-          "sha": "f991fcf",
-          "message": "sepolicy_vndr: Use non-legacy sdm845 policy for sdm710",
-          "author": "LuK1337",
-          "date": "Sat Nov 14 17:20:20 2026 +0000",
-          "timestamp": 1794676820,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/f991fcf"
-        },
-        {
-          "sha": "d8b5ffd",
-          "message": "sepolicy_vndr: Label nfc2 nxp HAL",
-          "author": "LuK1337",
-          "date": "Sun Oct 25 23:23:00 2026 +0000",
-          "timestamp": 1792970580,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/d8b5ffd"
-        },
-        {
-          "sha": "33df3b6",
-          "message": "sepolicy_vndr: Globally allow using logdump partition as metadata",
+          "sha": "a29110e",
+          "message": "atv: Add common rules for Netflix app",
           "author": "Bruno Martins",
-          "date": "Tue Oct 6 20:51:36 2026 +0000",
-          "timestamp": 1791319896,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/33df3b6"
+          "date": "Fri Oct 23 22:38:24 2026 +0100",
+          "timestamp": 1792791504,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/a29110e"
         },
         {
-          "sha": "fad5775",
-          "message": "sdm845: Label discard_max_bytes sysfs",
-          "author": "Edwin Moquete",
-          "date": "Tue Oct 6 20:43:35 2026 +0000",
-          "timestamp": 1791319415,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/fad5775"
+          "sha": "6b12f71",
+          "message": "qcom: Allow platform_app_36 to access soter HAL",
+          "author": "Flicker372",
+          "date": "Tue Oct 6 15:29:42 2026 +0000",
+          "timestamp": 1791300582,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/6b12f71"
         },
         {
-          "sha": "e0f624e",
-          "message": "sdm845: Add target-specific rcsservice policy",
-          "author": "Edwin Moquete",
-          "date": "Tue Oct 6 20:43:28 2026 +0000",
-          "timestamp": 1791319408,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/e0f624e"
+          "sha": "6df6f36",
+          "message": "common: Allow init in recovery to write to proc_firmware_config",
+          "author": "Alexander Koskovich",
+          "date": "Tue Oct 6 15:27:14 2026 +0000",
+          "timestamp": 1791300434,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/6df6f36"
         },
         {
-          "sha": "82b1de7",
-          "message": "sdm845: Label kernel 4.19 devfreq nodes",
-          "author": "Edwin Moquete",
-          "date": "Tue Oct 6 20:43:23 2026 +0000",
-          "timestamp": 1791319403,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/82b1de7"
+          "sha": "e4a88d3",
+          "message": "qcom: vendor: Allow `vendor_init` to set `vendor_ssr_prop` property",
+          "author": "Giovanni Ricca",
+          "date": "Sat Oct 3 14:38:08 2026 +0000",
+          "timestamp": 1791038288,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/e4a88d3"
         },
         {
-          "sha": "3893f20",
-          "message": "sdm845: Label wakeup nodes",
-          "author": "Edwin Moquete",
-          "date": "Tue Oct 6 20:43:16 2026 +0000",
-          "timestamp": 1791319396,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/3893f20"
+          "sha": "05c422d",
+          "message": "sepolicy: Label NXP NFC debug mask property",
+          "author": "chandu078",
+          "date": "Sun Sep 27 12:46:27 2026 +0200",
+          "timestamp": 1790505987,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/05c422d"
         },
         {
-          "sha": "af61f42",
-          "message": "sdm845: Remove duplicate/deprecated policies",
-          "author": "Edwin Moquete",
-          "date": "Tue Oct 6 20:43:09 2026 +0000",
-          "timestamp": 1791319389,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/af61f42"
+          "sha": "8db7d3c",
+          "message": "common: private: Extend sysfs_dt_firmware_android dontaudit to dirs",
+          "author": "Nolen Johnson",
+          "date": "Sun Sep 13 22:31:49 2026 +0000",
+          "timestamp": 1789338709,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/8db7d3c"
         },
         {
-          "sha": "f454e3c",
-          "message": "sepolicy_vndr: Initial non-legacy policy for sdm845",
-          "author": "Edwin Moquete",
-          "date": "Tue Oct 6 20:42:54 2026 +0000",
-          "timestamp": 1791319374,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/f454e3c"
+          "sha": "6401af3",
+          "message": "sepolicy: Allow Light HAL to read `vendor.light.backlight.disable` prop",
+          "author": "Yumi Yukimura",
+          "date": "Sat Sep 12 23:55:54 2026 +0000",
+          "timestamp": 1789257354,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/6401af3"
         },
         {
-          "sha": "89590c1",
-          "message": "sepolicy_vndr: kona: Label qcom,pm8150l@5:qcom,leds@d300",
-          "author": "soralis0912",
-          "date": "Fri Sep 4 10:15:05 2026 +0200",
-          "timestamp": 1788509705,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/89590c1"
+          "sha": "89d7484",
+          "message": "sepolicy: Add policy for SensitivePhoneNumbersService",
+          "author": "Nicholas Lim",
+          "date": "Mon Sep 7 08:04:59 2026 +0000",
+          "timestamp": 1788768299,
+          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/89d7484"
         }
       ]
     },
@@ -9127,131 +9119,131 @@
       ]
     },
     {
-      "name": "LineageOS/android_device_lineage_sepolicy",
-      "path": "device/lineage/sepolicy",
-      "repo_url": "https://github.com/LineageOS/android_device_lineage_sepolicy",
+      "name": "LineageOS/android_device_qcom_sepolicy_vndr",
+      "path": "device/qcom/sepolicy_vndr/legacy-um",
+      "repo_url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr",
       "remote": "github",
       "commit_count": 15,
       "commits": [
         {
-          "sha": "1c53132",
-          "message": "atv: system_ext: Extend Netflix dontaudit's",
-          "author": "Nolen Johnson",
-          "date": "Wed Nov 25 14:13:00 2026 -0500",
-          "timestamp": 1795633980,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/1c53132"
+          "sha": "526280b",
+          "message": "common: Label LSM client wakeup node",
+          "author": "Bruno Martins",
+          "date": "Sat Nov 21 15:34:37 2026 +0000",
+          "timestamp": 1795275277,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/526280b"
         },
         {
-          "sha": "dbf2ed7",
-          "message": "libperfmgr: sepolicy: Drop pixelstats service rule",
-          "author": "armdebug",
-          "date": "Sun Nov 22 17:05:56 2026 +0000",
-          "timestamp": 1795367156,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/dbf2ed7"
-        },
-        {
-          "sha": "67b03ec",
-          "message": "common: Label ro.bootanim.set_orientation_logical_0",
+          "sha": "c769fb7",
+          "message": "sdm845: Label SDM710 devfreq nodes",
           "author": "LuK1337",
-          "date": "Tue Nov 17 15:32:59 2026 +0100",
-          "timestamp": 1794925979,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/67b03ec"
+          "date": "Sat Nov 14 17:20:34 2026 +0000",
+          "timestamp": 1794676834,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/c769fb7"
         },
         {
-          "sha": "dcb3eff",
-          "message": "atv: Keep Netflix in the ignorance",
-          "author": "Nolen Johnson",
-          "date": "Mon Nov 16 17:16:36 2026 +0000",
-          "timestamp": 1794849396,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/dcb3eff"
+          "sha": "cfedeeb",
+          "message": "sdm845: Label SDM710 wakeup nodes",
+          "author": "LuK1337",
+          "date": "Sat Nov 14 17:20:31 2026 +0000",
+          "timestamp": 1794676831,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/cfedeeb"
         },
         {
-          "sha": "058a97c",
-          "message": "sepolicy: Allow overlay_remounter to search cache",
+          "sha": "77edaef",
+          "message": "sdm845: Label SDM710 lpass nodes",
+          "author": "LuK1337",
+          "date": "Sat Nov 14 17:20:29 2026 +0000",
+          "timestamp": 1794676829,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/77edaef"
+        },
+        {
+          "sha": "1dd8946",
+          "message": "sdm845: Label SDM710 gralloc/vulkan HALs",
+          "author": "LuK1337",
+          "date": "Sat Nov 14 17:20:26 2026 +0000",
+          "timestamp": 1794676826,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/1dd8946"
+        },
+        {
+          "sha": "eb66522",
+          "message": "sdm845: Label eMMC nodes",
+          "author": "LuK1337",
+          "date": "Sat Nov 14 17:20:23 2026 +0000",
+          "timestamp": 1794676823,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/eb66522"
+        },
+        {
+          "sha": "f991fcf",
+          "message": "sepolicy_vndr: Use non-legacy sdm845 policy for sdm710",
+          "author": "LuK1337",
+          "date": "Sat Nov 14 17:20:20 2026 +0000",
+          "timestamp": 1794676820,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/f991fcf"
+        },
+        {
+          "sha": "d8b5ffd",
+          "message": "sepolicy_vndr: Label nfc2 nxp HAL",
+          "author": "LuK1337",
+          "date": "Sun Oct 25 23:23:00 2026 +0000",
+          "timestamp": 1792970580,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/d8b5ffd"
+        },
+        {
+          "sha": "33df3b6",
+          "message": "sepolicy_vndr: Globally allow using logdump partition as metadata",
           "author": "Bruno Martins",
-          "date": "Fri Nov 13 19:36:13 2026 +0000",
-          "timestamp": 1794598573,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/058a97c"
+          "date": "Tue Oct 6 20:51:36 2026 +0000",
+          "timestamp": 1791319896,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/33df3b6"
         },
         {
-          "sha": "3ea94dc",
-          "message": "atv: sepolicy: private: Extend netflix_app's dontaudit",
-          "author": "Nolen Johnson",
-          "date": "Fri Nov 13 02:07:02 2026 -0500",
-          "timestamp": 1794553622,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/3ea94dc"
+          "sha": "fad5775",
+          "message": "sdm845: Label discard_max_bytes sysfs",
+          "author": "Edwin Moquete",
+          "date": "Tue Oct 6 20:43:35 2026 +0000",
+          "timestamp": 1791319415,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/fad5775"
         },
         {
-          "sha": "b5b91f8",
-          "message": "sepolicy: system_ext: Allow setupwraith_app some things",
-          "author": "Nolen Johnson",
-          "date": "Sat Nov 7 01:00:25 2026 -0500",
-          "timestamp": 1794031225,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/b5b91f8"
+          "sha": "e0f624e",
+          "message": "sdm845: Add target-specific rcsservice policy",
+          "author": "Edwin Moquete",
+          "date": "Tue Oct 6 20:43:28 2026 +0000",
+          "timestamp": 1791319408,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/e0f624e"
         },
         {
-          "sha": "a29110e",
-          "message": "atv: Add common rules for Netflix app",
-          "author": "Bruno Martins",
-          "date": "Fri Oct 23 22:38:24 2026 +0100",
-          "timestamp": 1792791504,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/a29110e"
+          "sha": "82b1de7",
+          "message": "sdm845: Label kernel 4.19 devfreq nodes",
+          "author": "Edwin Moquete",
+          "date": "Tue Oct 6 20:43:23 2026 +0000",
+          "timestamp": 1791319403,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/82b1de7"
         },
         {
-          "sha": "6b12f71",
-          "message": "qcom: Allow platform_app_36 to access soter HAL",
-          "author": "Flicker372",
-          "date": "Tue Oct 6 15:29:42 2026 +0000",
-          "timestamp": 1791300582,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/6b12f71"
+          "sha": "3893f20",
+          "message": "sdm845: Label wakeup nodes",
+          "author": "Edwin Moquete",
+          "date": "Tue Oct 6 20:43:16 2026 +0000",
+          "timestamp": 1791319396,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/3893f20"
         },
         {
-          "sha": "6df6f36",
-          "message": "common: Allow init in recovery to write to proc_firmware_config",
-          "author": "Alexander Koskovich",
-          "date": "Tue Oct 6 15:27:14 2026 +0000",
-          "timestamp": 1791300434,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/6df6f36"
+          "sha": "af61f42",
+          "message": "sdm845: Remove duplicate/deprecated policies",
+          "author": "Edwin Moquete",
+          "date": "Tue Oct 6 20:43:09 2026 +0000",
+          "timestamp": 1791319389,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/af61f42"
         },
         {
-          "sha": "e4a88d3",
-          "message": "qcom: vendor: Allow `vendor_init` to set `vendor_ssr_prop` property",
-          "author": "Giovanni Ricca",
-          "date": "Sat Oct 3 14:38:08 2026 +0000",
-          "timestamp": 1791038288,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/e4a88d3"
-        },
-        {
-          "sha": "05c422d",
-          "message": "sepolicy: Label NXP NFC debug mask property",
-          "author": "chandu078",
-          "date": "Sun Sep 27 12:46:27 2026 +0200",
-          "timestamp": 1790505987,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/05c422d"
-        },
-        {
-          "sha": "8db7d3c",
-          "message": "common: private: Extend sysfs_dt_firmware_android dontaudit to dirs",
-          "author": "Nolen Johnson",
-          "date": "Sun Sep 13 22:31:49 2026 +0000",
-          "timestamp": 1789338709,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/8db7d3c"
-        },
-        {
-          "sha": "6401af3",
-          "message": "sepolicy: Allow Light HAL to read `vendor.light.backlight.disable` prop",
-          "author": "Yumi Yukimura",
-          "date": "Sat Sep 12 23:55:54 2026 +0000",
-          "timestamp": 1789257354,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/6401af3"
-        },
-        {
-          "sha": "89d7484",
-          "message": "sepolicy: Add policy for SensitivePhoneNumbersService",
-          "author": "Nicholas Lim",
-          "date": "Mon Sep 7 08:04:59 2026 +0000",
-          "timestamp": 1788768299,
-          "url": "https://github.com/LineageOS/android_device_lineage_sepolicy/commit/89d7484"
+          "sha": "f454e3c",
+          "message": "sepolicy_vndr: Initial non-legacy policy for sdm845",
+          "author": "Edwin Moquete",
+          "date": "Tue Oct 6 20:42:54 2026 +0000",
+          "timestamp": 1791319374,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/f454e3c"
         }
       ]
     },
@@ -11284,6 +11276,87 @@
       ]
     },
     {
+      "name": "LineageOS/android_packages_apps_Glimpse",
+      "path": "packages/apps/Glimpse",
+      "repo_url": "https://github.com/LineageOS/android_packages_apps_Glimpse",
+      "remote": "github",
+      "commit_count": 9,
+      "commits": [
+        {
+          "sha": "389b875",
+          "message": "Glimpse: Invalidate image cache when media is modified",
+          "author": "LuK1337",
+          "date": "Thu Dec 3 09:30:25 2026 +0100",
+          "timestamp": 1796286625,
+          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/389b875"
+        },
+        {
+          "sha": "6c6c3e5",
+          "message": "Glimpse: Grant write permission to photo editors",
+          "author": "LuK1337",
+          "date": "Thu Dec 3 09:28:05 2026 +0100",
+          "timestamp": 1796286485,
+          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/6c6c3e5"
+        },
+        {
+          "sha": "3fd2fde",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Tue Dec 1 15:10:08 2026 +0000",
+          "timestamp": 1796137808,
+          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/3fd2fde"
+        },
+        {
+          "sha": "882ceef",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Sun Nov 15 13:42:42 2026 +0000",
+          "timestamp": 1794750162,
+          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/882ceef"
+        },
+        {
+          "sha": "5fb6f2d",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Sun Nov 1 14:45:42 2026 +0000",
+          "timestamp": 1793544342,
+          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/5fb6f2d"
+        },
+        {
+          "sha": "89b4735",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Thu Oct 15 12:49:24 2026 +0000",
+          "timestamp": 1792068564,
+          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/89b4735"
+        },
+        {
+          "sha": "8caac09",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Wed Oct 7 20:04:01 2026 +0000",
+          "timestamp": 1791403441,
+          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/8caac09"
+        },
+        {
+          "sha": "c7b5e8c",
+          "message": "Glimpse: Add REUSE to gerrit checks",
+          "author": "Luca Stefani",
+          "date": "Wed Sep 16 11:13:12 2026 +0200",
+          "timestamp": 1789549992,
+          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/c7b5e8c"
+        },
+        {
+          "sha": "da2f317",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Tue Sep 15 12:54:33 2026 +0000",
+          "timestamp": 1789476873,
+          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/da2f317"
+        }
+      ]
+    },
+    {
       "name": "LineageOS/android_packages_apps_Jelly",
       "path": "packages/apps/Jelly",
       "repo_url": "https://github.com/LineageOS/android_packages_apps_Jelly",
@@ -12103,6 +12176,71 @@
       ]
     },
     {
+      "name": "LineageOS/android_device_lineage_atv",
+      "path": "device/lineage/atv",
+      "repo_url": "https://github.com/LineageOS/android_device_lineage_atv",
+      "remote": "github",
+      "commit_count": 7,
+      "commits": [
+        {
+          "sha": "24042ea",
+          "message": "atv: Map Freebox Pop (B16C) Free TV key to BUTTON_10",
+          "author": "Christian Hoffmann",
+          "date": "Thu Dec 3 20:31:44 2026 +0100",
+          "timestamp": 1796326304,
+          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/24042ea"
+        },
+        {
+          "sha": "6fda479",
+          "message": "atv: overlay: Disable charging sounds by default",
+          "author": "Aaron Kling",
+          "date": "Wed Nov 25 18:05:39 2026 +0000",
+          "timestamp": 1795629939,
+          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/6fda479"
+        },
+        {
+          "sha": "af59a1c",
+          "message": "atv: overlay: Enable single volume mode",
+          "author": "Aaron Kling",
+          "date": "Wed Nov 25 18:05:39 2026 +0000",
+          "timestamp": 1795629939,
+          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/af59a1c"
+        },
+        {
+          "sha": "8893c84",
+          "message": "atv: Add keylayout and idc for Freebox Pop remote (B16C)",
+          "author": "Christian Hoffmann",
+          "date": "Tue Nov 24 02:47:23 2026 +0100",
+          "timestamp": 1795484843,
+          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/8893c84"
+        },
+        {
+          "sha": "f276594",
+          "message": "Add mainline keycodes to SHIELD Controller 2017 keylayout",
+          "author": "Aaron Kling",
+          "date": "Mon Nov 23 00:01:01 2026 +0000",
+          "timestamp": 1795392061,
+          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/f276594"
+        },
+        {
+          "sha": "dbea85e",
+          "message": "atv: overlay: Put devices to sleep after 1 hour by default",
+          "author": "Adel Ailane",
+          "date": "Sat Nov 7 23:57:56 2026 +0000",
+          "timestamp": 1794095876,
+          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/dbea85e"
+        },
+        {
+          "sha": "32c4089",
+          "message": "atv: Move log properties to system_ext",
+          "author": "Timi",
+          "date": "Fri Sep 11 17:50:19 2026 +0000",
+          "timestamp": 1789149019,
+          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/32c4089"
+        }
+      ]
+    },
+    {
       "name": "LineageOS/android_external_conscrypt",
       "path": "external/conscrypt",
       "repo_url": "https://github.com/LineageOS/android_external_conscrypt",
@@ -12233,128 +12371,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_packages_apps_Glimpse",
-      "path": "packages/apps/Glimpse",
-      "repo_url": "https://github.com/LineageOS/android_packages_apps_Glimpse",
-      "remote": "github",
-      "commit_count": 7,
-      "commits": [
-        {
-          "sha": "3fd2fde",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Tue Dec 1 15:10:08 2026 +0000",
-          "timestamp": 1796137808,
-          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/3fd2fde"
-        },
-        {
-          "sha": "882ceef",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Sun Nov 15 13:42:42 2026 +0000",
-          "timestamp": 1794750162,
-          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/882ceef"
-        },
-        {
-          "sha": "5fb6f2d",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Sun Nov 1 14:45:42 2026 +0000",
-          "timestamp": 1793544342,
-          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/5fb6f2d"
-        },
-        {
-          "sha": "89b4735",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Thu Oct 15 12:49:24 2026 +0000",
-          "timestamp": 1792068564,
-          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/89b4735"
-        },
-        {
-          "sha": "8caac09",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Wed Oct 7 20:04:01 2026 +0000",
-          "timestamp": 1791403441,
-          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/8caac09"
-        },
-        {
-          "sha": "c7b5e8c",
-          "message": "Glimpse: Add REUSE to gerrit checks",
-          "author": "Luca Stefani",
-          "date": "Wed Sep 16 11:13:12 2026 +0200",
-          "timestamp": 1789549992,
-          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/c7b5e8c"
-        },
-        {
-          "sha": "da2f317",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Tue Sep 15 12:54:33 2026 +0000",
-          "timestamp": 1789476873,
-          "url": "https://github.com/LineageOS/android_packages_apps_Glimpse/commit/da2f317"
-        }
-      ]
-    },
-    {
-      "name": "LineageOS/android_device_lineage_atv",
-      "path": "device/lineage/atv",
-      "repo_url": "https://github.com/LineageOS/android_device_lineage_atv",
-      "remote": "github",
-      "commit_count": 6,
-      "commits": [
-        {
-          "sha": "6fda479",
-          "message": "atv: overlay: Disable charging sounds by default",
-          "author": "Aaron Kling",
-          "date": "Wed Nov 25 18:05:39 2026 +0000",
-          "timestamp": 1795629939,
-          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/6fda479"
-        },
-        {
-          "sha": "af59a1c",
-          "message": "atv: overlay: Enable single volume mode",
-          "author": "Aaron Kling",
-          "date": "Wed Nov 25 18:05:39 2026 +0000",
-          "timestamp": 1795629939,
-          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/af59a1c"
-        },
-        {
-          "sha": "8893c84",
-          "message": "atv: Add keylayout and idc for Freebox Pop remote (B16C)",
-          "author": "Christian Hoffmann",
-          "date": "Tue Nov 24 02:47:23 2026 +0100",
-          "timestamp": 1795484843,
-          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/8893c84"
-        },
-        {
-          "sha": "f276594",
-          "message": "Add mainline keycodes to SHIELD Controller 2017 keylayout",
-          "author": "Aaron Kling",
-          "date": "Mon Nov 23 00:01:01 2026 +0000",
-          "timestamp": 1795392061,
-          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/f276594"
-        },
-        {
-          "sha": "dbea85e",
-          "message": "atv: overlay: Put devices to sleep after 1 hour by default",
-          "author": "Adel Ailane",
-          "date": "Sat Nov 7 23:57:56 2026 +0000",
-          "timestamp": 1794095876,
-          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/dbea85e"
-        },
-        {
-          "sha": "32c4089",
-          "message": "atv: Move log properties to system_ext",
-          "author": "Timi",
-          "date": "Fri Sep 11 17:50:19 2026 +0000",
-          "timestamp": 1789149019,
-          "url": "https://github.com/LineageOS/android_device_lineage_atv/commit/32c4089"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_device_qcom_sepolicy_vndr",
       "path": "device/qcom/sepolicy_vndr/sm8750",
       "repo_url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr",
@@ -12408,63 +12424,6 @@
           "date": "Wed Sep 30 12:12:59 2026 -0400",
           "timestamp": 1790784779,
           "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/35c35db"
-        }
-      ]
-    },
-    {
-      "name": "LineageOS/android_external_chromium-webview_prebuilt_arm",
-      "path": "external/chromium-webview/prebuilt/arm",
-      "repo_url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm",
-      "remote": "github",
-      "commit_count": 6,
-      "commits": [
-        {
-          "sha": "1ff4f09",
-          "message": "Update Chromium Webview arm to 158.0.8127.92",
-          "author": "Kevin F. Haggerty",
-          "date": "Wed Nov 25 19:56:27 2026 -0700",
-          "timestamp": 1795661787,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/1ff4f09"
-        },
-        {
-          "sha": "1c11dff",
-          "message": "Update Chromium Webview arm to 157.0.8103.78",
-          "author": "Kevin F. Haggerty",
-          "date": "Fri Nov 13 07:46:58 2026 -0700",
-          "timestamp": 1794581218,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/1c11dff"
-        },
-        {
-          "sha": "472d0ac",
-          "message": "Update Chromium Webview arm to 156.0.8078.47",
-          "author": "Kevin F. Haggerty",
-          "date": "Wed Oct 21 21:18:02 2026 -0600",
-          "timestamp": 1792639082,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/472d0ac"
-        },
-        {
-          "sha": "170e899",
-          "message": "Update Chromium Webview arm to 155.0.8059.39",
-          "author": "Kevin F. Haggerty",
-          "date": "Fri Oct 9 16:21:40 2026 -0600",
-          "timestamp": 1791584500,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/170e899"
-        },
-        {
-          "sha": "fd29391",
-          "message": "Update Chromium Webview arm to 154.0.8037.57",
-          "author": "Kevin F. Haggerty",
-          "date": "Fri Sep 25 20:23:39 2026 -0600",
-          "timestamp": 1790389419,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/fd29391"
-        },
-        {
-          "sha": "9f672a0",
-          "message": "Update Chromium Webview arm to 153.0.8010.36",
-          "author": "Kevin F. Haggerty",
-          "date": "Wed Sep 9 20:24:33 2026 -0600",
-          "timestamp": 1789007073,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/9f672a0"
         }
       ]
     },
@@ -12526,6 +12485,63 @@
       ]
     },
     {
+      "name": "LineageOS/android_external_chromium-webview_prebuilt_arm",
+      "path": "external/chromium-webview/prebuilt/arm",
+      "repo_url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm",
+      "remote": "github",
+      "commit_count": 6,
+      "commits": [
+        {
+          "sha": "1ff4f09",
+          "message": "Update Chromium Webview arm to 158.0.8127.92",
+          "author": "Kevin F. Haggerty",
+          "date": "Wed Nov 25 19:56:27 2026 -0700",
+          "timestamp": 1795661787,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/1ff4f09"
+        },
+        {
+          "sha": "1c11dff",
+          "message": "Update Chromium Webview arm to 157.0.8103.78",
+          "author": "Kevin F. Haggerty",
+          "date": "Fri Nov 13 07:46:58 2026 -0700",
+          "timestamp": 1794581218,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/1c11dff"
+        },
+        {
+          "sha": "472d0ac",
+          "message": "Update Chromium Webview arm to 156.0.8078.47",
+          "author": "Kevin F. Haggerty",
+          "date": "Wed Oct 21 21:18:02 2026 -0600",
+          "timestamp": 1792639082,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/472d0ac"
+        },
+        {
+          "sha": "170e899",
+          "message": "Update Chromium Webview arm to 155.0.8059.39",
+          "author": "Kevin F. Haggerty",
+          "date": "Fri Oct 9 16:21:40 2026 -0600",
+          "timestamp": 1791584500,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/170e899"
+        },
+        {
+          "sha": "fd29391",
+          "message": "Update Chromium Webview arm to 154.0.8037.57",
+          "author": "Kevin F. Haggerty",
+          "date": "Fri Sep 25 20:23:39 2026 -0600",
+          "timestamp": 1790389419,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/fd29391"
+        },
+        {
+          "sha": "9f672a0",
+          "message": "Update Chromium Webview arm to 153.0.8010.36",
+          "author": "Kevin F. Haggerty",
+          "date": "Wed Sep 9 20:24:33 2026 -0600",
+          "timestamp": 1789007073,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/9f672a0"
+        }
+      ]
+    },
+    {
       "name": "LineageOS/android_external_chromium-webview_prebuilt_arm64",
       "path": "external/chromium-webview/prebuilt/arm64",
       "repo_url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64",
@@ -12583,63 +12599,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_external_chromium-webview_prebuilt_x86_64",
-      "path": "external/chromium-webview/prebuilt/x86_64",
-      "repo_url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64",
-      "remote": "github",
-      "commit_count": 6,
-      "commits": [
-        {
-          "sha": "b535d7a",
-          "message": "Update Chromium Webview x86_64 to 158.0.8127.92",
-          "author": "Kevin F. Haggerty",
-          "date": "Wed Nov 25 20:18:12 2026 -0700",
-          "timestamp": 1795663092,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/b535d7a"
-        },
-        {
-          "sha": "a63f54a",
-          "message": "Update Chromium Webview x86_64 to 157.0.8103.78",
-          "author": "Kevin F. Haggerty",
-          "date": "Fri Nov 13 08:02:33 2026 -0700",
-          "timestamp": 1794582153,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/a63f54a"
-        },
-        {
-          "sha": "a71893b",
-          "message": "Update Chromium Webview x86_64 to 156.0.8078.47",
-          "author": "Kevin F. Haggerty",
-          "date": "Wed Oct 21 21:31:40 2026 -0600",
-          "timestamp": 1792639900,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/a71893b"
-        },
-        {
-          "sha": "de57895",
-          "message": "Update Chromium Webview x86_64 to 155.0.8059.39",
-          "author": "Kevin F. Haggerty",
-          "date": "Fri Oct 9 17:50:54 2026 -0600",
-          "timestamp": 1791589854,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/de57895"
-        },
-        {
-          "sha": "32aceaa",
-          "message": "Update Chromium Webview x86_64 to 154.0.8037.57",
-          "author": "Kevin F. Haggerty",
-          "date": "Fri Sep 25 20:36:53 2026 -0600",
-          "timestamp": 1790390213,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/32aceaa"
-        },
-        {
-          "sha": "d676fed",
-          "message": "Update Chromium Webview x86_64 to 153.0.8010.36",
-          "author": "Kevin F. Haggerty",
-          "date": "Thu Sep 10 05:45:38 2026 -0600",
-          "timestamp": 1789040738,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/d676fed"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_external_chromium-webview_prebuilt_x86",
       "path": "external/chromium-webview/prebuilt/x86",
       "repo_url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86",
@@ -12693,6 +12652,63 @@
           "date": "Wed Sep 9 20:25:06 2026 -0600",
           "timestamp": 1789007106,
           "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86/commit/69d94d6"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_external_chromium-webview_prebuilt_x86_64",
+      "path": "external/chromium-webview/prebuilt/x86_64",
+      "repo_url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64",
+      "remote": "github",
+      "commit_count": 6,
+      "commits": [
+        {
+          "sha": "b535d7a",
+          "message": "Update Chromium Webview x86_64 to 158.0.8127.92",
+          "author": "Kevin F. Haggerty",
+          "date": "Wed Nov 25 20:18:12 2026 -0700",
+          "timestamp": 1795663092,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/b535d7a"
+        },
+        {
+          "sha": "a63f54a",
+          "message": "Update Chromium Webview x86_64 to 157.0.8103.78",
+          "author": "Kevin F. Haggerty",
+          "date": "Fri Nov 13 08:02:33 2026 -0700",
+          "timestamp": 1794582153,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/a63f54a"
+        },
+        {
+          "sha": "a71893b",
+          "message": "Update Chromium Webview x86_64 to 156.0.8078.47",
+          "author": "Kevin F. Haggerty",
+          "date": "Wed Oct 21 21:31:40 2026 -0600",
+          "timestamp": 1792639900,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/a71893b"
+        },
+        {
+          "sha": "de57895",
+          "message": "Update Chromium Webview x86_64 to 155.0.8059.39",
+          "author": "Kevin F. Haggerty",
+          "date": "Fri Oct 9 17:50:54 2026 -0600",
+          "timestamp": 1791589854,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/de57895"
+        },
+        {
+          "sha": "32aceaa",
+          "message": "Update Chromium Webview x86_64 to 154.0.8037.57",
+          "author": "Kevin F. Haggerty",
+          "date": "Fri Sep 25 20:36:53 2026 -0600",
+          "timestamp": 1790390213,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/32aceaa"
+        },
+        {
+          "sha": "d676fed",
+          "message": "Update Chromium Webview x86_64 to 153.0.8010.36",
+          "author": "Kevin F. Haggerty",
+          "date": "Thu Sep 10 05:45:38 2026 -0600",
+          "timestamp": 1789040738,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86_64/commit/d676fed"
         }
       ]
     },
@@ -13251,55 +13267,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_hardware_interfaces",
-      "path": "hardware/interfaces",
-      "repo_url": "https://github.com/LineageOS/android_hardware_interfaces",
-      "remote": "github",
-      "commit_count": 5,
-      "commits": [
-        {
-          "sha": "a0221f11",
-          "message": "Add model input/output out-of-bounds validation tests",
-          "author": "Michael Butler",
-          "date": "Tue Nov 3 02:03:52 2026 +0200",
-          "timestamp": 1793664232,
-          "url": "https://github.com/LineageOS/android_hardware_interfaces/commit/a0221f11"
-        },
-        {
-          "sha": "bace6ebe",
-          "message": "Fix CAS HAL integer truncation vulnerability",
-          "author": "Haofan Wang",
-          "date": "Tue Nov 3 02:03:52 2026 +0200",
-          "timestamp": 1793664232,
-          "url": "https://github.com/LineageOS/android_hardware_interfaces/commit/bace6ebe"
-        },
-        {
-          "sha": "13fc23da",
-          "message": "sensors: aidl: multihal: Add soong config to build as 32-bit",
-          "author": "Ben Grisdale",
-          "date": "Sun Oct 11 21:02:21 2026 +0100",
-          "timestamp": 1791748941,
-          "url": "https://github.com/LineageOS/android_hardware_interfaces/commit/13fc23da"
-        },
-        {
-          "sha": "1b92b77f",
-          "message": "bluetooth/aidl/default: Fix CPU spin while waiting for HCI",
-          "author": "Yumi Yukimura",
-          "date": "Sun Sep 13 06:19:16 2026 +0000",
-          "timestamp": 1789280356,
-          "url": "https://github.com/LineageOS/android_hardware_interfaces/commit/1b92b77f"
-        },
-        {
-          "sha": "78d8281a",
-          "message": "AIDL CAS HAL: Fix incorrect mmap failure check",
-          "author": "Haofan Wang",
-          "date": "Thu Sep 10 21:15:23 2026 +0000",
-          "timestamp": 1789074923,
-          "url": "https://github.com/LineageOS/android_hardware_interfaces/commit/78d8281a"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_hardware_nxp_nfc",
       "path": "hardware/nxp/nfc",
       "repo_url": "https://github.com/LineageOS/android_hardware_nxp_nfc",
@@ -13345,6 +13312,55 @@
           "date": "Sat Sep 19 01:01:51 2026 +0200",
           "timestamp": 1789772511,
           "url": "https://github.com/LineageOS/android_hardware_nxp_nfc/commit/f032114"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_hardware_interfaces",
+      "path": "hardware/interfaces",
+      "repo_url": "https://github.com/LineageOS/android_hardware_interfaces",
+      "remote": "github",
+      "commit_count": 5,
+      "commits": [
+        {
+          "sha": "a0221f11",
+          "message": "Add model input/output out-of-bounds validation tests",
+          "author": "Michael Butler",
+          "date": "Tue Nov 3 02:03:52 2026 +0200",
+          "timestamp": 1793664232,
+          "url": "https://github.com/LineageOS/android_hardware_interfaces/commit/a0221f11"
+        },
+        {
+          "sha": "bace6ebe",
+          "message": "Fix CAS HAL integer truncation vulnerability",
+          "author": "Haofan Wang",
+          "date": "Tue Nov 3 02:03:52 2026 +0200",
+          "timestamp": 1793664232,
+          "url": "https://github.com/LineageOS/android_hardware_interfaces/commit/bace6ebe"
+        },
+        {
+          "sha": "13fc23da",
+          "message": "sensors: aidl: multihal: Add soong config to build as 32-bit",
+          "author": "Ben Grisdale",
+          "date": "Sun Oct 11 21:02:21 2026 +0100",
+          "timestamp": 1791748941,
+          "url": "https://github.com/LineageOS/android_hardware_interfaces/commit/13fc23da"
+        },
+        {
+          "sha": "1b92b77f",
+          "message": "bluetooth/aidl/default: Fix CPU spin while waiting for HCI",
+          "author": "Yumi Yukimura",
+          "date": "Sun Sep 13 06:19:16 2026 +0000",
+          "timestamp": 1789280356,
+          "url": "https://github.com/LineageOS/android_hardware_interfaces/commit/1b92b77f"
+        },
+        {
+          "sha": "78d8281a",
+          "message": "AIDL CAS HAL: Fix incorrect mmap failure check",
+          "author": "Haofan Wang",
+          "date": "Thu Sep 10 21:15:23 2026 +0000",
+          "timestamp": 1789074923,
+          "url": "https://github.com/LineageOS/android_hardware_interfaces/commit/78d8281a"
         }
       ]
     },
@@ -14004,47 +14020,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_system_gsid",
-      "path": "system/gsid",
-      "repo_url": "https://github.com/LineageOS/android_system_gsid",
-      "remote": "github",
-      "commit_count": 4,
-      "commits": [
-        {
-          "sha": "1497817",
-          "message": "gsid: Reject multi-component DSU slot names in openInstall and EnableGsi",
-          "author": "Howard Chen",
-          "date": "Tue Nov 3 00:41:12 2026 +0000",
-          "timestamp": 1793666472,
-          "url": "https://github.com/LineageOS/android_system_gsid/commit/1497817"
-        },
-        {
-          "sha": "74fd84f",
-          "message": "gsid: Check installer is active before closing install",
-          "author": "Howard Chen",
-          "date": "Tue Nov 3 00:41:08 2026 +0000",
-          "timestamp": 1793666468,
-          "url": "https://github.com/LineageOS/android_system_gsid/commit/74fd84f"
-        },
-        {
-          "sha": "b709213",
-          "message": "gsid: Fix stale-state check and validate slot in enableGsi",
-          "author": "Howard Chen",
-          "date": "Tue Nov 3 00:40:54 2026 +0000",
-          "timestamp": 1793666454,
-          "url": "https://github.com/LineageOS/android_system_gsid/commit/b709213"
-        },
-        {
-          "sha": "abcc9f7",
-          "message": "gsid: Reject reserved names and validate slot name in openInstall",
-          "author": "Howard Chen",
-          "date": "Tue Nov 3 02:14:56 2026 +0200",
-          "timestamp": 1793664896,
-          "url": "https://github.com/LineageOS/android_system_gsid/commit/abcc9f7"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_system_fs_fs_mgr",
       "path": "system/fs/fs_mgr",
       "repo_url": "https://github.com/LineageOS/android_system_fs_fs_mgr",
@@ -14082,6 +14057,47 @@
           "date": "Sat Sep 19 01:18:36 2026 +0200",
           "timestamp": 1789773516,
           "url": "https://github.com/LineageOS/android_system_fs_fs_mgr/commit/6431b76"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_system_gsid",
+      "path": "system/gsid",
+      "repo_url": "https://github.com/LineageOS/android_system_gsid",
+      "remote": "github",
+      "commit_count": 4,
+      "commits": [
+        {
+          "sha": "1497817",
+          "message": "gsid: Reject multi-component DSU slot names in openInstall and EnableGsi",
+          "author": "Howard Chen",
+          "date": "Tue Nov 3 00:41:12 2026 +0000",
+          "timestamp": 1793666472,
+          "url": "https://github.com/LineageOS/android_system_gsid/commit/1497817"
+        },
+        {
+          "sha": "74fd84f",
+          "message": "gsid: Check installer is active before closing install",
+          "author": "Howard Chen",
+          "date": "Tue Nov 3 00:41:08 2026 +0000",
+          "timestamp": 1793666468,
+          "url": "https://github.com/LineageOS/android_system_gsid/commit/74fd84f"
+        },
+        {
+          "sha": "b709213",
+          "message": "gsid: Fix stale-state check and validate slot in enableGsi",
+          "author": "Howard Chen",
+          "date": "Tue Nov 3 00:40:54 2026 +0000",
+          "timestamp": 1793666454,
+          "url": "https://github.com/LineageOS/android_system_gsid/commit/b709213"
+        },
+        {
+          "sha": "abcc9f7",
+          "message": "gsid: Reject reserved names and validate slot name in openInstall",
+          "author": "Howard Chen",
+          "date": "Tue Nov 3 02:14:56 2026 +0200",
+          "timestamp": 1793664896,
+          "url": "https://github.com/LineageOS/android_system_gsid/commit/abcc9f7"
         }
       ]
     },
@@ -15269,23 +15285,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_hardware_qcom_audio",
-      "path": "hardware/qcom-caf/sm8150/audio",
-      "repo_url": "https://github.com/LineageOS/android_hardware_qcom_audio",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "3ac0f60",
-          "message": "audio-extn: Fix the null pointer dereference",
-          "author": "Srinivasa Reddy M N",
-          "date": "Mon Nov 2 00:36:07 2026 +0200",
-          "timestamp": 1793572567,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio/commit/3ac0f60"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_hardware_qcom_audio-ar",
       "path": "hardware/qcom-caf/sm8450/audio/primary-hal",
       "repo_url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar",
@@ -15299,6 +15298,23 @@
           "date": "Thu Oct 15 21:36:56 2026 +0530",
           "timestamp": 1792080416,
           "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/25c64ed"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_hardware_qcom_audio",
+      "path": "hardware/qcom-caf/sm8150/audio",
+      "repo_url": "https://github.com/LineageOS/android_hardware_qcom_audio",
+      "remote": "github",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "3ac0f60",
+          "message": "audio-extn: Fix the null pointer dereference",
+          "author": "Srinivasa Reddy M N",
+          "date": "Mon Nov 2 00:36:07 2026 +0200",
+          "timestamp": 1793572567,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio/commit/3ac0f60"
         }
       ]
     },
@@ -15354,23 +15370,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_packages_apps_EmergencyInfo",
-      "path": "packages/apps/EmergencyInfo",
-      "repo_url": "https://github.com/LineageOS/android_packages_apps_EmergencyInfo",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "fc80d69",
-          "message": "EmergencyInfo: Fix choosing a photo without a crop activity",
-          "author": "Nicholas Lim",
-          "date": "Sat Oct 17 23:34:02 2026 +0800",
-          "timestamp": 1792251242,
-          "url": "https://github.com/LineageOS/android_packages_apps_EmergencyInfo/commit/fc80d69"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_packages_apps_EuiccPolicy",
       "path": "packages/apps/EuiccPolicy",
       "repo_url": "https://github.com/LineageOS/android_packages_apps_EuiccPolicy",
@@ -15384,6 +15383,23 @@
           "date": "Sun Oct 11 08:44:52 2026 +0000",
           "timestamp": 1791708292,
           "url": "https://github.com/LineageOS/android_packages_apps_EuiccPolicy/commit/3b3c28e"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_packages_apps_EmergencyInfo",
+      "path": "packages/apps/EmergencyInfo",
+      "repo_url": "https://github.com/LineageOS/android_packages_apps_EmergencyInfo",
+      "remote": "github",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "fc80d69",
+          "message": "EmergencyInfo: Fix choosing a photo without a crop activity",
+          "author": "Nicholas Lim",
+          "date": "Sat Oct 17 23:34:02 2026 +0800",
+          "timestamp": 1792251242,
+          "url": "https://github.com/LineageOS/android_packages_apps_EmergencyInfo/commit/fc80d69"
         }
       ]
     },
@@ -15405,23 +15421,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_packages_apps_ManagedProvisioning",
-      "path": "packages/apps/ManagedProvisioning",
-      "repo_url": "https://github.com/LineageOS/android_packages_apps_ManagedProvisioning",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "12cd4e2",
-          "message": "Prevent Setup Wizard from starting provisioning if the device is already provisioned.",
-          "author": "Sinduran Sivarajan",
-          "date": "Wed Oct 14 12:23:42 2026 -0400",
-          "timestamp": 1791995022,
-          "url": "https://github.com/LineageOS/android_packages_apps_ManagedProvisioning/commit/12cd4e2"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_packages_apps_Profiles",
       "path": "packages/apps/Profiles",
       "repo_url": "https://github.com/LineageOS/android_packages_apps_Profiles",
@@ -15435,6 +15434,23 @@
           "date": "Sun Nov 15 13:42:47 2026 +0000",
           "timestamp": 1794750167,
           "url": "https://github.com/LineageOS/android_packages_apps_Profiles/commit/ccdf31e"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_packages_apps_ManagedProvisioning",
+      "path": "packages/apps/ManagedProvisioning",
+      "repo_url": "https://github.com/LineageOS/android_packages_apps_ManagedProvisioning",
+      "remote": "github",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "12cd4e2",
+          "message": "Prevent Setup Wizard from starting provisioning if the device is already provisioned.",
+          "author": "Sinduran Sivarajan",
+          "date": "Wed Oct 14 12:23:42 2026 -0400",
+          "timestamp": 1791995022,
+          "url": "https://github.com/LineageOS/android_packages_apps_ManagedProvisioning/commit/12cd4e2"
         }
       ]
     },
@@ -15490,23 +15506,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_packages_modules_Media",
-      "path": "packages/modules/Media",
-      "repo_url": "https://github.com/LineageOS/android_packages_modules_Media",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "f55cae1",
-          "message": "Reland \"Block PCC processes from publishing MediaSession2 and token retrieval\"",
-          "author": "Marc Bächinger",
-          "date": "Mon Nov 2 11:59:12 2026 -0500",
-          "timestamp": 1793638752,
-          "url": "https://github.com/LineageOS/android_packages_modules_Media/commit/f55cae1"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_packages_modules_IntentResolver",
       "path": "packages/modules/IntentResolver",
       "repo_url": "https://github.com/LineageOS/android_packages_modules_IntentResolver",
@@ -15520,6 +15519,23 @@
           "date": "Wed Oct 14 12:23:44 2026 -0400",
           "timestamp": 1791995024,
           "url": "https://github.com/LineageOS/android_packages_modules_IntentResolver/commit/e3670d57"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_packages_modules_Media",
+      "path": "packages/modules/Media",
+      "repo_url": "https://github.com/LineageOS/android_packages_modules_Media",
+      "remote": "github",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "f55cae1",
+          "message": "Reland \"Block PCC processes from publishing MediaSession2 and token retrieval\"",
+          "author": "Marc Bächinger",
+          "date": "Mon Nov 2 11:59:12 2026 -0500",
+          "timestamp": 1793638752,
+          "url": "https://github.com/LineageOS/android_packages_modules_Media/commit/f55cae1"
         }
       ]
     },
@@ -15541,23 +15557,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_packages_modules_Telephony",
-      "path": "packages/modules/Telephony",
-      "repo_url": "https://github.com/LineageOS/android_packages_modules_Telephony",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "5d44a07",
-          "message": "PhoneNumberManagerService: Fix AIOOBE on P-Associated-URI",
-          "author": "Hyein Yu",
-          "date": "Wed Oct 14 12:23:45 2026 -0400",
-          "timestamp": 1791995025,
-          "url": "https://github.com/LineageOS/android_packages_modules_Telephony/commit/5d44a07"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_packages_modules_Profiling",
       "path": "packages/modules/Profiling",
       "repo_url": "https://github.com/LineageOS/android_packages_modules_Profiling",
@@ -15571,6 +15570,23 @@
           "date": "Wed Oct 14 12:23:45 2026 -0400",
           "timestamp": 1791995025,
           "url": "https://github.com/LineageOS/android_packages_modules_Profiling/commit/9d75704"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_packages_modules_Telephony",
+      "path": "packages/modules/Telephony",
+      "repo_url": "https://github.com/LineageOS/android_packages_modules_Telephony",
+      "remote": "github",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "5d44a07",
+          "message": "PhoneNumberManagerService: Fix AIOOBE on P-Associated-URI",
+          "author": "Hyein Yu",
+          "date": "Wed Oct 14 12:23:45 2026 -0400",
+          "timestamp": 1791995025,
+          "url": "https://github.com/LineageOS/android_packages_modules_Telephony/commit/5d44a07"
         }
       ]
     },
