@@ -1,10 +1,10 @@
 {
   "rom_id": "crdroid",
   "branch": "17.0",
-  "generated_at": "2026-12-18T03:55:56.561810+00:00",
-  "since_date": "2026-09-19",
-  "total_projects": 199,
-  "total_commits": 2678,
+  "generated_at": "2026-12-19T03:49:38.664526+00:00",
+  "since_date": "2026-09-20",
+  "total_projects": 201,
+  "total_commits": 2708,
   "projects": [
     {
       "name": "LineageOS/android_packages_apps_Etar",
@@ -1960,6 +1960,38 @@
       "commit_count": 100,
       "commits": [
         {
+          "sha": "1b205da1",
+          "message": "SystemUI: Pulse: Fix FFT polling chain races",
+          "author": "Pranav Vashi",
+          "date": "Sat Dec 19 01:35:39 2026 +0530",
+          "timestamp": 1797624339,
+          "url": "https://github.com/crdroidandroid/android_frameworks_base/commit/1b205da1"
+        },
+        {
+          "sha": "dd10b3c6",
+          "message": "SystemUI: Pulse: Keep Visualizer attached across UI transitions during playback",
+          "author": "Ionut",
+          "date": "Sat Dec 19 01:35:20 2026 +0530",
+          "timestamp": 1797624320,
+          "url": "https://github.com/crdroidandroid/android_frameworks_base/commit/dd10b3c6"
+        },
+        {
+          "sha": "4f566479",
+          "message": "SystemUI: Protect the screen recording state broadcast",
+          "author": "Quince",
+          "date": "Fri Dec 18 22:02:36 2026 +0530",
+          "timestamp": 1797611556,
+          "url": "https://github.com/crdroidandroid/android_frameworks_base/commit/4f566479"
+        },
+        {
+          "sha": "69921c25",
+          "message": "SystemUI: Keep screen capture inputs draining during mixed recording",
+          "author": "Quince",
+          "date": "Fri Dec 18 22:02:36 2026 +0530",
+          "timestamp": 1797611556,
+          "url": "https://github.com/crdroidandroid/android_frameworks_base/commit/69921c25"
+        },
+        {
           "sha": "6add80b6",
           "message": "SystemUI: Drop AxPlatformService",
           "author": "Pranav Vashi",
@@ -2726,38 +2758,6 @@
           "date": "Tue Dec 15 00:14:39 2026 +0530",
           "timestamp": 1797273879,
           "url": "https://github.com/crdroidandroid/android_frameworks_base/commit/64bbdc8c"
-        },
-        {
-          "sha": "fac44c89",
-          "message": "MountService: ensure VolumeRecord with UUID exists before modifying",
-          "author": "Scott Mertz",
-          "date": "Tue Dec 15 00:14:39 2026 +0530",
-          "timestamp": 1797273879,
-          "url": "https://github.com/crdroidandroid/android_frameworks_base/commit/fac44c89"
-        },
-        {
-          "sha": "2ca64254",
-          "message": "Fix MtpDatabase multithreading NullPointerException",
-          "author": "katao",
-          "date": "Tue Dec 15 00:14:39 2026 +0530",
-          "timestamp": 1797273879,
-          "url": "https://github.com/crdroidandroid/android_frameworks_base/commit/2ca64254"
-        },
-        {
-          "sha": "7be0a3c1",
-          "message": "SettingsLib: Handle device settings providers rejecting the caller",
-          "author": "Quince",
-          "date": "Tue Dec 15 00:14:39 2026 +0530",
-          "timestamp": 1797273879,
-          "url": "https://github.com/crdroidandroid/android_frameworks_base/commit/7be0a3c1"
-        },
-        {
-          "sha": "d7055864",
-          "message": "services: Guard null task in launch-next-to-bubble policy",
-          "author": "Quince",
-          "date": "Tue Dec 15 00:14:39 2026 +0530",
-          "timestamp": 1797273879,
-          "url": "https://github.com/crdroidandroid/android_frameworks_base/commit/d7055864"
         }
       ]
     },
@@ -2768,6 +2768,14 @@
       "remote": "crdroid",
       "commit_count": 100,
       "commits": [
+        {
+          "sha": "ee6e706",
+          "message": "Launcher3: Expose heap dumps to DUMP holders via a provider",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:39 2026 +0530",
+          "timestamp": 1797532059,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_Launcher3/commit/ee6e706"
+        },
         {
           "sha": "27b78ee",
           "message": "New Crowdin updates (#573)",
@@ -3559,14 +3567,6 @@
           "date": "Tue Nov 3 22:02:21 2026 +0530",
           "timestamp": 1793723541,
           "url": "https://github.com/crdroidandroid/android_packages_apps_Launcher3/commit/017bd82"
-        },
-        {
-          "sha": "d56accb",
-          "message": "Launcher3: WallpaperService: Use LauncherPrefs to prevent runtime error at boot",
-          "author": "Pranav Vashi",
-          "date": "Thu Oct 29 03:16:04 2026 +0530",
-          "timestamp": 1793223964,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_Launcher3/commit/d56accb"
         }
       ]
     },
@@ -6002,8 +6002,16 @@
       "path": "lineage/scripts",
       "repo_url": "https://github.com/LineageOS/scripts",
       "remote": "github",
-      "commit_count": 89,
+      "commit_count": 90,
       "commits": [
+        {
+          "sha": "15cb4c1",
+          "message": "lineage-priv-template: Add Android 17 QPR2 keys",
+          "author": "LuK1337",
+          "date": "Fri Dec 18 18:24:54 2026 +0100",
+          "timestamp": 1797614694,
+          "url": "https://github.com/LineageOS/scripts/commit/15cb4c1"
+        },
         {
           "sha": "9db5ac1",
           "message": "device-deps-regenerator: Ignore mt6878-device-modules",
@@ -8442,6 +8450,535 @@
       ]
     },
     {
+      "name": "crdroidandroid/android_packages_apps_GameSpace",
+      "path": "packages/apps/GameSpace",
+      "repo_url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace",
+      "remote": "crdroid",
+      "commit_count": 65,
+      "commits": [
+        {
+          "sha": "1fa86bb",
+          "message": "GameSpace: Match SystemUI brightness slider icons",
+          "author": "Pranav Vashi",
+          "date": "Fri Dec 18 23:24:10 2026 +0530",
+          "timestamp": 1797616450,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/1fa86bb"
+        },
+        {
+          "sha": "684952f",
+          "message": "GameSpace: Bundle Material Symbols icons",
+          "author": "Pranav Vashi",
+          "date": "Fri Dec 18 22:54:57 2026 +0530",
+          "timestamp": 1797614697,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/684952f"
+        },
+        {
+          "sha": "1c85d43",
+          "message": "GameSpace: Show the game library as a carousel",
+          "author": "Pranav Vashi",
+          "date": "Fri Dec 18 22:02:04 2026 +0530",
+          "timestamp": 1797611524,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/1c85d43"
+        },
+        {
+          "sha": "6c4426a",
+          "message": "GameSpace: Route in-game calls through Telecom",
+          "author": "Quince",
+          "date": "Fri Dec 18 22:02:04 2026 +0530",
+          "timestamp": 1797611524,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/6c4426a"
+        },
+        {
+          "sha": "53acbb7",
+          "message": "GameSpace: Use the platform material3",
+          "author": "Joey",
+          "date": "Fri Dec 18 20:22:13 2026 +0530",
+          "timestamp": 1797605533,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/53acbb7"
+        },
+        {
+          "sha": "3a1975b",
+          "message": "GameSpace: Drop unused setting strings",
+          "author": "Pranav Vashi",
+          "date": "Fri Dec 18 07:07:16 2026 +0530",
+          "timestamp": 1797557836,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/3a1975b"
+        },
+        {
+          "sha": "f924156",
+          "message": "GameSpace: Update README with the current feature set",
+          "author": "Pranav Vashi",
+          "date": "Fri Dec 18 07:07:16 2026 +0530",
+          "timestamp": 1797557836,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/f924156"
+        },
+        {
+          "sha": "96bb03d",
+          "message": "GameSpace: Disable status bar double tap to sleep in-game",
+          "author": "ali-nasiri-80",
+          "date": "Fri Dec 18 07:07:16 2026 +0530",
+          "timestamp": 1797557836,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/96bb03d"
+        },
+        {
+          "sha": "bbc48ea",
+          "message": "GameSpace: Add a countdown before auto-handling in-game calls",
+          "author": "Pranav Vashi",
+          "date": "Fri Dec 18 07:07:16 2026 +0530",
+          "timestamp": 1797557836,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/bbc48ea"
+        },
+        {
+          "sha": "5f31447",
+          "message": "GameSpace: Drive panel tiles without AxPlatformService",
+          "author": "Pranav Vashi",
+          "date": "Fri Dec 18 07:07:16 2026 +0530",
+          "timestamp": 1797557836,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/5f31447"
+        },
+        {
+          "sha": "291d7e8",
+          "message": "GameSpace: Add Glass and Tinted overlay styles",
+          "author": "Pranav Vashi",
+          "date": "Fri Dec 18 01:04:09 2026 +0530",
+          "timestamp": 1797536049,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/291d7e8"
+        },
+        {
+          "sha": "c45c981",
+          "message": "GameSpace: Use QS shade colors in the game overlay",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/c45c981"
+        },
+        {
+          "sha": "261a776",
+          "message": "GameSpace: Hide tiles the device doesn't support",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/261a776"
+        },
+        {
+          "sha": "b9580fb",
+          "message": "GameSpace: Hide NFC tile on devices without NFC",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/b9580fb"
+        },
+        {
+          "sha": "bdad345",
+          "message": "GameSpace: Hide one-handed mode tile on unsupported devices",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/bdad345"
+        },
+        {
+          "sha": "264274c",
+          "message": "GameSpace: Drop the caffeine tile",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/264274c"
+        },
+        {
+          "sha": "34639de",
+          "message": "GameSpace: Drop the AOD tile",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/34639de"
+        },
+        {
+          "sha": "9945e7f",
+          "message": "GameSpace: Show frame stability in the FPS graph and session summary",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/9945e7f"
+        },
+        {
+          "sha": "7a860e3",
+          "message": "GameSpace: Add switch for automatic outdoor mode",
+          "author": "Mohammad Hasan Keramat J",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/7a860e3"
+        },
+        {
+          "sha": "614c7b7",
+          "message": "GameSpace: Add Enable Fastcharge",
+          "author": "Mohammad Hasan Keramat J",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/614c7b7"
+        },
+        {
+          "sha": "bbbc6b5",
+          "message": "GameSpace: Add switch for high touch polling rate on supported devices",
+          "author": "Mohammad Hasan Keramat J",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/bbbc6b5"
+        },
+        {
+          "sha": "0d0be6c",
+          "message": "GameSpace: Stop screen record when user leave",
+          "author": "Mohammad Hasan Keramat J",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/0d0be6c"
+        },
+        {
+          "sha": "8320f1b",
+          "message": "GameSpace: Drop the screen saver tile",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/8320f1b"
+        },
+        {
+          "sha": "09a7881",
+          "message": "GameSpace: Drive the PowerShare tile from the Lineage HAL",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/09a7881"
+        },
+        {
+          "sha": "e3c4b60",
+          "message": "GameSpace: Drop the FPS info tile",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/e3c4b60"
+        },
+        {
+          "sha": "ffe5264",
+          "message": "GameSpace: Draw FPS on the FPS toggle icon",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/ffe5264"
+        },
+        {
+          "sha": "a446c6b",
+          "message": "GameSpace: Show network latency in the game panel",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/a446c6b"
+        },
+        {
+          "sha": "564f717",
+          "message": "GameSpace: Warn when the device gets hot while gaming",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/564f717"
+        },
+        {
+          "sha": "c5c7b45",
+          "message": "GameSpace: Add a session summary notification",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/c5c7b45"
+        },
+        {
+          "sha": "6ba7ba4",
+          "message": "GameSpace: Only track FPS for the game's own task",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/6ba7ba4"
+        },
+        {
+          "sha": "06a99cf",
+          "message": "GameSpace: Show idle in the FPS bubble when nothing is drawn",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/06a99cf"
+        },
+        {
+          "sha": "ac0c0e1",
+          "message": "GameSpace: Only clear game cache when storage is low",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/ac0c0e1"
+        },
+        {
+          "sha": "aa110d0",
+          "message": "GameSpace: Show Idle when the app draws no frames",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/aa110d0"
+        },
+        {
+          "sha": "e17792d",
+          "message": "GameSpace: Show how much memory a boost freed",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/e17792d"
+        },
+        {
+          "sha": "104f41f",
+          "message": "GameSpace: Add panel toggles for Boost Memory and Profiles",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/104f41f"
+        },
+        {
+          "sha": "9ff960f",
+          "message": "GameSpace: Use SystemUI QS icons for panel tiles",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/9ff960f"
+        },
+        {
+          "sha": "66050d0",
+          "message": "GameSpace: Add a custom crosshair overlay",
+          "author": "Saikrishna1504",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/66050d0"
+        },
+        {
+          "sha": "d471009",
+          "message": "GameSpace: Add music controls to the game panel",
+          "author": "Saikrishna1504",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/d471009"
+        },
+        {
+          "sha": "ab2b6c3",
+          "message": "GameSpace: Track the FPS graph for the whole game session",
+          "author": "Saikrishna1504",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/ab2b6c3"
+        },
+        {
+          "sha": "6cbefe1",
+          "message": "GameSpace: Show the caller name on the in-game call overlay",
+          "author": "Saikrishna1504",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/6cbefe1"
+        },
+        {
+          "sha": "356cdec",
+          "message": "GameSpace: Stop hijacking audio routing on in-game calls",
+          "author": "Saikrishna1504",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/356cdec"
+        },
+        {
+          "sha": "9ab180d",
+          "message": "GameSpace: Keep the call overlay dark like the game bar",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/9ab180d"
+        },
+        {
+          "sha": "c4b3897",
+          "message": "GameSpace: Share one FPS callback between the bar and the graph",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/c4b3897"
+        },
+        {
+          "sha": "b0f46d3",
+          "message": "GameSpace: Redesign in-game overlay with Material 3 Expressive",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/b0f46d3"
+        },
+        {
+          "sha": "05112bf",
+          "message": "GameSpace: Drop unused game mode intervention code",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/05112bf"
+        },
+        {
+          "sha": "9124f0e",
+          "message": "GameSpace: Fix session, overlay and launch optimization issues",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/9124f0e"
+        },
+        {
+          "sha": "6d3bc98",
+          "message": "GameSpace: Redesign settings with Material 3 Expressive",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/6d3bc98"
+        },
+        {
+          "sha": "6bfdf2e",
+          "message": "GameSpace: Drop ax_compose dependency",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/6bfdf2e"
+        },
+        {
+          "sha": "328c182",
+          "message": "GameSpace: Rebrand package to com.crdroid.gamespace",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 17 23:57:41 2026 +0530",
+          "timestamp": 1797532061,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/328c182"
+        },
+        {
+          "sha": "2cfc078",
+          "message": "New translations (#168)",
+          "author": "Lup Gabriel",
+          "date": "Tue Dec 15 12:04:09 2026 +0200",
+          "timestamp": 1797329049,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/2cfc078"
+        },
+        {
+          "sha": "cb37340",
+          "message": "New crowdin updates (#167)",
+          "author": "Pranav Vashi",
+          "date": "Sun Dec 13 12:08:40 2026 +0530",
+          "timestamp": 1797143920,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/cb37340"
+        },
+        {
+          "sha": "985f3a1",
+          "message": "New crowdin updates (#166)",
+          "author": "Pranav Vashi",
+          "date": "Sat Dec 5 23:46:22 2026 +0530",
+          "timestamp": 1796494582,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/985f3a1"
+        },
+        {
+          "sha": "7cf1e30",
+          "message": "New crowdin updates (#165)",
+          "author": "Pranav Vashi",
+          "date": "Thu Dec 3 13:05:33 2026 +0530",
+          "timestamp": 1796283333,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/7cf1e30"
+        },
+        {
+          "sha": "c7f3ee2",
+          "message": "GameSpace: Serve three-finger state to the framework",
+          "author": "Pranav Vashi",
+          "date": "Wed Dec 2 08:25:16 2026 +0530",
+          "timestamp": 1796180116,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/c7f3ee2"
+        },
+        {
+          "sha": "3401d0e",
+          "message": "GameSpace: Keep three-finger suppression out of persistent settings",
+          "author": "DubheBroken",
+          "date": "Wed Dec 2 08:25:16 2026 +0530",
+          "timestamp": 1796180116,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/3401d0e"
+        },
+        {
+          "sha": "150c5b7",
+          "message": "New Crowdin updates (#163)",
+          "author": "Lup Gabriel",
+          "date": "Sun Nov 29 12:27:12 2026 +0200",
+          "timestamp": 1795948032,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/150c5b7"
+        },
+        {
+          "sha": "32984b5",
+          "message": "New crowdin updates (#162)",
+          "author": "Pranav Vashi",
+          "date": "Tue Nov 24 22:25:36 2026 +0530",
+          "timestamp": 1795539336,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/32984b5"
+        },
+        {
+          "sha": "968cd9a",
+          "message": "GameSpace: Add refresh rate lock tile",
+          "author": "Pranav Vashi",
+          "date": "Tue Nov 24 14:40:06 2026 +0530",
+          "timestamp": 1795511406,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/968cd9a"
+        },
+        {
+          "sha": "843251c",
+          "message": "GameSpace: Add refresh rate lock",
+          "author": "Pranav Vashi",
+          "date": "Tue Nov 24 14:32:43 2026 +0530",
+          "timestamp": 1795510963,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/843251c"
+        },
+        {
+          "sha": "f8806d3",
+          "message": "GameSpace: Enable R8 optimization and drop unused libs",
+          "author": "Pranav Vashi",
+          "date": "Sun Nov 22 11:01:41 2026 +0530",
+          "timestamp": 1795325501,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/f8806d3"
+        },
+        {
+          "sha": "6ee68e3",
+          "message": "New Crowdin updates (#160)",
+          "author": "Lup Gabriel",
+          "date": "Sun Oct 18 18:49:11 2026 +0300",
+          "timestamp": 1792338551,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/6ee68e3"
+        },
+        {
+          "sha": "3e325db",
+          "message": "New Crowdin updates (#159)",
+          "author": "Lup Gabriel",
+          "date": "Sat Oct 3 22:28:26 2026 +0530",
+          "timestamp": 1791046706,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/3e325db"
+        },
+        {
+          "sha": "2f9fab5",
+          "message": "New translations (#158)",
+          "author": "Lup Gabriel",
+          "date": "Sat Oct 3 22:28:26 2026 +0530",
+          "timestamp": 1791046706,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/2f9fab5"
+        },
+        {
+          "sha": "5496309",
+          "message": "New Crowdin updates (#157)",
+          "author": "Lup Gabriel",
+          "date": "Sat Oct 3 22:28:26 2026 +0530",
+          "timestamp": 1791046706,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/5496309"
+        },
+        {
+          "sha": "d8a0ef0",
+          "message": "New Crowdin updates (#155)",
+          "author": "Lup Gabriel",
+          "date": "Sat Oct 3 22:28:26 2026 +0530",
+          "timestamp": 1791046706,
+          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/d8a0ef0"
+        }
+      ]
+    },
+    {
       "name": "crdroidandroid/android_device_crdroid_sepolicy",
       "path": "device/lineage/sepolicy",
       "repo_url": "https://github.com/crdroidandroid/android_device_crdroid_sepolicy",
@@ -10486,495 +11023,6 @@
       ]
     },
     {
-      "name": "crdroidandroid/android_packages_apps_GameSpace",
-      "path": "packages/apps/GameSpace",
-      "repo_url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace",
-      "remote": "crdroid",
-      "commit_count": 60,
-      "commits": [
-        {
-          "sha": "3a1975b",
-          "message": "GameSpace: Drop unused setting strings",
-          "author": "Pranav Vashi",
-          "date": "Fri Dec 18 07:07:16 2026 +0530",
-          "timestamp": 1797557836,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/3a1975b"
-        },
-        {
-          "sha": "f924156",
-          "message": "GameSpace: Update README with the current feature set",
-          "author": "Pranav Vashi",
-          "date": "Fri Dec 18 07:07:16 2026 +0530",
-          "timestamp": 1797557836,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/f924156"
-        },
-        {
-          "sha": "96bb03d",
-          "message": "GameSpace: Disable status bar double tap to sleep in-game",
-          "author": "ali-nasiri-80",
-          "date": "Fri Dec 18 07:07:16 2026 +0530",
-          "timestamp": 1797557836,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/96bb03d"
-        },
-        {
-          "sha": "bbc48ea",
-          "message": "GameSpace: Add a countdown before auto-handling in-game calls",
-          "author": "Pranav Vashi",
-          "date": "Fri Dec 18 07:07:16 2026 +0530",
-          "timestamp": 1797557836,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/bbc48ea"
-        },
-        {
-          "sha": "5f31447",
-          "message": "GameSpace: Drive panel tiles without AxPlatformService",
-          "author": "Pranav Vashi",
-          "date": "Fri Dec 18 07:07:16 2026 +0530",
-          "timestamp": 1797557836,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/5f31447"
-        },
-        {
-          "sha": "291d7e8",
-          "message": "GameSpace: Add Glass and Tinted overlay styles",
-          "author": "Pranav Vashi",
-          "date": "Fri Dec 18 01:04:09 2026 +0530",
-          "timestamp": 1797536049,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/291d7e8"
-        },
-        {
-          "sha": "c45c981",
-          "message": "GameSpace: Use QS shade colors in the game overlay",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/c45c981"
-        },
-        {
-          "sha": "261a776",
-          "message": "GameSpace: Hide tiles the device doesn't support",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/261a776"
-        },
-        {
-          "sha": "b9580fb",
-          "message": "GameSpace: Hide NFC tile on devices without NFC",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/b9580fb"
-        },
-        {
-          "sha": "bdad345",
-          "message": "GameSpace: Hide one-handed mode tile on unsupported devices",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/bdad345"
-        },
-        {
-          "sha": "264274c",
-          "message": "GameSpace: Drop the caffeine tile",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/264274c"
-        },
-        {
-          "sha": "34639de",
-          "message": "GameSpace: Drop the AOD tile",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/34639de"
-        },
-        {
-          "sha": "9945e7f",
-          "message": "GameSpace: Show frame stability in the FPS graph and session summary",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/9945e7f"
-        },
-        {
-          "sha": "7a860e3",
-          "message": "GameSpace: Add switch for automatic outdoor mode",
-          "author": "Mohammad Hasan Keramat J",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/7a860e3"
-        },
-        {
-          "sha": "614c7b7",
-          "message": "GameSpace: Add Enable Fastcharge",
-          "author": "Mohammad Hasan Keramat J",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/614c7b7"
-        },
-        {
-          "sha": "bbbc6b5",
-          "message": "GameSpace: Add switch for high touch polling rate on supported devices",
-          "author": "Mohammad Hasan Keramat J",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/bbbc6b5"
-        },
-        {
-          "sha": "0d0be6c",
-          "message": "GameSpace: Stop screen record when user leave",
-          "author": "Mohammad Hasan Keramat J",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/0d0be6c"
-        },
-        {
-          "sha": "8320f1b",
-          "message": "GameSpace: Drop the screen saver tile",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/8320f1b"
-        },
-        {
-          "sha": "09a7881",
-          "message": "GameSpace: Drive the PowerShare tile from the Lineage HAL",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/09a7881"
-        },
-        {
-          "sha": "e3c4b60",
-          "message": "GameSpace: Drop the FPS info tile",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/e3c4b60"
-        },
-        {
-          "sha": "ffe5264",
-          "message": "GameSpace: Draw FPS on the FPS toggle icon",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/ffe5264"
-        },
-        {
-          "sha": "a446c6b",
-          "message": "GameSpace: Show network latency in the game panel",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/a446c6b"
-        },
-        {
-          "sha": "564f717",
-          "message": "GameSpace: Warn when the device gets hot while gaming",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/564f717"
-        },
-        {
-          "sha": "c5c7b45",
-          "message": "GameSpace: Add a session summary notification",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/c5c7b45"
-        },
-        {
-          "sha": "6ba7ba4",
-          "message": "GameSpace: Only track FPS for the game's own task",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/6ba7ba4"
-        },
-        {
-          "sha": "06a99cf",
-          "message": "GameSpace: Show idle in the FPS bubble when nothing is drawn",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/06a99cf"
-        },
-        {
-          "sha": "ac0c0e1",
-          "message": "GameSpace: Only clear game cache when storage is low",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/ac0c0e1"
-        },
-        {
-          "sha": "aa110d0",
-          "message": "GameSpace: Show Idle when the app draws no frames",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/aa110d0"
-        },
-        {
-          "sha": "e17792d",
-          "message": "GameSpace: Show how much memory a boost freed",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/e17792d"
-        },
-        {
-          "sha": "104f41f",
-          "message": "GameSpace: Add panel toggles for Boost Memory and Profiles",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/104f41f"
-        },
-        {
-          "sha": "9ff960f",
-          "message": "GameSpace: Use SystemUI QS icons for panel tiles",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/9ff960f"
-        },
-        {
-          "sha": "66050d0",
-          "message": "GameSpace: Add a custom crosshair overlay",
-          "author": "Saikrishna1504",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/66050d0"
-        },
-        {
-          "sha": "d471009",
-          "message": "GameSpace: Add music controls to the game panel",
-          "author": "Saikrishna1504",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/d471009"
-        },
-        {
-          "sha": "ab2b6c3",
-          "message": "GameSpace: Track the FPS graph for the whole game session",
-          "author": "Saikrishna1504",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/ab2b6c3"
-        },
-        {
-          "sha": "6cbefe1",
-          "message": "GameSpace: Show the caller name on the in-game call overlay",
-          "author": "Saikrishna1504",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/6cbefe1"
-        },
-        {
-          "sha": "356cdec",
-          "message": "GameSpace: Stop hijacking audio routing on in-game calls",
-          "author": "Saikrishna1504",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/356cdec"
-        },
-        {
-          "sha": "9ab180d",
-          "message": "GameSpace: Keep the call overlay dark like the game bar",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/9ab180d"
-        },
-        {
-          "sha": "c4b3897",
-          "message": "GameSpace: Share one FPS callback between the bar and the graph",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/c4b3897"
-        },
-        {
-          "sha": "b0f46d3",
-          "message": "GameSpace: Redesign in-game overlay with Material 3 Expressive",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/b0f46d3"
-        },
-        {
-          "sha": "05112bf",
-          "message": "GameSpace: Drop unused game mode intervention code",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/05112bf"
-        },
-        {
-          "sha": "9124f0e",
-          "message": "GameSpace: Fix session, overlay and launch optimization issues",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/9124f0e"
-        },
-        {
-          "sha": "6d3bc98",
-          "message": "GameSpace: Redesign settings with Material 3 Expressive",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/6d3bc98"
-        },
-        {
-          "sha": "6bfdf2e",
-          "message": "GameSpace: Drop ax_compose dependency",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/6bfdf2e"
-        },
-        {
-          "sha": "328c182",
-          "message": "GameSpace: Rebrand package to com.crdroid.gamespace",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 17 23:57:41 2026 +0530",
-          "timestamp": 1797532061,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/328c182"
-        },
-        {
-          "sha": "2cfc078",
-          "message": "New translations (#168)",
-          "author": "Lup Gabriel",
-          "date": "Tue Dec 15 12:04:09 2026 +0200",
-          "timestamp": 1797329049,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/2cfc078"
-        },
-        {
-          "sha": "cb37340",
-          "message": "New crowdin updates (#167)",
-          "author": "Pranav Vashi",
-          "date": "Sun Dec 13 12:08:40 2026 +0530",
-          "timestamp": 1797143920,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/cb37340"
-        },
-        {
-          "sha": "985f3a1",
-          "message": "New crowdin updates (#166)",
-          "author": "Pranav Vashi",
-          "date": "Sat Dec 5 23:46:22 2026 +0530",
-          "timestamp": 1796494582,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/985f3a1"
-        },
-        {
-          "sha": "7cf1e30",
-          "message": "New crowdin updates (#165)",
-          "author": "Pranav Vashi",
-          "date": "Thu Dec 3 13:05:33 2026 +0530",
-          "timestamp": 1796283333,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/7cf1e30"
-        },
-        {
-          "sha": "c7f3ee2",
-          "message": "GameSpace: Serve three-finger state to the framework",
-          "author": "Pranav Vashi",
-          "date": "Wed Dec 2 08:25:16 2026 +0530",
-          "timestamp": 1796180116,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/c7f3ee2"
-        },
-        {
-          "sha": "3401d0e",
-          "message": "GameSpace: Keep three-finger suppression out of persistent settings",
-          "author": "DubheBroken",
-          "date": "Wed Dec 2 08:25:16 2026 +0530",
-          "timestamp": 1796180116,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/3401d0e"
-        },
-        {
-          "sha": "150c5b7",
-          "message": "New Crowdin updates (#163)",
-          "author": "Lup Gabriel",
-          "date": "Sun Nov 29 12:27:12 2026 +0200",
-          "timestamp": 1795948032,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/150c5b7"
-        },
-        {
-          "sha": "32984b5",
-          "message": "New crowdin updates (#162)",
-          "author": "Pranav Vashi",
-          "date": "Tue Nov 24 22:25:36 2026 +0530",
-          "timestamp": 1795539336,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/32984b5"
-        },
-        {
-          "sha": "968cd9a",
-          "message": "GameSpace: Add refresh rate lock tile",
-          "author": "Pranav Vashi",
-          "date": "Tue Nov 24 14:40:06 2026 +0530",
-          "timestamp": 1795511406,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/968cd9a"
-        },
-        {
-          "sha": "843251c",
-          "message": "GameSpace: Add refresh rate lock",
-          "author": "Pranav Vashi",
-          "date": "Tue Nov 24 14:32:43 2026 +0530",
-          "timestamp": 1795510963,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/843251c"
-        },
-        {
-          "sha": "f8806d3",
-          "message": "GameSpace: Enable R8 optimization and drop unused libs",
-          "author": "Pranav Vashi",
-          "date": "Sun Nov 22 11:01:41 2026 +0530",
-          "timestamp": 1795325501,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/f8806d3"
-        },
-        {
-          "sha": "6ee68e3",
-          "message": "New Crowdin updates (#160)",
-          "author": "Lup Gabriel",
-          "date": "Sun Oct 18 18:49:11 2026 +0300",
-          "timestamp": 1792338551,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/6ee68e3"
-        },
-        {
-          "sha": "3e325db",
-          "message": "New Crowdin updates (#159)",
-          "author": "Lup Gabriel",
-          "date": "Sat Oct 3 22:28:26 2026 +0530",
-          "timestamp": 1791046706,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/3e325db"
-        },
-        {
-          "sha": "2f9fab5",
-          "message": "New translations (#158)",
-          "author": "Lup Gabriel",
-          "date": "Sat Oct 3 22:28:26 2026 +0530",
-          "timestamp": 1791046706,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/2f9fab5"
-        },
-        {
-          "sha": "5496309",
-          "message": "New Crowdin updates (#157)",
-          "author": "Lup Gabriel",
-          "date": "Sat Oct 3 22:28:26 2026 +0530",
-          "timestamp": 1791046706,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/5496309"
-        },
-        {
-          "sha": "d8a0ef0",
-          "message": "New Crowdin updates (#155)",
-          "author": "Lup Gabriel",
-          "date": "Sat Oct 3 22:28:26 2026 +0530",
-          "timestamp": 1791046706,
-          "url": "https://github.com/crdroidandroid/android_packages_apps_GameSpace/commit/d8a0ef0"
-        }
-      ]
-    },
-    {
       "name": "crdroidandroid/android_lineage-sdk",
       "path": "lineage-sdk",
       "repo_url": "https://github.com/crdroidandroid/android_lineage-sdk",
@@ -11412,8 +11460,16 @@
       "path": "vendor/addons",
       "repo_url": "https://github.com/crdroidandroid/android_vendor_addons",
       "remote": "crdroid",
-      "commit_count": 45,
+      "commit_count": 46,
       "commits": [
+        {
+          "sha": "cda2db1",
+          "message": "Revert \"addons: sdk: Import material 3 library v1.5.0-alpha12\"",
+          "author": "Pranav Vashi",
+          "date": "Fri Dec 18 22:57:53 2026 +0530",
+          "timestamp": 1797614873,
+          "url": "https://github.com/crdroidandroid/android_vendor_addons/commit/cda2db1"
+        },
         {
           "sha": "a75b7e3",
           "message": "addons: sdk: Drop platform hooks",
@@ -11781,8 +11837,16 @@
       "path": "android",
       "repo_url": "https://github.com/crdroidandroid/android",
       "remote": "crdroid",
-      "commit_count": 43,
+      "commit_count": 44,
       "commits": [
+        {
+          "sha": "7ce5fb3",
+          "message": "manifest: Track external/skia",
+          "author": "Pranav Vashi",
+          "date": "Sat Dec 19 00:33:16 2026 +0530",
+          "timestamp": 1797620596,
+          "url": "https://github.com/crdroidandroid/android/commit/7ce5fb3"
+        },
         {
           "sha": "83460f1",
           "message": "manifest: Track openssl",
@@ -15165,231 +15229,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_packages_apps_Twelve",
-      "path": "packages/apps/Twelve",
-      "repo_url": "https://github.com/LineageOS/android_packages_apps_Twelve",
-      "remote": "github",
-      "commit_count": 27,
-      "commits": [
-        {
-          "sha": "ee7c6b1",
-          "message": "Twelve: Add playlist id to metadata",
-          "author": "Luca Stefani",
-          "date": "Thu Dec 17 13:43:55 2026 +0100",
-          "timestamp": 1797511435,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/ee7c6b1"
-        },
-        {
-          "sha": "1d9701f",
-          "message": "Twelve: Use non-deprecated method in Call ext",
-          "author": "Luca Stefani",
-          "date": "Thu Dec 17 13:43:55 2026 +0100",
-          "timestamp": 1797511435,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/1d9701f"
-        },
-        {
-          "sha": "753bb07",
-          "message": "Twelve: Update media3 to 1.12.0-rc01",
-          "author": "Luca Stefani",
-          "date": "Thu Dec 17 13:43:55 2026 +0100",
-          "timestamp": 1797511435,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/753bb07"
-        },
-        {
-          "sha": "d376520",
-          "message": "Twelve: Request ACCESS_LOCAL_NETWORK if provider is local",
-          "author": "Luca Stefani",
-          "date": "Thu Dec 17 13:43:54 2026 +0100",
-          "timestamp": 1797511434,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/d376520"
-        },
-        {
-          "sha": "106c630",
-          "message": "Twelve: Update to SDK 37",
-          "author": "Luca Stefani",
-          "date": "Sun Dec 6 11:16:06 2026 +0100",
-          "timestamp": 1796552166,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/106c630"
-        },
-        {
-          "sha": "408b924",
-          "message": "Twelve: Update generatebp to v1.33",
-          "author": "Luca Stefani",
-          "date": "Sun Dec 6 10:44:07 2026 +0100",
-          "timestamp": 1796550247,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/408b924"
-        },
-        {
-          "sha": "c22c3f6",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Tue Dec 1 15:10:19 2026 +0000",
-          "timestamp": 1796137819,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/c22c3f6"
-        },
-        {
-          "sha": "bc89c9e",
-          "message": "Twelve: Ignore media button events unless we have a resumption playlist",
-          "author": "Immanuel Raj",
-          "date": "Sun Nov 15 19:25:13 2026 +0000",
-          "timestamp": 1794770713,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/bc89c9e"
-        },
-        {
-          "sha": "3e4aad9",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Sun Nov 15 13:42:53 2026 +0000",
-          "timestamp": 1794750173,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/3e4aad9"
-        },
-        {
-          "sha": "f701f1f",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Sun Nov 1 14:45:53 2026 +0000",
-          "timestamp": 1793544353,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/f701f1f"
-        },
-        {
-          "sha": "fb82f3c",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Thu Oct 15 12:49:32 2026 +0000",
-          "timestamp": 1792068572,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/fb82f3c"
-        },
-        {
-          "sha": "de4ff1b",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Wed Oct 7 20:04:12 2026 +0000",
-          "timestamp": 1791403452,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/de4ff1b"
-        },
-        {
-          "sha": "45dc00e",
-          "message": "Twelve: Refactor navbar fragment handling",
-          "author": "Luca Stefani",
-          "date": "Fri Oct 2 16:23:30 2026 +0000",
-          "timestamp": 1790958210,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/45dc00e"
-        },
-        {
-          "sha": "ca81451",
-          "message": "Twelve: Update play bar with new design",
-          "author": "Luca Stefani",
-          "date": "Fri Oct 2 16:23:29 2026 +0000",
-          "timestamp": 1790958209,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/ca81451"
-        },
-        {
-          "sha": "d602f96",
-          "message": "Automatic translation import",
-          "author": "LineageOS Infra",
-          "date": "Thu Oct 1 10:13:27 2026 +0000",
-          "timestamp": 1790849607,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/d602f96"
-        },
-        {
-          "sha": "ff47609",
-          "message": "Twelve: Jellyfin: Fix remove from playlist",
-          "author": "Timi",
-          "date": "Sat Sep 19 14:35:04 2026 +0000",
-          "timestamp": 1789828504,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/ff47609"
-        },
-        {
-          "sha": "b8545fd",
-          "message": "Twelve: Filter play count by type",
-          "author": "Luca Stefani",
-          "date": "Sat Sep 19 15:51:16 2026 +0200",
-          "timestamp": 1789825876,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/b8545fd"
-        },
-        {
-          "sha": "1bd5ffd",
-          "message": "Twelve: Remove useless indexes",
-          "author": "Luca Stefani",
-          "date": "Sat Sep 19 15:51:16 2026 +0200",
-          "timestamp": 1789825876,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/1bd5ffd"
-        },
-        {
-          "sha": "c74403c",
-          "message": "Twelve: Rework increasePlayCount query",
-          "author": "Luca Stefani",
-          "date": "Sat Sep 19 15:51:16 2026 +0200",
-          "timestamp": 1789825876,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/c74403c"
-        },
-        {
-          "sha": "b65f718",
-          "message": "Twelve: Wire up play count sorting for album/genre/artist",
-          "author": "Luca Stefani",
-          "date": "Sat Sep 19 15:51:16 2026 +0200",
-          "timestamp": 1789825876,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/b65f718"
-        },
-        {
-          "sha": "86cb94d",
-          "message": "Twelve: Fix search query param",
-          "author": "Luca Stefani",
-          "date": "Sat Sep 19 15:51:16 2026 +0200",
-          "timestamp": 1789825876,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/86cb94d"
-        },
-        {
-          "sha": "f1abc4e",
-          "message": "Twelve: Make sqlite shuffle our random media",
-          "author": "Luca Stefani",
-          "date": "Sat Sep 19 15:51:16 2026 +0200",
-          "timestamp": 1789825876,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/f1abc4e"
-        },
-        {
-          "sha": "9a6e5f2",
-          "message": "Twelve: Cache album thumbnail creation",
-          "author": "Luca Stefani",
-          "date": "Sat Sep 19 10:28:43 2026 +0200",
-          "timestamp": 1789806523,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/9a6e5f2"
-        },
-        {
-          "sha": "2e07c59",
-          "message": "Twelve: Avoid using builders where possible",
-          "author": "Luca Stefani",
-          "date": "Sat Sep 19 10:28:33 2026 +0200",
-          "timestamp": 1789806513,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/2e07c59"
-        },
-        {
-          "sha": "ff283ee",
-          "message": "Twelve: Make requesting a set of audios cheaper",
-          "author": "Luca Stefani",
-          "date": "Sat Sep 19 10:08:33 2026 +0200",
-          "timestamp": 1789805313,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/ff283ee"
-        },
-        {
-          "sha": "4f3b226",
-          "message": "Twelve: Avoid copying audios if not a favorite",
-          "author": "Luca Stefani",
-          "date": "Sat Sep 19 10:08:33 2026 +0200",
-          "timestamp": 1789805313,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/4f3b226"
-        },
-        {
-          "sha": "e23a088",
-          "message": "Twelve: Create properly sized list form cursor",
-          "author": "Luca Stefani",
-          "date": "Sat Sep 19 10:08:27 2026 +0200",
-          "timestamp": 1789805307,
-          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/e23a088"
-        }
-      ]
-    },
-    {
       "name": "crdroidandroid/android_packages_modules_Wifi",
       "path": "packages/modules/Wifi",
       "repo_url": "https://github.com/crdroidandroid/android_packages_modules_Wifi",
@@ -16412,6 +16251,151 @@
       ]
     },
     {
+      "name": "LineageOS/android_vendor_apn",
+      "path": "vendor/apn",
+      "repo_url": "https://github.com/LineageOS/android_vendor_apn",
+      "remote": "github",
+      "commit_count": 17,
+      "commits": [
+        {
+          "sha": "16739df",
+          "message": "apn: MO: Restore China Telecom APNs for MCC 455 MNC 02 and 07",
+          "author": "Yumi Yukimura",
+          "date": "Sat Dec 19 00:06:59 2026 +0800",
+          "timestamp": 1797610019,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/16739df"
+        },
+        {
+          "sha": "a493339",
+          "message": "apn: HK: Restore China Telecom Global APNs for MCC 454 MNC 31",
+          "author": "Yumi Yukimura",
+          "date": "Fri Dec 18 14:30:40 2026 +0000",
+          "timestamp": 1797604240,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/a493339"
+        },
+        {
+          "sha": "2842825",
+          "message": "fixup! CN: Add IMS APNs and dual-stack support for CT",
+          "author": "anrui2032",
+          "date": "Thu Nov 12 15:45:25 2026 +0800",
+          "timestamp": 1794469525,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/2842825"
+        },
+        {
+          "sha": "a34c3f2",
+          "message": "CN: Add IMS APNs and dual-stack support for CT",
+          "author": "dianlujitao",
+          "date": "Tue Nov 10 01:15:14 2026 +0000",
+          "timestamp": 1794273314,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/a34c3f2"
+        },
+        {
+          "sha": "cc5006e",
+          "message": "CN: Restore China Unicom IMS APNs and dual-stack support",
+          "author": "Raspberry Kan",
+          "date": "Tue Nov 10 01:15:14 2026 +0000",
+          "timestamp": 1794273314,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/cc5006e"
+        },
+        {
+          "sha": "93983fc",
+          "message": "CN: Exclude China Unicom's 3gwap APN",
+          "author": "Raspberry Kan",
+          "date": "Tue Nov 10 01:15:14 2026 +0000",
+          "timestamp": 1794273314,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/93983fc"
+        },
+        {
+          "sha": "a8dd5be",
+          "message": "CN: Add CBN (cbnet)",
+          "author": "awa",
+          "date": "Sun Nov 8 21:22:20 2026 +0000",
+          "timestamp": 1794172940,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/a8dd5be"
+        },
+        {
+          "sha": "439cc21",
+          "message": "pre-commit: Add make-apns hook",
+          "author": "LuK1337",
+          "date": "Sun Nov 8 21:58:38 2026 +0100",
+          "timestamp": 1794171518,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/439cc21"
+        },
+        {
+          "sha": "7693bb9",
+          "message": "apn: Support Python 3.8",
+          "author": "Nolen Johnson",
+          "date": "Mon Oct 26 23:15:47 2026 -0400",
+          "timestamp": 1793070947,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/7693bb9"
+        },
+        {
+          "sha": "c270ee3",
+          "message": "apn: Remove profiles with unlisted MCC/MNC pairs",
+          "author": "dianlujitao",
+          "date": "Wed Oct 21 23:46:07 2026 +0100",
+          "timestamp": 1792622767,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/c270ee3"
+        },
+        {
+          "sha": "a764d38",
+          "message": "apn: Merge upstream profiles at build time",
+          "author": "dianlujitao",
+          "date": "Wed Oct 21 23:46:06 2026 +0100",
+          "timestamp": 1792622766,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/a764d38"
+        },
+        {
+          "sha": "cfcbd9d",
+          "message": "apn: Import Pixel APN snapshot",
+          "author": "dianlujitao",
+          "date": "Wed Oct 21 23:08:26 2026 +0100",
+          "timestamp": 1792620506,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/cfcbd9d"
+        },
+        {
+          "sha": "35d822d",
+          "message": "apn: Remove YT and separate Palestinian APNs from IL",
+          "author": "dianlujitao",
+          "date": "Wed Oct 7 23:36:30 2026 +0100",
+          "timestamp": 1791412590,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/35d822d"
+        },
+        {
+          "sha": "5ff92c8",
+          "message": "apn: Make \"type\" optional",
+          "author": "dianlujitao",
+          "date": "Wed Oct 7 23:32:57 2026 +0100",
+          "timestamp": 1791412377,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/5ff92c8"
+        },
+        {
+          "sha": "6a79ec4",
+          "message": "IE: Add Lidl Connect",
+          "author": "dianlujitao",
+          "date": "Wed Oct 7 22:08:01 2026 +0000",
+          "timestamp": 1791410881,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/6a79ec4"
+        },
+        {
+          "sha": "0d9bfd6",
+          "message": "NP: Update Nepal apns",
+          "author": "razorloves",
+          "date": "Wed Oct 7 00:33:58 2026 -0500",
+          "timestamp": 1791351238,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/0d9bfd6"
+        },
+        {
+          "sha": "6e73ba9",
+          "message": "BD: Update Bangladesh apns",
+          "author": "razorloves",
+          "date": "Wed Sep 23 02:10:44 2026 +0000",
+          "timestamp": 1790129444,
+          "url": "https://github.com/LineageOS/android_vendor_apn/commit/6e73ba9"
+        }
+      ]
+    },
+    {
       "name": "crdroidandroid/android_packages_modules_Bluetooth",
       "path": "packages/modules/Bluetooth",
       "repo_url": "https://github.com/crdroidandroid/android_packages_modules_Bluetooth",
@@ -16553,143 +16537,6 @@
           "date": "Fri Oct 2 15:49:56 2026 +0000",
           "timestamp": 1790956196,
           "url": "https://github.com/crdroidandroid/android_packages_modules_Bluetooth/commit/326d67508"
-        }
-      ]
-    },
-    {
-      "name": "LineageOS/android_vendor_apn",
-      "path": "vendor/apn",
-      "repo_url": "https://github.com/LineageOS/android_vendor_apn",
-      "remote": "github",
-      "commit_count": 16,
-      "commits": [
-        {
-          "sha": "2842825",
-          "message": "fixup! CN: Add IMS APNs and dual-stack support for CT",
-          "author": "anrui2032",
-          "date": "Thu Nov 12 15:45:25 2026 +0800",
-          "timestamp": 1794469525,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/2842825"
-        },
-        {
-          "sha": "a34c3f2",
-          "message": "CN: Add IMS APNs and dual-stack support for CT",
-          "author": "dianlujitao",
-          "date": "Tue Nov 10 01:15:14 2026 +0000",
-          "timestamp": 1794273314,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/a34c3f2"
-        },
-        {
-          "sha": "cc5006e",
-          "message": "CN: Restore China Unicom IMS APNs and dual-stack support",
-          "author": "Raspberry Kan",
-          "date": "Tue Nov 10 01:15:14 2026 +0000",
-          "timestamp": 1794273314,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/cc5006e"
-        },
-        {
-          "sha": "93983fc",
-          "message": "CN: Exclude China Unicom's 3gwap APN",
-          "author": "Raspberry Kan",
-          "date": "Tue Nov 10 01:15:14 2026 +0000",
-          "timestamp": 1794273314,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/93983fc"
-        },
-        {
-          "sha": "a8dd5be",
-          "message": "CN: Add CBN (cbnet)",
-          "author": "awa",
-          "date": "Sun Nov 8 21:22:20 2026 +0000",
-          "timestamp": 1794172940,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/a8dd5be"
-        },
-        {
-          "sha": "439cc21",
-          "message": "pre-commit: Add make-apns hook",
-          "author": "LuK1337",
-          "date": "Sun Nov 8 21:58:38 2026 +0100",
-          "timestamp": 1794171518,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/439cc21"
-        },
-        {
-          "sha": "7693bb9",
-          "message": "apn: Support Python 3.8",
-          "author": "Nolen Johnson",
-          "date": "Mon Oct 26 23:15:47 2026 -0400",
-          "timestamp": 1793070947,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/7693bb9"
-        },
-        {
-          "sha": "c270ee3",
-          "message": "apn: Remove profiles with unlisted MCC/MNC pairs",
-          "author": "dianlujitao",
-          "date": "Wed Oct 21 23:46:07 2026 +0100",
-          "timestamp": 1792622767,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/c270ee3"
-        },
-        {
-          "sha": "a764d38",
-          "message": "apn: Merge upstream profiles at build time",
-          "author": "dianlujitao",
-          "date": "Wed Oct 21 23:46:06 2026 +0100",
-          "timestamp": 1792622766,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/a764d38"
-        },
-        {
-          "sha": "cfcbd9d",
-          "message": "apn: Import Pixel APN snapshot",
-          "author": "dianlujitao",
-          "date": "Wed Oct 21 23:08:26 2026 +0100",
-          "timestamp": 1792620506,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/cfcbd9d"
-        },
-        {
-          "sha": "35d822d",
-          "message": "apn: Remove YT and separate Palestinian APNs from IL",
-          "author": "dianlujitao",
-          "date": "Wed Oct 7 23:36:30 2026 +0100",
-          "timestamp": 1791412590,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/35d822d"
-        },
-        {
-          "sha": "5ff92c8",
-          "message": "apn: Make \"type\" optional",
-          "author": "dianlujitao",
-          "date": "Wed Oct 7 23:32:57 2026 +0100",
-          "timestamp": 1791412377,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/5ff92c8"
-        },
-        {
-          "sha": "6a79ec4",
-          "message": "IE: Add Lidl Connect",
-          "author": "dianlujitao",
-          "date": "Wed Oct 7 22:08:01 2026 +0000",
-          "timestamp": 1791410881,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/6a79ec4"
-        },
-        {
-          "sha": "0d9bfd6",
-          "message": "NP: Update Nepal apns",
-          "author": "razorloves",
-          "date": "Wed Oct 7 00:33:58 2026 -0500",
-          "timestamp": 1791351238,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/0d9bfd6"
-        },
-        {
-          "sha": "6e73ba9",
-          "message": "BD: Update Bangladesh apns",
-          "author": "razorloves",
-          "date": "Wed Sep 23 02:10:44 2026 +0000",
-          "timestamp": 1790129444,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/6e73ba9"
-        },
-        {
-          "sha": "ea22827",
-          "message": "NO: Remove Mobitalk and Phonero APNs",
-          "author": "Penguin766",
-          "date": "Sat Sep 19 11:56:38 2026 +0200",
-          "timestamp": 1789811798,
-          "url": "https://github.com/LineageOS/android_vendor_apn/commit/ea22827"
         }
       ]
     },
@@ -16952,6 +16799,135 @@
       ]
     },
     {
+      "name": "LineageOS/android_packages_apps_Twelve",
+      "path": "packages/apps/Twelve",
+      "repo_url": "https://github.com/LineageOS/android_packages_apps_Twelve",
+      "remote": "github",
+      "commit_count": 15,
+      "commits": [
+        {
+          "sha": "ee7c6b1",
+          "message": "Twelve: Add playlist id to metadata",
+          "author": "Luca Stefani",
+          "date": "Thu Dec 17 13:43:55 2026 +0100",
+          "timestamp": 1797511435,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/ee7c6b1"
+        },
+        {
+          "sha": "1d9701f",
+          "message": "Twelve: Use non-deprecated method in Call ext",
+          "author": "Luca Stefani",
+          "date": "Thu Dec 17 13:43:55 2026 +0100",
+          "timestamp": 1797511435,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/1d9701f"
+        },
+        {
+          "sha": "753bb07",
+          "message": "Twelve: Update media3 to 1.12.0-rc01",
+          "author": "Luca Stefani",
+          "date": "Thu Dec 17 13:43:55 2026 +0100",
+          "timestamp": 1797511435,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/753bb07"
+        },
+        {
+          "sha": "d376520",
+          "message": "Twelve: Request ACCESS_LOCAL_NETWORK if provider is local",
+          "author": "Luca Stefani",
+          "date": "Thu Dec 17 13:43:54 2026 +0100",
+          "timestamp": 1797511434,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/d376520"
+        },
+        {
+          "sha": "106c630",
+          "message": "Twelve: Update to SDK 37",
+          "author": "Luca Stefani",
+          "date": "Sun Dec 6 11:16:06 2026 +0100",
+          "timestamp": 1796552166,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/106c630"
+        },
+        {
+          "sha": "408b924",
+          "message": "Twelve: Update generatebp to v1.33",
+          "author": "Luca Stefani",
+          "date": "Sun Dec 6 10:44:07 2026 +0100",
+          "timestamp": 1796550247,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/408b924"
+        },
+        {
+          "sha": "c22c3f6",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Tue Dec 1 15:10:19 2026 +0000",
+          "timestamp": 1796137819,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/c22c3f6"
+        },
+        {
+          "sha": "bc89c9e",
+          "message": "Twelve: Ignore media button events unless we have a resumption playlist",
+          "author": "Immanuel Raj",
+          "date": "Sun Nov 15 19:25:13 2026 +0000",
+          "timestamp": 1794770713,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/bc89c9e"
+        },
+        {
+          "sha": "3e4aad9",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Sun Nov 15 13:42:53 2026 +0000",
+          "timestamp": 1794750173,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/3e4aad9"
+        },
+        {
+          "sha": "f701f1f",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Sun Nov 1 14:45:53 2026 +0000",
+          "timestamp": 1793544353,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/f701f1f"
+        },
+        {
+          "sha": "fb82f3c",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Thu Oct 15 12:49:32 2026 +0000",
+          "timestamp": 1792068572,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/fb82f3c"
+        },
+        {
+          "sha": "de4ff1b",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Wed Oct 7 20:04:12 2026 +0000",
+          "timestamp": 1791403452,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/de4ff1b"
+        },
+        {
+          "sha": "45dc00e",
+          "message": "Twelve: Refactor navbar fragment handling",
+          "author": "Luca Stefani",
+          "date": "Fri Oct 2 16:23:30 2026 +0000",
+          "timestamp": 1790958210,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/45dc00e"
+        },
+        {
+          "sha": "ca81451",
+          "message": "Twelve: Update play bar with new design",
+          "author": "Luca Stefani",
+          "date": "Fri Oct 2 16:23:29 2026 +0000",
+          "timestamp": 1790958209,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/ca81451"
+        },
+        {
+          "sha": "d602f96",
+          "message": "Automatic translation import",
+          "author": "LineageOS Infra",
+          "date": "Thu Oct 1 10:13:27 2026 +0000",
+          "timestamp": 1790849607,
+          "url": "https://github.com/LineageOS/android_packages_apps_Twelve/commit/d602f96"
+        }
+      ]
+    },
+    {
       "name": "crdroidandroid/android_packages_apps_ThemePicker",
       "path": "packages/apps/ThemePicker",
       "repo_url": "https://github.com/crdroidandroid/android_packages_apps_ThemePicker",
@@ -17085,7 +17061,7 @@
       "path": "hardware/lineage/interfaces",
       "repo_url": "https://github.com/crdroidandroid/android_hardware_lineage_interfaces",
       "remote": "crdroid",
-      "commit_count": 14,
+      "commit_count": 13,
       "commits": [
         {
           "sha": "de5b62a",
@@ -17190,14 +17166,6 @@
           "date": "Mon Oct 12 02:21:59 2026 +0000",
           "timestamp": 1791771719,
           "url": "https://github.com/crdroidandroid/android_hardware_lineage_interfaces/commit/4e6f5eb"
-        },
-        {
-          "sha": "8e74530",
-          "message": "power-libperfmgr: Add readproc group to service",
-          "author": "Khargosxh18",
-          "date": "Sat Sep 19 18:46:57 2026 +0530",
-          "timestamp": 1789823817,
-          "url": "https://github.com/crdroidandroid/android_hardware_lineage_interfaces/commit/8e74530"
         }
       ]
     },
@@ -17420,6 +17388,103 @@
       ]
     },
     {
+      "name": "LineageOS/android_hardware_qcom_audio-ar",
+      "path": "hardware/qcom-caf/sm8850/audio/primary-hal",
+      "repo_url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar",
+      "remote": "github",
+      "commit_count": 11,
+      "commits": [
+        {
+          "sha": "e54a031",
+          "message": "Merge tag 'AUDIO_HANDSET.LA.11.0.r1-12900-kaanapali.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.11.0.r1-12900-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Mon Nov 30 09:13:54 2026 +0200",
+          "timestamp": 1796022834,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/e54a031"
+        },
+        {
+          "sha": "2e0c276",
+          "message": "Revert \"ahal : audio usecase changes for VTS testcase\"",
+          "author": "Narreddy Narayanareddy Siva Sai Charan Reddy",
+          "date": "Mon Nov 2 01:07:48 2026 -0800",
+          "timestamp": 1793610468,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/2e0c276"
+        },
+        {
+          "sha": "dda0882",
+          "message": "Merge af9fbe191ca4437435f29d558ced1e135ddd3d70 on remote branch",
+          "author": "Linux Build Service Account",
+          "date": "Sun Oct 18 02:03:50 2026 -0700",
+          "timestamp": 1792314230,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/dda0882"
+        },
+        {
+          "sha": "af9fbe1",
+          "message": "Merge \"Core: Telephony: Fix TX device routing after usb device disconnect\"",
+          "author": "CI Build Service",
+          "date": "Sun Oct 4 23:41:31 2026 -0700",
+          "timestamp": 1791182491,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/af9fbe1"
+        },
+        {
+          "sha": "e65013b",
+          "message": "Merge \"ahal: config changes to support dummy device on bengal_scubaidp\"",
+          "author": "CI Build Service",
+          "date": "Sun Oct 4 23:41:31 2026 -0700",
+          "timestamp": 1791182491,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/e65013b"
+        },
+        {
+          "sha": "24ecd56",
+          "message": "Merge \"ahal : audio usecase changes for VTS testcase\"",
+          "author": "CI Build Service",
+          "date": "Sun Oct 4 23:41:31 2026 -0700",
+          "timestamp": 1791182491,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/24ecd56"
+        },
+        {
+          "sha": "c2b2ee2",
+          "message": "Merge \"effects: dynamic load for effect libs\"",
+          "author": "CI Build Service",
+          "date": "Sun Oct 4 19:02:04 2026 -0700",
+          "timestamp": 1791165724,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/c2b2ee2"
+        },
+        {
+          "sha": "a6557bc",
+          "message": "Core: Telephony: Fix TX device routing after usb device disconnect",
+          "author": "Kunlei Zhang",
+          "date": "Tue Sep 29 14:31:01 2026 +0530",
+          "timestamp": 1790672461,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/a6557bc"
+        },
+        {
+          "sha": "a820de5",
+          "message": "ahal : audio usecase changes for VTS testcase",
+          "author": "Vasantha Kumar Raju Angappan",
+          "date": "Mon Sep 28 02:00:06 2026 -0700",
+          "timestamp": 1790586006,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/a820de5"
+        },
+        {
+          "sha": "adc0fb9",
+          "message": "Merge tag 'AUDIO_HANDSET.LA.11.0.r1-12300-kaanapali.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.11.0.r1-12300-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Sun Sep 27 15:42:47 2026 +0300",
+          "timestamp": 1790512967,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/adc0fb9"
+        },
+        {
+          "sha": "b220b50",
+          "message": "audio-hal: Disable Compress offload for tiny variants.",
+          "author": "Harsha Vardhan",
+          "date": "Fri Sep 25 05:32:12 2026 -0700",
+          "timestamp": 1790339532,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/b220b50"
+        }
+      ]
+    },
+    {
       "name": "LineageOS/android_packages_apps_TvSettings",
       "path": "packages/apps/TvSettings",
       "repo_url": "https://github.com/LineageOS/android_packages_apps_TvSettings",
@@ -17513,6 +17578,95 @@
           "date": "Wed Oct 7 20:04:12 2026 +0000",
           "timestamp": 1791403452,
           "url": "https://github.com/LineageOS/android_packages_apps_TvSettings/commit/f9a35ea"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_device_qcom_sepolicy_vndr",
+      "path": "device/qcom/sepolicy_vndr/sm8850",
+      "repo_url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr",
+      "remote": "github",
+      "commit_count": 10,
+      "commits": [
+        {
+          "sha": "5a826d9",
+          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-22400-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-22400-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Mon Nov 30 09:15:38 2026 +0200",
+          "timestamp": 1796022938,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/5a826d9"
+        },
+        {
+          "sha": "2c5e312",
+          "message": "sepolicy: Allow vendor_qti_init_shell getattr on rtc_device",
+          "author": "Srikanya",
+          "date": "Mon Nov 2 17:59:58 2026 -0800",
+          "timestamp": 1793671198,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/2c5e312"
+        },
+        {
+          "sha": "c8ef7a6",
+          "message": "Merge 3d29df33773c74d92068f87b90a386cc5b6d6e6d on remote branch",
+          "author": "Linux Build Service Account",
+          "date": "Sun Oct 18 02:16:32 2026 -0700",
+          "timestamp": 1792314992,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/c8ef7a6"
+        },
+        {
+          "sha": "520af59",
+          "message": "sepolicy: Label nfc2 nxp HAL",
+          "author": "LuK1337",
+          "date": "Sun Oct 4 08:52:55 2026 +0200",
+          "timestamp": 1791096775,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/520af59"
+        },
+        {
+          "sha": "08110cc",
+          "message": "AVF: early_virtmgr -> early_virtmgr_domain",
+          "author": "LuK1337",
+          "date": "Tue Sep 29 02:04:25 2026 +0300",
+          "timestamp": 1790636665,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/08110cc"
+        },
+        {
+          "sha": "fa75ec0",
+          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-20500-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-20500-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Tue Sep 29 02:03:46 2026 +0300",
+          "timestamp": 1790636626,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/fa75ec0"
+        },
+        {
+          "sha": "3b3a747",
+          "message": "sepolicy: Allow QMS to read SSR properties",
+          "author": "chandu078",
+          "date": "Sun Sep 27 12:40:27 2026 +0200",
+          "timestamp": 1790505627,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/3b3a747"
+        },
+        {
+          "sha": "73d4daa",
+          "message": "sepolicy: canoe: Fix EUD extcon labeling",
+          "author": "chandu078",
+          "date": "Sun Sep 27 06:46:46 2026 +0000",
+          "timestamp": 1790491606,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/73d4daa"
+        },
+        {
+          "sha": "3d29df3",
+          "message": "Merge \"sepolicy_vndr: Add AIDL qteeconnector sepolicy for bengal612s\"",
+          "author": "CI Build Service",
+          "date": "Wed Sep 23 08:08:07 2026 -0700",
+          "timestamp": 1790176087,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/3d29df3"
+        },
+        {
+          "sha": "64bf762",
+          "message": "sepolicy_vndr: label wakeup node under sysfs_wakeup.",
+          "author": "Rajavenu Kyatham",
+          "date": "Wed Sep 23 15:17:51 2026 +0530",
+          "timestamp": 1790156871,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/64bf762"
         }
       ]
     },
@@ -17691,6 +17845,95 @@
           "date": "Sun Sep 27 15:38:42 2026 +0300",
           "timestamp": 1790512722,
           "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/58d8300"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_vendor_qcom_opensource_arpal-lx",
+      "path": "hardware/qcom-caf/sm8850/audio/pal",
+      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx",
+      "remote": "github",
+      "commit_count": 10,
+      "commits": [
+        {
+          "sha": "b068316",
+          "message": "Revert \"pal: Move mute/unmute logic to Stream for device rotation\"",
+          "author": "LuK1337",
+          "date": "Fri Dec 11 23:22:13 2026 +0100",
+          "timestamp": 1797027733,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/b068316"
+        },
+        {
+          "sha": "3bad86f",
+          "message": "fixup! pal: KW Fix to initialize pcmDevIdsRx",
+          "author": "LuK1337",
+          "date": "Fri Dec 11 23:20:10 2026 +0100",
+          "timestamp": 1797027610,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/3bad86f"
+        },
+        {
+          "sha": "8ea04d8",
+          "message": "Merge tag 'AUDIO_HANDSET.LA.11.0.r1-12900-kaanapali.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.11.0.r1-12900-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Mon Nov 30 09:13:54 2026 +0200",
+          "timestamp": 1796022834,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/8ea04d8"
+        },
+        {
+          "sha": "591c4a1",
+          "message": "pal: Let a device declare extra Stream and PayloadBuilder members",
+          "author": "chandu078",
+          "date": "Mon Oct 26 17:43:49 2026 +0000",
+          "timestamp": 1793036629,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/591c4a1"
+        },
+        {
+          "sha": "6ef350d",
+          "message": "Merge e5473a9e55c69b525c9d482466db576e24bf3aa3 on remote branch",
+          "author": "Linux Build Service Account",
+          "date": "Sun Oct 18 02:04:01 2026 -0700",
+          "timestamp": 1792314241,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/6ef350d"
+        },
+        {
+          "sha": "e5473a9",
+          "message": "Merge \"pal: KW Fix to initialize pcmDevIdsRx\"",
+          "author": "CI Build Service",
+          "date": "Sun Oct 4 23:41:30 2026 -0700",
+          "timestamp": 1791182490,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/e5473a9"
+        },
+        {
+          "sha": "fdb2b11",
+          "message": "Merge \"PAL: rm: defer LL devSwitch for wired-headset voice call to post-start\"",
+          "author": "CI Build Service",
+          "date": "Sun Oct 4 19:02:04 2026 -0700",
+          "timestamp": 1791165724,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/fdb2b11"
+        },
+        {
+          "sha": "b4696a1",
+          "message": "Merge \"pal: Add callback handling for pal_stream_start failure\"",
+          "author": "CI Build Service",
+          "date": "Sun Oct 4 08:46:51 2026 -0700",
+          "timestamp": 1791128811,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/b4696a1"
+        },
+        {
+          "sha": "846fad8",
+          "message": "pal: resource_manager: Fix audio routing after call hangup",
+          "author": "Kunlei Zhang",
+          "date": "Tue Sep 22 13:43:43 2026 +0800",
+          "timestamp": 1790055823,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/846fad8"
+        },
+        {
+          "sha": "4686285",
+          "message": "pal: Add callback handling for pal_stream_start failure",
+          "author": "Ritu Sharma",
+          "date": "Mon Sep 21 03:15:07 2026 -0700",
+          "timestamp": 1789985707,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/4686285"
         }
       ]
     },
@@ -19365,63 +19608,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_external_chromium-webview_prebuilt_arm",
-      "path": "external/chromium-webview/prebuilt/arm",
-      "repo_url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm",
-      "remote": "github",
-      "commit_count": 6,
-      "commits": [
-        {
-          "sha": "322d49c",
-          "message": "Update Chromium Webview arm to 159.0.8154.80",
-          "author": "Kevin F. Haggerty",
-          "date": "Thu Dec 10 15:35:16 2026 -0700",
-          "timestamp": 1796942116,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/322d49c"
-        },
-        {
-          "sha": "1ff4f09",
-          "message": "Update Chromium Webview arm to 158.0.8127.92",
-          "author": "Kevin F. Haggerty",
-          "date": "Wed Nov 25 19:56:27 2026 -0700",
-          "timestamp": 1795661787,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/1ff4f09"
-        },
-        {
-          "sha": "1c11dff",
-          "message": "Update Chromium Webview arm to 157.0.8103.78",
-          "author": "Kevin F. Haggerty",
-          "date": "Fri Nov 13 07:46:58 2026 -0700",
-          "timestamp": 1794581218,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/1c11dff"
-        },
-        {
-          "sha": "472d0ac",
-          "message": "Update Chromium Webview arm to 156.0.8078.47",
-          "author": "Kevin F. Haggerty",
-          "date": "Wed Oct 21 21:18:02 2026 -0600",
-          "timestamp": 1792639082,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/472d0ac"
-        },
-        {
-          "sha": "170e899",
-          "message": "Update Chromium Webview arm to 155.0.8059.39",
-          "author": "Kevin F. Haggerty",
-          "date": "Fri Oct 9 16:21:40 2026 -0600",
-          "timestamp": 1791584500,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/170e899"
-        },
-        {
-          "sha": "fd29391",
-          "message": "Update Chromium Webview arm to 154.0.8037.57",
-          "author": "Kevin F. Haggerty",
-          "date": "Fri Sep 25 20:23:39 2026 -0600",
-          "timestamp": 1790389419,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/fd29391"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_external_chromium-webview_patches",
       "path": "external/chromium-webview/patches",
       "repo_url": "https://github.com/LineageOS/android_external_chromium-webview_patches",
@@ -19479,59 +19665,59 @@
       ]
     },
     {
-      "name": "LineageOS/android_external_chromium-webview_prebuilt_arm64",
-      "path": "external/chromium-webview/prebuilt/arm64",
-      "repo_url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64",
+      "name": "LineageOS/android_external_chromium-webview_prebuilt_arm",
+      "path": "external/chromium-webview/prebuilt/arm",
+      "repo_url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm",
       "remote": "github",
       "commit_count": 6,
       "commits": [
         {
-          "sha": "64d4503",
-          "message": "Update Chromium Webview arm64 to 159.0.8154.80",
+          "sha": "322d49c",
+          "message": "Update Chromium Webview arm to 159.0.8154.80",
           "author": "Kevin F. Haggerty",
-          "date": "Thu Dec 10 15:44:12 2026 -0700",
-          "timestamp": 1796942652,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/64d4503"
+          "date": "Thu Dec 10 15:35:16 2026 -0700",
+          "timestamp": 1796942116,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/322d49c"
         },
         {
-          "sha": "44937cd",
-          "message": "Update Chromium Webview arm64 to 158.0.8127.92",
+          "sha": "1ff4f09",
+          "message": "Update Chromium Webview arm to 158.0.8127.92",
           "author": "Kevin F. Haggerty",
-          "date": "Wed Nov 25 20:19:21 2026 -0700",
-          "timestamp": 1795663161,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/44937cd"
+          "date": "Wed Nov 25 19:56:27 2026 -0700",
+          "timestamp": 1795661787,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/1ff4f09"
         },
         {
-          "sha": "c6efd19",
-          "message": "Update Chromium Webview arm64 to 157.0.8103.78",
+          "sha": "1c11dff",
+          "message": "Update Chromium Webview arm to 157.0.8103.78",
           "author": "Kevin F. Haggerty",
-          "date": "Fri Nov 13 08:01:50 2026 -0700",
-          "timestamp": 1794582110,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/c6efd19"
+          "date": "Fri Nov 13 07:46:58 2026 -0700",
+          "timestamp": 1794581218,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/1c11dff"
         },
         {
-          "sha": "5de662a",
-          "message": "Update Chromium Webview arm64 to 156.0.8078.47",
+          "sha": "472d0ac",
+          "message": "Update Chromium Webview arm to 156.0.8078.47",
           "author": "Kevin F. Haggerty",
-          "date": "Wed Oct 21 21:28:27 2026 -0600",
-          "timestamp": 1792639707,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/5de662a"
+          "date": "Wed Oct 21 21:18:02 2026 -0600",
+          "timestamp": 1792639082,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/472d0ac"
         },
         {
-          "sha": "604ad4c",
-          "message": "Update Chromium Webview arm64 to 155.0.8059.39",
+          "sha": "170e899",
+          "message": "Update Chromium Webview arm to 155.0.8059.39",
           "author": "Kevin F. Haggerty",
-          "date": "Fri Oct 9 17:50:12 2026 -0600",
-          "timestamp": 1791589812,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/604ad4c"
+          "date": "Fri Oct 9 16:21:40 2026 -0600",
+          "timestamp": 1791584500,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/170e899"
         },
         {
-          "sha": "394b243",
-          "message": "Update Chromium Webview arm64 to 154.0.8037.57",
+          "sha": "fd29391",
+          "message": "Update Chromium Webview arm to 154.0.8037.57",
           "author": "Kevin F. Haggerty",
-          "date": "Fri Sep 25 20:36:45 2026 -0600",
-          "timestamp": 1790390205,
-          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/394b243"
+          "date": "Fri Sep 25 20:23:39 2026 -0600",
+          "timestamp": 1790389419,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm/commit/fd29391"
         }
       ]
     },
@@ -19589,6 +19775,63 @@
           "date": "Fri Sep 25 20:24:02 2026 -0600",
           "timestamp": 1790389442,
           "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_x86/commit/79bba09"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_external_chromium-webview_prebuilt_arm64",
+      "path": "external/chromium-webview/prebuilt/arm64",
+      "repo_url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64",
+      "remote": "github",
+      "commit_count": 6,
+      "commits": [
+        {
+          "sha": "64d4503",
+          "message": "Update Chromium Webview arm64 to 159.0.8154.80",
+          "author": "Kevin F. Haggerty",
+          "date": "Thu Dec 10 15:44:12 2026 -0700",
+          "timestamp": 1796942652,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/64d4503"
+        },
+        {
+          "sha": "44937cd",
+          "message": "Update Chromium Webview arm64 to 158.0.8127.92",
+          "author": "Kevin F. Haggerty",
+          "date": "Wed Nov 25 20:19:21 2026 -0700",
+          "timestamp": 1795663161,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/44937cd"
+        },
+        {
+          "sha": "c6efd19",
+          "message": "Update Chromium Webview arm64 to 157.0.8103.78",
+          "author": "Kevin F. Haggerty",
+          "date": "Fri Nov 13 08:01:50 2026 -0700",
+          "timestamp": 1794582110,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/c6efd19"
+        },
+        {
+          "sha": "5de662a",
+          "message": "Update Chromium Webview arm64 to 156.0.8078.47",
+          "author": "Kevin F. Haggerty",
+          "date": "Wed Oct 21 21:28:27 2026 -0600",
+          "timestamp": 1792639707,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/5de662a"
+        },
+        {
+          "sha": "604ad4c",
+          "message": "Update Chromium Webview arm64 to 155.0.8059.39",
+          "author": "Kevin F. Haggerty",
+          "date": "Fri Oct 9 17:50:12 2026 -0600",
+          "timestamp": 1791589812,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/604ad4c"
+        },
+        {
+          "sha": "394b243",
+          "message": "Update Chromium Webview arm64 to 154.0.8037.57",
+          "author": "Kevin F. Haggerty",
+          "date": "Fri Sep 25 20:36:45 2026 -0600",
+          "timestamp": 1790390205,
+          "url": "https://github.com/LineageOS/android_external_chromium-webview_prebuilt_arm64/commit/394b243"
         }
       ]
     },
@@ -20277,55 +20520,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_device_qcom_sepolicy_vndr",
-      "path": "device/qcom/sepolicy_vndr/sm8850",
-      "repo_url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr",
-      "remote": "github",
-      "commit_count": 5,
-      "commits": [
-        {
-          "sha": "520af59",
-          "message": "sepolicy: Label nfc2 nxp HAL",
-          "author": "LuK1337",
-          "date": "Sun Oct 4 08:52:55 2026 +0200",
-          "timestamp": 1791096775,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/520af59"
-        },
-        {
-          "sha": "08110cc",
-          "message": "AVF: early_virtmgr -> early_virtmgr_domain",
-          "author": "LuK1337",
-          "date": "Tue Sep 29 02:04:25 2026 +0300",
-          "timestamp": 1790636665,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/08110cc"
-        },
-        {
-          "sha": "fa75ec0",
-          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-20500-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-20500-kaanapali.0",
-          "author": "Michael Bestas",
-          "date": "Tue Sep 29 02:03:46 2026 +0300",
-          "timestamp": 1790636626,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/fa75ec0"
-        },
-        {
-          "sha": "3b3a747",
-          "message": "sepolicy: Allow QMS to read SSR properties",
-          "author": "chandu078",
-          "date": "Sun Sep 27 12:40:27 2026 +0200",
-          "timestamp": 1790505627,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/3b3a747"
-        },
-        {
-          "sha": "73d4daa",
-          "message": "sepolicy: canoe: Fix EUD extcon labeling",
-          "author": "chandu078",
-          "date": "Sun Sep 27 06:46:46 2026 +0000",
-          "timestamp": 1790491606,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/73d4daa"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_external_cldr",
       "path": "external/cldr",
       "repo_url": "https://github.com/LineageOS/android_external_cldr",
@@ -20792,47 +20986,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_hardware_qcom_thermal",
-      "path": "hardware/qcom-caf/thermal",
-      "repo_url": "https://github.com/LineageOS/android_hardware_qcom_thermal",
-      "remote": "github",
-      "commit_count": 4,
-      "commits": [
-        {
-          "sha": "9f51820",
-          "message": "thermal-hal: Program trips where the hysteresis is still writable",
-          "author": "Bruno Martins",
-          "date": "Tue Dec 15 22:17:02 2026 +0000",
-          "timestamp": 1797373022,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_thermal/commit/9f51820"
-        },
-        {
-          "sha": "c7ae03c",
-          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-22400-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-22400-kaanapali.0",
-          "author": "Michael Bestas",
-          "date": "Mon Nov 30 09:47:24 2026 +0200",
-          "timestamp": 1796024844,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_thermal/commit/c7ae03c"
-        },
-        {
-          "sha": "e2ff2bb",
-          "message": "thermal-hal: Drop the boot-time restart",
-          "author": "Cosmin Tanislav",
-          "date": "Mon Nov 2 05:32:46 2026 +0200",
-          "timestamp": 1793590366,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_thermal/commit/e2ff2bb"
-        },
-        {
-          "sha": "94523ad",
-          "message": "Fix the retarget error by deleting the duplicates",
-          "author": "Venkatesh S Gowda",
-          "date": "Sat Sep 19 20:32:56 2026 +0530",
-          "timestamp": 1789830176,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_thermal/commit/94523ad"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_hardware_qcom_wlan",
       "path": "hardware/qcom-caf/wlan",
       "repo_url": "https://github.com/LineageOS/android_hardware_qcom_wlan",
@@ -21157,6 +21310,129 @@
           "date": "Tue Oct 13 10:34:05 2026 +0530",
           "timestamp": 1791867845,
           "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/6651285"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_vendor_qcom_opensource_agm",
+      "path": "hardware/qcom-caf/sm8850/audio/agm",
+      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm",
+      "remote": "github",
+      "commit_count": 4,
+      "commits": [
+        {
+          "sha": "2594485",
+          "message": "Merge tag 'AUDIO_HANDSET.LA.11.0.r1-12900-kaanapali.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.11.0.r1-12900-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Fri Dec 11 23:17:15 2026 +0100",
+          "timestamp": 1797027435,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/2594485"
+        },
+        {
+          "sha": "ffec752",
+          "message": "agm: harden ACDB tunnel param parsing OOB writes",
+          "author": "Farida Mogal",
+          "date": "Mon Nov 2 03:36:45 2026 -0800",
+          "timestamp": 1793619405,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/ffec752"
+        },
+        {
+          "sha": "9373447",
+          "message": "Merge 723923f0be86ecc17771192dbf9d9c256c6f1c23 on remote branch",
+          "author": "Linux Build Service Account",
+          "date": "Sun Oct 18 02:03:58 2026 -0700",
+          "timestamp": 1792314238,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/9373447"
+        },
+        {
+          "sha": "ddb4361",
+          "message": "Merge tag 'AUDIO_HANDSET.LA.11.0.r1-12300-kaanapali.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.11.0.r1-12300-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Sun Sep 27 15:42:47 2026 +0300",
+          "timestamp": 1790512967,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/ddb4361"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_vendor_qcom_opensource_audioreach-graphservices",
+      "path": "hardware/qcom-caf/sm8850/audio/graphservices",
+      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_audioreach-graphservices",
+      "remote": "github",
+      "commit_count": 4,
+      "commits": [
+        {
+          "sha": "72140d1",
+          "message": "Merge tag 'AUDIO_HANDSET.LA.11.0.r1-12900-kaanapali.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.11.0.r1-12900-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Mon Nov 30 09:13:56 2026 +0200",
+          "timestamp": 1796022836,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_audioreach-graphservices/commit/72140d1"
+        },
+        {
+          "sha": "7da33f6",
+          "message": "Merge d36e135b1cde88c17dc6446b0cf35cf9b0982f04 on remote branch",
+          "author": "Linux Build Service Account",
+          "date": "Sun Oct 18 02:04:10 2026 -0700",
+          "timestamp": 1792314250,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_audioreach-graphservices/commit/7da33f6"
+        },
+        {
+          "sha": "d36e135",
+          "message": "Merge \"gsl: Fix incorrect goto causing early exit from per-proc persist cal loop\"",
+          "author": "CI Build Service",
+          "date": "Sun Oct 4 08:46:51 2026 -0700",
+          "timestamp": 1791128811,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_audioreach-graphservices/commit/d36e135"
+        },
+        {
+          "sha": "766bc0a",
+          "message": "gsl: Fix incorrect goto causing early exit from per-proc persist cal loop",
+          "author": "Nagarur Madhusudhan",
+          "date": "Tue Sep 22 09:18:13 2026 -0700",
+          "timestamp": 1790093893,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_audioreach-graphservices/commit/766bc0a"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_vendor_qcom_opensource_dataipa",
+      "path": "hardware/qcom-caf/sm8850/dataipa",
+      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_dataipa",
+      "remote": "github",
+      "commit_count": 4,
+      "commits": [
+        {
+          "sha": "20f3693",
+          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-22400-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-22400-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Mon Nov 30 09:15:37 2026 +0200",
+          "timestamp": 1796022937,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_dataipa/commit/20f3693"
+        },
+        {
+          "sha": "059050f",
+          "message": "Merge 7ac2556fa4ed29769eaff8832f73ce7799ba2a19 on remote branch",
+          "author": "Linux Build Service Account",
+          "date": "Sun Oct 18 02:16:40 2026 -0700",
+          "timestamp": 1792315000,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_dataipa/commit/059050f"
+        },
+        {
+          "sha": "7ac2556",
+          "message": "dataipa: register rmnet NAPI during WWAN open",
+          "author": "Pavan Kumar M",
+          "date": "Tue Sep 29 03:21:23 2026 -0700",
+          "timestamp": 1790677283,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_dataipa/commit/7ac2556"
+        },
+        {
+          "sha": "4b9d4ec",
+          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-20500-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-20500-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Sun Sep 27 15:43:00 2026 +0300",
+          "timestamp": 1790512980,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_dataipa/commit/4b9d4ec"
         }
       ]
     },
@@ -21486,6 +21762,39 @@
           "date": "Sun Oct 25 11:08:18 2026 +0100",
           "timestamp": 1792922898,
           "url": "https://github.com/LineageOS/android_hardware_qcom_display/commit/c4aa370"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_hardware_qcom_thermal",
+      "path": "hardware/qcom-caf/thermal",
+      "repo_url": "https://github.com/LineageOS/android_hardware_qcom_thermal",
+      "remote": "github",
+      "commit_count": 3,
+      "commits": [
+        {
+          "sha": "9f51820",
+          "message": "thermal-hal: Program trips where the hysteresis is still writable",
+          "author": "Bruno Martins",
+          "date": "Tue Dec 15 22:17:02 2026 +0000",
+          "timestamp": 1797373022,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_thermal/commit/9f51820"
+        },
+        {
+          "sha": "c7ae03c",
+          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-22400-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-22400-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Mon Nov 30 09:47:24 2026 +0200",
+          "timestamp": 1796024844,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_thermal/commit/c7ae03c"
+        },
+        {
+          "sha": "e2ff2bb",
+          "message": "thermal-hal: Drop the boot-time restart",
+          "author": "Cosmin Tanislav",
+          "date": "Mon Nov 2 05:32:46 2026 +0200",
+          "timestamp": 1793590366,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_thermal/commit/e2ff2bb"
         }
       ]
     },
@@ -22287,23 +22596,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_device_generic_car",
-      "path": "device/generic/car",
-      "repo_url": "https://github.com/LineageOS/android_device_generic_car",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "ac1078d",
-          "message": "car_emulator_vendor: Add the required namespace for camera emulation",
-          "author": "Akash Suresh",
-          "date": "Sun Sep 27 11:19:28 2026 +0530",
-          "timestamp": 1790488168,
-          "url": "https://github.com/LineageOS/android_device_generic_car/commit/ac1078d"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_device_generic_goldfish",
       "path": "device/generic/goldfish",
       "repo_url": "https://github.com/LineageOS/android_device_generic_goldfish",
@@ -22317,6 +22609,23 @@
           "date": "Wed Dec 2 05:11:45 2026 +0000",
           "timestamp": 1796188305,
           "url": "https://github.com/LineageOS/android_device_generic_goldfish/commit/6efd5b0"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_device_generic_car",
+      "path": "device/generic/car",
+      "repo_url": "https://github.com/LineageOS/android_device_generic_car",
+      "remote": "github",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "ac1078d",
+          "message": "car_emulator_vendor: Add the required namespace for camera emulation",
+          "author": "Akash Suresh",
+          "date": "Sun Sep 27 11:19:28 2026 +0530",
+          "timestamp": 1790488168,
+          "url": "https://github.com/LineageOS/android_device_generic_car/commit/ac1078d"
         }
       ]
     },
@@ -22457,23 +22766,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_external_tinycompress",
-      "path": "external/tinycompress",
-      "repo_url": "https://github.com/LineageOS/android_external_tinycompress",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "495893e",
-          "message": "Conditionally revert \"tinycompress: do not loop in the compress read\"",
-          "author": "Jake Weinstein",
-          "date": "Tue Dec 8 09:45:39 2026 +0530",
-          "timestamp": 1796703339,
-          "url": "https://github.com/LineageOS/android_external_tinycompress/commit/495893e"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_external_setupcompat",
       "path": "external/setupcompat",
       "repo_url": "https://github.com/LineageOS/android_external_setupcompat",
@@ -22487,6 +22779,23 @@
           "date": "Tue Oct 13 12:45:34 2026 +0530",
           "timestamp": 1791875734,
           "url": "https://github.com/LineageOS/android_external_setupcompat/commit/15f79d6"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_external_tinycompress",
+      "path": "external/tinycompress",
+      "repo_url": "https://github.com/LineageOS/android_external_tinycompress",
+      "remote": "github",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "495893e",
+          "message": "Conditionally revert \"tinycompress: do not loop in the compress read\"",
+          "author": "Jake Weinstein",
+          "date": "Tue Dec 8 09:45:39 2026 +0530",
+          "timestamp": 1796703339,
+          "url": "https://github.com/LineageOS/android_external_tinycompress/commit/495893e"
         }
       ]
     },
@@ -22610,19 +22919,19 @@
       ]
     },
     {
-      "name": "LineageOS/android_hardware_qcom_audio-ar",
-      "path": "hardware/qcom-caf/sm8850/audio/primary-hal",
-      "repo_url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar",
+      "name": "LineageOS/android_packages_apps_EuiccPolicy",
+      "path": "packages/apps/EuiccPolicy",
+      "repo_url": "https://github.com/LineageOS/android_packages_apps_EuiccPolicy",
       "remote": "github",
       "commit_count": 1,
       "commits": [
         {
-          "sha": "adc0fb9",
-          "message": "Merge tag 'AUDIO_HANDSET.LA.11.0.r1-12300-kaanapali.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.11.0.r1-12300-kaanapali.0",
+          "sha": "3b3c28e",
+          "message": "EuiccPolicy: Always enable EUICC packages",
           "author": "Michael Bestas",
-          "date": "Sun Sep 27 15:42:47 2026 +0300",
-          "timestamp": 1790512967,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/adc0fb9"
+          "date": "Sun Oct 11 08:44:52 2026 +0000",
+          "timestamp": 1791708292,
+          "url": "https://github.com/LineageOS/android_packages_apps_EuiccPolicy/commit/3b3c28e"
         }
       ]
     },
@@ -22640,23 +22949,6 @@
           "date": "Sat Oct 17 23:34:02 2026 +0800",
           "timestamp": 1792251242,
           "url": "https://github.com/LineageOS/android_packages_apps_EmergencyInfo/commit/fc80d69"
-        }
-      ]
-    },
-    {
-      "name": "LineageOS/android_packages_apps_EuiccPolicy",
-      "path": "packages/apps/EuiccPolicy",
-      "repo_url": "https://github.com/LineageOS/android_packages_apps_EuiccPolicy",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "3b3c28e",
-          "message": "EuiccPolicy: Always enable EUICC packages",
-          "author": "Michael Bestas",
-          "date": "Sun Oct 11 08:44:52 2026 +0000",
-          "timestamp": 1791708292,
-          "url": "https://github.com/LineageOS/android_packages_apps_EuiccPolicy/commit/3b3c28e"
         }
       ]
     },
@@ -22882,23 +23174,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_packages_services_Car",
-      "path": "packages/services/Car",
-      "repo_url": "https://github.com/LineageOS/android_packages_services_Car",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "fb30106ac",
-          "message": "car: products: Remove dead car-ui-lib-portrait-proxyplugin package references",
-          "author": "Nolen Johnson",
-          "date": "Thu Dec 3 23:10:25 2026 -0500",
-          "timestamp": 1796357425,
-          "url": "https://github.com/LineageOS/android_packages_services_Car/commit/fb30106ac"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_system_apex",
       "path": "system/apex",
       "repo_url": "https://github.com/LineageOS/android_system_apex",
@@ -22933,6 +23208,23 @@
       ]
     },
     {
+      "name": "LineageOS/android_packages_services_Car",
+      "path": "packages/services/Car",
+      "repo_url": "https://github.com/LineageOS/android_packages_services_Car",
+      "remote": "github",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "fb30106ac",
+          "message": "car: products: Remove dead car-ui-lib-portrait-proxyplugin package references",
+          "author": "Nolen Johnson",
+          "date": "Thu Dec 3 23:10:25 2026 -0500",
+          "timestamp": 1796357425,
+          "url": "https://github.com/LineageOS/android_packages_services_Car/commit/fb30106ac"
+        }
+      ]
+    },
+    {
       "name": "LineageOS/android_trusty_user_base",
       "path": "trusty/user/base",
       "repo_url": "https://github.com/LineageOS/android_trusty_user_base",
@@ -22963,40 +23255,6 @@
           "date": "Mon Nov 2 10:32:39 2026 +0000",
           "timestamp": 1793615559,
           "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/01d9d52"
-        }
-      ]
-    },
-    {
-      "name": "LineageOS/android_vendor_qcom_opensource_agm",
-      "path": "hardware/qcom-caf/sm8850/audio/agm",
-      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "ddb4361",
-          "message": "Merge tag 'AUDIO_HANDSET.LA.11.0.r1-12300-kaanapali.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.11.0.r1-12300-kaanapali.0",
-          "author": "Michael Bestas",
-          "date": "Sun Sep 27 15:42:47 2026 +0300",
-          "timestamp": 1790512967,
-          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/ddb4361"
-        }
-      ]
-    },
-    {
-      "name": "LineageOS/android_vendor_qcom_opensource_arpal-lx",
-      "path": "hardware/qcom-caf/sm8850/audio/pal",
-      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "591c4a1",
-          "message": "pal: Let a device declare extra Stream and PayloadBuilder members",
-          "author": "chandu078",
-          "date": "Mon Oct 26 17:43:49 2026 +0000",
-          "timestamp": 1793036629,
-          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/591c4a1"
         }
       ]
     },
@@ -23103,23 +23361,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_vendor_qcom_opensource_dataipa",
-      "path": "hardware/qcom-caf/sm8850/dataipa",
-      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_dataipa",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "4b9d4ec",
-          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-20500-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-20500-kaanapali.0",
-          "author": "Michael Bestas",
-          "date": "Sun Sep 27 15:43:00 2026 +0300",
-          "timestamp": 1790512980,
-          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_dataipa/commit/4b9d4ec"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_vendor_qcom_opensource_display-intf",
       "path": "hardware/qcom-caf/sm8750/display/intf",
       "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_display-intf",
@@ -23188,19 +23429,19 @@
       ]
     },
     {
-      "name": "crdroidandroid/android_packages_modules_Connectivity",
-      "path": "packages/modules/Connectivity",
-      "repo_url": "https://github.com/crdroidandroid/android_packages_modules_Connectivity",
+      "name": "crdroidandroid/android_external_skia",
+      "path": "external/skia",
+      "repo_url": "https://github.com/crdroidandroid/android_external_skia",
       "remote": "crdroid",
       "commit_count": 1,
       "commits": [
         {
-          "sha": "67ba40de",
-          "message": "Hide VPN from the apps",
-          "author": "Red 42",
-          "date": "Fri Nov 6 03:01:27 2026 +0530",
-          "timestamp": 1793914287,
-          "url": "https://github.com/crdroidandroid/android_packages_modules_Connectivity/commit/67ba40de"
+          "sha": "8829543",
+          "message": "[ganesh] Disable the tessellation path renderer on Adreno 508",
+          "author": "Gonzalo Daroqui",
+          "date": "Fri Dec 18 22:16:37 2026 +0530",
+          "timestamp": 1797612397,
+          "url": "https://github.com/crdroidandroid/android_external_skia/commit/8829543"
         }
       ]
     },
@@ -23218,6 +23459,23 @@
           "date": "Thu Dec 3 22:20:23 2026 +0530",
           "timestamp": 1796316623,
           "url": "https://github.com/crdroidandroid/android_packages_modules_RemoteKeyProvisioning/commit/7ea1d14"
+        }
+      ]
+    },
+    {
+      "name": "crdroidandroid/android_packages_modules_Connectivity",
+      "path": "packages/modules/Connectivity",
+      "repo_url": "https://github.com/crdroidandroid/android_packages_modules_Connectivity",
+      "remote": "crdroid",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "67ba40de",
+          "message": "Hide VPN from the apps",
+          "author": "Red 42",
+          "date": "Fri Nov 6 03:01:27 2026 +0530",
+          "timestamp": 1793914287,
+          "url": "https://github.com/crdroidandroid/android_packages_modules_Connectivity/commit/67ba40de"
         }
       ]
     }
