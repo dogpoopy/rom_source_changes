@@ -1,10 +1,10 @@
 {
   "rom_id": "pos",
   "branch": "seventeen",
-  "generated_at": "2026-12-22T05:30:02.486766+00:00",
-  "since_date": "2026-09-23",
-  "total_projects": 117,
-  "total_commits": 560,
+  "generated_at": "2026-12-23T04:45:15.631596+00:00",
+  "since_date": "2026-09-24",
+  "total_projects": 118,
+  "total_commits": 574,
   "projects": [
     {
       "name": "PixelOS-AOSP/android_frameworks_base",
@@ -452,7 +452,7 @@
       "path": "vendor/lineage",
       "repo_url": "https://github.com/PixelOS-AOSP/android_vendor_lineage",
       "remote": "github",
-      "commit_count": 46,
+      "commit_count": 45,
       "commits": [
         {
           "sha": "3f73ef0",
@@ -813,14 +813,6 @@
           "date": "Thu Sep 24 06:53:48 2026 +0000",
           "timestamp": 1790232828,
           "url": "https://github.com/PixelOS-AOSP/android_vendor_lineage/commit/8bf4dfd"
-        },
-        {
-          "sha": "c42f327",
-          "message": "kernel: Fix ignored SYSTEM_KERNEL_MODULES_LOAD in bazel builds",
-          "author": "Bruno Martins",
-          "date": "Thu Sep 24 01:58:53 2026 +0000",
-          "timestamp": 1790215133,
-          "url": "https://github.com/PixelOS-AOSP/android_vendor_lineage/commit/c42f327"
         }
       ]
     },
@@ -829,8 +821,16 @@
       "path": "device/qcom/sepolicy_vndr/legacy-um",
       "repo_url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr",
       "remote": "lineageos",
-      "commit_count": 19,
+      "commit_count": 20,
       "commits": [
+        {
+          "sha": "a505e31",
+          "message": "sepolicy: Label multiimgoem/multiimgqti for trinket",
+          "author": "Tuan Anh",
+          "date": "Tue Dec 22 09:38:52 2026 +0700",
+          "timestamp": 1797907132,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/a505e31"
+        },
         {
           "sha": "998bada",
           "message": "common: Silence wfdservice default_android_service denial",
@@ -1882,6 +1882,200 @@
     },
     {
       "name": "LineageOS/android_hardware_qcom_audio-ar",
+      "path": "hardware/qcom-caf/sm8450-6.6/audio/primary-hal",
+      "repo_url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar",
+      "remote": "lineageos",
+      "commit_count": 11,
+      "commits": [
+        {
+          "sha": "0d5a351",
+          "message": "Resolve compilation errors with C++ upgrade",
+          "author": "Xhoendi Collaku",
+          "date": "Tue Dec 22 10:24:07 2026 +0100",
+          "timestamp": 1797931447,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/0d5a351"
+        },
+        {
+          "sha": "62783f8",
+          "message": "audio-ar: Bump VINTF fragments to current",
+          "author": "Alexander Koskovich",
+          "date": "Sun Oct 11 21:34:03 2026 -0400",
+          "timestamp": 1791768843,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/62783f8"
+        },
+        {
+          "sha": "344238d",
+          "message": "effect: Update the Effects version",
+          "author": "Ajender Reddy",
+          "date": "Sun Oct 11 21:27:12 2026 -0400",
+          "timestamp": 1791768432,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/344238d"
+        },
+        {
+          "sha": "b630283",
+          "message": "core: update device manifest IModule/* and IConfig/default",
+          "author": "Ajender Reddy",
+          "date": "Sun Oct 11 21:26:47 2026 -0400",
+          "timestamp": 1791768407,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/b630283"
+        },
+        {
+          "sha": "c9d01fc",
+          "message": "effects: Support effect destroy at any state",
+          "author": "Jaideep Sharma",
+          "date": "Thu Oct 8 08:53:13 2026 -0400",
+          "timestamp": 1791463993,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/c9d01fc"
+        },
+        {
+          "sha": "39039dc",
+          "message": "core: Fix range-loop-construct error",
+          "author": "Alexander Koskovich",
+          "date": "Mon Oct 5 15:33:15 2026 +0000",
+          "timestamp": 1791214395,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/39039dc"
+        },
+        {
+          "sha": "e48bbb9",
+          "message": "core: Add getFlushFromFrameSupport and mark unsupported",
+          "author": "Alexander Koskovich",
+          "date": "Mon Oct 5 15:33:15 2026 +0000",
+          "timestamp": 1791214395,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/e48bbb9"
+        },
+        {
+          "sha": "b789ea1",
+          "message": "core: Account for 'acnMask'",
+          "author": "Alexander Koskovich",
+          "date": "Mon Oct 5 15:33:15 2026 +0000",
+          "timestamp": 1791214395,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/b789ea1"
+        },
+        {
+          "sha": "6baaef7",
+          "message": "core: Select parrot VINTF fragment for taro (cape|waipio)",
+          "author": "Alexander Koskovich",
+          "date": "Mon Oct 5 15:32:38 2026 +0000",
+          "timestamp": 1791214358,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/6baaef7"
+        },
+        {
+          "sha": "ba17919",
+          "message": "core: Implement createMmapBuffer via getParameters",
+          "author": "Jaideep Sharma",
+          "date": "Mon Oct 5 15:32:38 2026 +0000",
+          "timestamp": 1791214358,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/ba17919"
+        },
+        {
+          "sha": "58d8300",
+          "message": "Merge tag 'LA.VENDOR.15.4.1.r1-11800-WAIPIO.QSSI16.0' into staging/lineage-24.0_merge-LA.VENDOR.15.4.1.r1-11800-WAIPIO.QSSI16.0",
+          "author": "Michael Bestas",
+          "date": "Sun Sep 27 15:38:42 2026 +0300",
+          "timestamp": 1790512722,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/58d8300"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_hardware_qcom_audio-ar",
+      "path": "hardware/qcom-caf/sm8750/audio/primary-hal",
+      "repo_url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar",
+      "remote": "lineageos",
+      "commit_count": 11,
+      "commits": [
+        {
+          "sha": "aeb31fa",
+          "message": "audio-ar: Bump VINTF fragments to current",
+          "author": "Alexander Koskovich",
+          "date": "Tue Dec 22 10:00:48 2026 +0100",
+          "timestamp": 1797930048,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/aeb31fa"
+        },
+        {
+          "sha": "0feacc9",
+          "message": "effect: Update the Effects version",
+          "author": "Ajender Reddy",
+          "date": "Tue Dec 22 10:00:48 2026 +0100",
+          "timestamp": 1797930048,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/0feacc9"
+        },
+        {
+          "sha": "f55289e",
+          "message": "core: update device manifest IModule/* and IConfig/default",
+          "author": "Ajender Reddy",
+          "date": "Tue Dec 22 10:00:48 2026 +0100",
+          "timestamp": 1797930048,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/f55289e"
+        },
+        {
+          "sha": "624906f",
+          "message": "effects: Support effect destroy at any state",
+          "author": "Jaideep Sharma",
+          "date": "Tue Dec 22 10:00:48 2026 +0100",
+          "timestamp": 1797930048,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/624906f"
+        },
+        {
+          "sha": "e94370b",
+          "message": "core: Fix range-loop-construct error",
+          "author": "Alexander Koskovich",
+          "date": "Tue Dec 22 10:00:48 2026 +0100",
+          "timestamp": 1797930048,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/e94370b"
+        },
+        {
+          "sha": "b0dfe8a",
+          "message": "core: Add getFlushFromFrameSupport and mark unsupported",
+          "author": "Alexander Koskovich",
+          "date": "Tue Dec 22 10:00:48 2026 +0100",
+          "timestamp": 1797930048,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/b0dfe8a"
+        },
+        {
+          "sha": "cff3e62",
+          "message": "core: Account for 'acnMask'",
+          "author": "Alexander Koskovich",
+          "date": "Tue Dec 22 10:00:48 2026 +0100",
+          "timestamp": 1797930048,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/cff3e62"
+        },
+        {
+          "sha": "2109b78",
+          "message": "core: Implement createMmapBuffer via getParameters",
+          "author": "Jaideep Sharma",
+          "date": "Tue Dec 22 10:00:48 2026 +0100",
+          "timestamp": 1797930048,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/2109b78"
+        },
+        {
+          "sha": "3ca8d0f",
+          "message": "Resolve compilation errors with C++ upgrade",
+          "author": "Xhoendi Collaku",
+          "date": "Fri Dec 18 22:08:47 2026 +0100",
+          "timestamp": 1797628127,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/3ca8d0f"
+        },
+        {
+          "sha": "cb79bfb",
+          "message": "Merge tag 'AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0",
+          "author": "Michael Bestas",
+          "date": "Mon Nov 30 09:13:20 2026 +0200",
+          "timestamp": 1796022800,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/cb79bfb"
+        },
+        {
+          "sha": "04d083c",
+          "message": "Merge f4a1314ee4abb7703c93d0bc5f3308f49d0a6269 on remote branch",
+          "author": "Linux Build Service Account",
+          "date": "Tue Oct 6 02:25:05 2026 -0700",
+          "timestamp": 1791278705,
+          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/04d083c"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_hardware_qcom_audio-ar",
       "path": "hardware/qcom-caf/sm8850/audio/primary-hal",
       "repo_url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar",
       "remote": "lineageos",
@@ -1978,95 +2172,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_device_qcom_sepolicy_vndr",
-      "path": "device/qcom/sepolicy_vndr/sm8850",
-      "repo_url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr",
-      "remote": "lineageos",
-      "commit_count": 10,
-      "commits": [
-        {
-          "sha": "5a826d9",
-          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-22400-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-22400-kaanapali.0",
-          "author": "Michael Bestas",
-          "date": "Mon Nov 30 09:15:38 2026 +0200",
-          "timestamp": 1796022938,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/5a826d9"
-        },
-        {
-          "sha": "2c5e312",
-          "message": "sepolicy: Allow vendor_qti_init_shell getattr on rtc_device",
-          "author": "Srikanya",
-          "date": "Mon Nov 2 17:59:58 2026 -0800",
-          "timestamp": 1793671198,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/2c5e312"
-        },
-        {
-          "sha": "c8ef7a6",
-          "message": "Merge 3d29df33773c74d92068f87b90a386cc5b6d6e6d on remote branch",
-          "author": "Linux Build Service Account",
-          "date": "Sun Oct 18 02:16:32 2026 -0700",
-          "timestamp": 1792314992,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/c8ef7a6"
-        },
-        {
-          "sha": "520af59",
-          "message": "sepolicy: Label nfc2 nxp HAL",
-          "author": "LuK1337",
-          "date": "Sun Oct 4 08:52:55 2026 +0200",
-          "timestamp": 1791096775,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/520af59"
-        },
-        {
-          "sha": "08110cc",
-          "message": "AVF: early_virtmgr -> early_virtmgr_domain",
-          "author": "LuK1337",
-          "date": "Tue Sep 29 02:04:25 2026 +0300",
-          "timestamp": 1790636665,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/08110cc"
-        },
-        {
-          "sha": "fa75ec0",
-          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-20500-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-20500-kaanapali.0",
-          "author": "Michael Bestas",
-          "date": "Tue Sep 29 02:03:46 2026 +0300",
-          "timestamp": 1790636626,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/fa75ec0"
-        },
-        {
-          "sha": "3b3a747",
-          "message": "sepolicy: Allow QMS to read SSR properties",
-          "author": "chandu078",
-          "date": "Sun Sep 27 12:40:27 2026 +0200",
-          "timestamp": 1790505627,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/3b3a747"
-        },
-        {
-          "sha": "73d4daa",
-          "message": "sepolicy: canoe: Fix EUD extcon labeling",
-          "author": "chandu078",
-          "date": "Sun Sep 27 06:46:46 2026 +0000",
-          "timestamp": 1790491606,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/73d4daa"
-        },
-        {
-          "sha": "3d29df3",
-          "message": "Merge \"sepolicy_vndr: Add AIDL qteeconnector sepolicy for bengal612s\"",
-          "author": "CI Build Service",
-          "date": "Wed Sep 23 08:08:07 2026 -0700",
-          "timestamp": 1790176087,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/3d29df3"
-        },
-        {
-          "sha": "64bf762",
-          "message": "sepolicy_vndr: label wakeup node under sysfs_wakeup.",
-          "author": "Rajavenu Kyatham",
-          "date": "Wed Sep 23 15:17:51 2026 +0530",
-          "timestamp": 1790156871,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/64bf762"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_external_conscrypt",
       "path": "external/conscrypt",
       "repo_url": "https://github.com/LineageOS/android_external_conscrypt",
@@ -2152,95 +2257,6 @@
           "date": "Tue Oct 20 18:29:34 2026 +0200",
           "timestamp": 1792513774,
           "url": "https://github.com/LineageOS/android_external_conscrypt/commit/d4594bf"
-        }
-      ]
-    },
-    {
-      "name": "LineageOS/android_hardware_qcom_audio-ar",
-      "path": "hardware/qcom-caf/sm8450-6.6/audio/primary-hal",
-      "repo_url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar",
-      "remote": "lineageos",
-      "commit_count": 10,
-      "commits": [
-        {
-          "sha": "62783f8",
-          "message": "audio-ar: Bump VINTF fragments to current",
-          "author": "Alexander Koskovich",
-          "date": "Sun Oct 11 21:34:03 2026 -0400",
-          "timestamp": 1791768843,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/62783f8"
-        },
-        {
-          "sha": "344238d",
-          "message": "effect: Update the Effects version",
-          "author": "Ajender Reddy",
-          "date": "Sun Oct 11 21:27:12 2026 -0400",
-          "timestamp": 1791768432,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/344238d"
-        },
-        {
-          "sha": "b630283",
-          "message": "core: update device manifest IModule/* and IConfig/default",
-          "author": "Ajender Reddy",
-          "date": "Sun Oct 11 21:26:47 2026 -0400",
-          "timestamp": 1791768407,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/b630283"
-        },
-        {
-          "sha": "c9d01fc",
-          "message": "effects: Support effect destroy at any state",
-          "author": "Jaideep Sharma",
-          "date": "Thu Oct 8 08:53:13 2026 -0400",
-          "timestamp": 1791463993,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/c9d01fc"
-        },
-        {
-          "sha": "39039dc",
-          "message": "core: Fix range-loop-construct error",
-          "author": "Alexander Koskovich",
-          "date": "Mon Oct 5 15:33:15 2026 +0000",
-          "timestamp": 1791214395,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/39039dc"
-        },
-        {
-          "sha": "e48bbb9",
-          "message": "core: Add getFlushFromFrameSupport and mark unsupported",
-          "author": "Alexander Koskovich",
-          "date": "Mon Oct 5 15:33:15 2026 +0000",
-          "timestamp": 1791214395,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/e48bbb9"
-        },
-        {
-          "sha": "b789ea1",
-          "message": "core: Account for 'acnMask'",
-          "author": "Alexander Koskovich",
-          "date": "Mon Oct 5 15:33:15 2026 +0000",
-          "timestamp": 1791214395,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/b789ea1"
-        },
-        {
-          "sha": "6baaef7",
-          "message": "core: Select parrot VINTF fragment for taro (cape|waipio)",
-          "author": "Alexander Koskovich",
-          "date": "Mon Oct 5 15:32:38 2026 +0000",
-          "timestamp": 1791214358,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/6baaef7"
-        },
-        {
-          "sha": "ba17919",
-          "message": "core: Implement createMmapBuffer via getParameters",
-          "author": "Jaideep Sharma",
-          "date": "Mon Oct 5 15:32:38 2026 +0000",
-          "timestamp": 1791214358,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/ba17919"
-        },
-        {
-          "sha": "58d8300",
-          "message": "Merge tag 'LA.VENDOR.15.4.1.r1-11800-WAIPIO.QSSI16.0' into staging/lineage-24.0_merge-LA.VENDOR.15.4.1.r1-11800-WAIPIO.QSSI16.0",
-          "author": "Michael Bestas",
-          "date": "Sun Sep 27 15:38:42 2026 +0300",
-          "timestamp": 1790512722,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/58d8300"
         }
       ]
     },
@@ -2395,6 +2411,79 @@
           "date": "Tue Oct 6 13:35:38 2026 -0400",
           "timestamp": 1791308138,
           "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/a4ce773"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_device_qcom_sepolicy_vndr",
+      "path": "device/qcom/sepolicy_vndr/sm8850",
+      "repo_url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr",
+      "remote": "lineageos",
+      "commit_count": 8,
+      "commits": [
+        {
+          "sha": "5a826d9",
+          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-22400-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-22400-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Mon Nov 30 09:15:38 2026 +0200",
+          "timestamp": 1796022938,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/5a826d9"
+        },
+        {
+          "sha": "2c5e312",
+          "message": "sepolicy: Allow vendor_qti_init_shell getattr on rtc_device",
+          "author": "Srikanya",
+          "date": "Mon Nov 2 17:59:58 2026 -0800",
+          "timestamp": 1793671198,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/2c5e312"
+        },
+        {
+          "sha": "c8ef7a6",
+          "message": "Merge 3d29df33773c74d92068f87b90a386cc5b6d6e6d on remote branch",
+          "author": "Linux Build Service Account",
+          "date": "Sun Oct 18 02:16:32 2026 -0700",
+          "timestamp": 1792314992,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/c8ef7a6"
+        },
+        {
+          "sha": "520af59",
+          "message": "sepolicy: Label nfc2 nxp HAL",
+          "author": "LuK1337",
+          "date": "Sun Oct 4 08:52:55 2026 +0200",
+          "timestamp": 1791096775,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/520af59"
+        },
+        {
+          "sha": "08110cc",
+          "message": "AVF: early_virtmgr -> early_virtmgr_domain",
+          "author": "LuK1337",
+          "date": "Tue Sep 29 02:04:25 2026 +0300",
+          "timestamp": 1790636665,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/08110cc"
+        },
+        {
+          "sha": "fa75ec0",
+          "message": "Merge tag 'LA.VENDOR.16.2.0.r1-20500-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-20500-kaanapali.0",
+          "author": "Michael Bestas",
+          "date": "Tue Sep 29 02:03:46 2026 +0300",
+          "timestamp": 1790636626,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/fa75ec0"
+        },
+        {
+          "sha": "3b3a747",
+          "message": "sepolicy: Allow QMS to read SSR properties",
+          "author": "chandu078",
+          "date": "Sun Sep 27 12:40:27 2026 +0200",
+          "timestamp": 1790505627,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/3b3a747"
+        },
+        {
+          "sha": "73d4daa",
+          "message": "sepolicy: canoe: Fix EUD extcon labeling",
+          "author": "chandu078",
+          "date": "Sun Sep 27 06:46:46 2026 +0000",
+          "timestamp": 1790491606,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/73d4daa"
         }
       ]
     },
@@ -3645,6 +3734,88 @@
       ]
     },
     {
+      "name": "LineageOS/android_vendor_qcom_opensource_arpal-lx",
+      "path": "hardware/qcom-caf/sm8450-6.6/audio/pal",
+      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx",
+      "remote": "lineageos",
+      "commit_count": 4,
+      "commits": [
+        {
+          "sha": "1ba8209",
+          "message": "Dual mono feature cannot work",
+          "author": "Gayathri Chandramouli",
+          "date": "Tue Dec 22 17:26:19 2026 +0100",
+          "timestamp": 1797956779,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/1ba8209"
+        },
+        {
+          "sha": "314784e",
+          "message": "pal: include STL headers unconditionally in ChargerListener",
+          "author": "Sumit Chakraborty",
+          "date": "Tue Dec 22 10:24:07 2026 +0100",
+          "timestamp": 1797931447,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/314784e"
+        },
+        {
+          "sha": "b6964d9",
+          "message": "libar-pal: Allow overriding speaker protection calibration path",
+          "author": "Michael Bestas",
+          "date": "Tue Sep 29 11:08:18 2026 -0400",
+          "timestamp": 1790694498,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/b6964d9"
+        },
+        {
+          "sha": "c21084f",
+          "message": "pal: Fix compile errors on android-16.0.0_r4",
+          "author": "Alexander Koskovich",
+          "date": "Tue Sep 29 11:07:48 2026 -0400",
+          "timestamp": 1790694468,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/c21084f"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_vendor_qcom_opensource_arpal-lx",
+      "path": "hardware/qcom-caf/sm8750/audio/pal",
+      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx",
+      "remote": "lineageos",
+      "commit_count": 4,
+      "commits": [
+        {
+          "sha": "de1d3ed",
+          "message": "pal: Fix format string mismatches",
+          "author": "Bruno Martins",
+          "date": "Tue Dec 22 11:59:00 2026 +0100",
+          "timestamp": 1797937140,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/de1d3ed"
+        },
+        {
+          "sha": "ed64aa9",
+          "message": "pal: include STL headers unconditionally in ChargerListener",
+          "author": "Sumit Chakraborty",
+          "date": "Fri Dec 18 21:04:35 2026 +0100",
+          "timestamp": 1797624275,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/ed64aa9"
+        },
+        {
+          "sha": "03fc746",
+          "message": "Merge tag 'AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0",
+          "author": "Michael Bestas",
+          "date": "Mon Nov 30 09:13:21 2026 +0200",
+          "timestamp": 1796022801,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/03fc746"
+        },
+        {
+          "sha": "e4b676b",
+          "message": "Merge cc9adcd694006b5999c0e48ac67fa6f37c2811f8 on remote branch",
+          "author": "Linux Build Service Account",
+          "date": "Tue Oct 6 02:25:30 2026 -0700",
+          "timestamp": 1791278730,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/e4b676b"
+        }
+      ]
+    },
+    {
       "name": "LineageOS/android_vendor_qcom_opensource_dataipa",
       "path": "hardware/qcom-caf/sm8850/dataipa",
       "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_dataipa",
@@ -4064,6 +4235,39 @@
       ]
     },
     {
+      "name": "LineageOS/android_vendor_qcom_opensource_agm",
+      "path": "hardware/qcom-caf/sm8750/audio/agm",
+      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm",
+      "remote": "lineageos",
+      "commit_count": 3,
+      "commits": [
+        {
+          "sha": "c0667b4",
+          "message": "agm: Fix compilation error multiple definition of `sess_pool'",
+          "author": "Bhavin Maru",
+          "date": "Fri Dec 18 21:59:03 2026 +0100",
+          "timestamp": 1797627543,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/c0667b4"
+        },
+        {
+          "sha": "0792ead",
+          "message": "Merge tag 'AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0",
+          "author": "Michael Bestas",
+          "date": "Mon Nov 30 09:13:21 2026 +0200",
+          "timestamp": 1796022801,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/0792ead"
+        },
+        {
+          "sha": "45c62ab",
+          "message": "Merge c17aeb694a6c56799251df43843cee5b83d35f4a on remote branch",
+          "author": "Linux Build Service Account",
+          "date": "Tue Oct 6 02:25:26 2026 -0700",
+          "timestamp": 1791278726,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/45c62ab"
+        }
+      ]
+    },
+    {
       "name": "LineageOS/android_vendor_qcom_opensource_arpal-lx",
       "path": "hardware/qcom-caf/sm8650/audio/pal",
       "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx",
@@ -4469,31 +4673,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_hardware_qcom_audio-ar",
-      "path": "hardware/qcom-caf/sm8750/audio/primary-hal",
-      "repo_url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar",
-      "remote": "lineageos",
-      "commit_count": 2,
-      "commits": [
-        {
-          "sha": "cb79bfb",
-          "message": "Merge tag 'AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0",
-          "author": "Michael Bestas",
-          "date": "Mon Nov 30 09:13:20 2026 +0200",
-          "timestamp": 1796022800,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/cb79bfb"
-        },
-        {
-          "sha": "04d083c",
-          "message": "Merge f4a1314ee4abb7703c93d0bc5f3308f49d0a6269 on remote branch",
-          "author": "Linux Build Service Account",
-          "date": "Tue Oct 6 02:25:05 2026 -0700",
-          "timestamp": 1791278705,
-          "url": "https://github.com/LineageOS/android_hardware_qcom_audio-ar/commit/04d083c"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_hardware_qcom_display",
       "path": "hardware/qcom-caf/sm8450/display",
       "repo_url": "https://github.com/LineageOS/android_hardware_qcom_display",
@@ -4569,56 +4748,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_vendor_qcom_opensource_agm",
-      "path": "hardware/qcom-caf/sm8750/audio/agm",
-      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm",
-      "remote": "lineageos",
-      "commit_count": 2,
-      "commits": [
-        {
-          "sha": "0792ead",
-          "message": "Merge tag 'AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0",
-          "author": "Michael Bestas",
-          "date": "Mon Nov 30 09:13:21 2026 +0200",
-          "timestamp": 1796022801,
-          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/0792ead"
-        },
-        {
-          "sha": "45c62ab",
-          "message": "Merge c17aeb694a6c56799251df43843cee5b83d35f4a on remote branch",
-          "author": "Linux Build Service Account",
-          "date": "Tue Oct 6 02:25:26 2026 -0700",
-          "timestamp": 1791278726,
-          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/45c62ab"
-        }
-      ]
-    },
-    {
-      "name": "LineageOS/android_vendor_qcom_opensource_arpal-lx",
-      "path": "hardware/qcom-caf/sm8450-6.6/audio/pal",
-      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx",
-      "remote": "lineageos",
-      "commit_count": 2,
-      "commits": [
-        {
-          "sha": "b6964d9",
-          "message": "libar-pal: Allow overriding speaker protection calibration path",
-          "author": "Michael Bestas",
-          "date": "Tue Sep 29 11:08:18 2026 -0400",
-          "timestamp": 1790694498,
-          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/b6964d9"
-        },
-        {
-          "sha": "c21084f",
-          "message": "pal: Fix compile errors on android-16.0.0_r4",
-          "author": "Alexander Koskovich",
-          "date": "Tue Sep 29 11:07:48 2026 -0400",
-          "timestamp": 1790694468,
-          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/c21084f"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_vendor_qcom_opensource_arpal-lx",
       "path": "hardware/qcom-caf/sm8450/audio/pal",
       "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx",
@@ -4640,31 +4769,6 @@
           "date": "Sun Oct 4 15:52:18 2026 -0400",
           "timestamp": 1791143538,
           "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/e60d689"
-        }
-      ]
-    },
-    {
-      "name": "LineageOS/android_vendor_qcom_opensource_arpal-lx",
-      "path": "hardware/qcom-caf/sm8750/audio/pal",
-      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx",
-      "remote": "lineageos",
-      "commit_count": 2,
-      "commits": [
-        {
-          "sha": "03fc746",
-          "message": "Merge tag 'AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0' into staging/lineage-24.0_merge-AUDIO_HANDSET.LA.10.0.r1-08200-pakala.0",
-          "author": "Michael Bestas",
-          "date": "Mon Nov 30 09:13:21 2026 +0200",
-          "timestamp": 1796022801,
-          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/03fc746"
-        },
-        {
-          "sha": "e4b676b",
-          "message": "Merge cc9adcd694006b5999c0e48ac67fa6f37c2811f8 on remote branch",
-          "author": "Linux Build Service Account",
-          "date": "Tue Oct 6 02:25:30 2026 -0700",
-          "timestamp": 1791278730,
-          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_arpal-lx/commit/e4b676b"
         }
       ]
     },
@@ -4894,23 +4998,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_device_qcom_sepolicy_vndr",
-      "path": "device/qcom/sepolicy_vndr/sm8550",
-      "repo_url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr",
-      "remote": "lineageos",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "3246964",
-          "message": "sepolicy: Add Power HAL as client of Display HAL",
-          "author": "Semi",
-          "date": "Tue Oct 6 13:48:45 2026 -0400",
-          "timestamp": 1791308925,
-          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/3246964"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_device_qcom_sepolicy",
       "path": "device/qcom/sepolicy-legacy-um",
       "repo_url": "https://github.com/LineageOS/android_device_qcom_sepolicy",
@@ -4924,6 +5011,23 @@
           "date": "Tue Nov 17 13:50:59 2026 +0700",
           "timestamp": 1794898259,
           "url": "https://github.com/LineageOS/android_device_qcom_sepolicy/commit/0dc292a"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_device_qcom_sepolicy_vndr",
+      "path": "device/qcom/sepolicy_vndr/sm8550",
+      "repo_url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr",
+      "remote": "lineageos",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "3246964",
+          "message": "sepolicy: Add Power HAL as client of Display HAL",
+          "author": "Semi",
+          "date": "Tue Oct 6 13:48:45 2026 -0400",
+          "timestamp": 1791308925,
+          "url": "https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/3246964"
         }
       ]
     },
@@ -5014,6 +5118,23 @@
     },
     {
       "name": "LineageOS/android_vendor_qcom_opensource_agm",
+      "path": "hardware/qcom-caf/sm8450-6.6/audio/agm",
+      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm",
+      "remote": "lineageos",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "3c062c0",
+          "message": "agm: Fix compilation error multiple definition of `sess_pool'",
+          "author": "Bhavin Maru",
+          "date": "Tue Dec 22 10:24:06 2026 +0100",
+          "timestamp": 1797931446,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm/commit/3c062c0"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_vendor_qcom_opensource_agm",
       "path": "hardware/qcom-caf/sm8450/audio/agm",
       "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_agm",
       "remote": "lineageos",
@@ -5064,23 +5185,6 @@
       ]
     },
     {
-      "name": "LineageOS/android_vendor_qcom_opensource_core-utils-sys",
-      "path": "vendor/qcom/opensource/core-utils-sys",
-      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_core-utils-sys",
-      "remote": "lineageos",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "85f1ee5",
-          "message": "Merge tag 'LA.QSSI.17.0.r1-13000-qssi.0' into staging/lineage-24.0_merge-LA.QSSI.17.0.r1-13000-qssi.0",
-          "author": "Michael Bestas",
-          "date": "Mon Nov 30 09:07:32 2026 +0200",
-          "timestamp": 1796022452,
-          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_core-utils-sys/commit/85f1ee5"
-        }
-      ]
-    },
-    {
       "name": "LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr",
       "path": "hardware/qcom-caf/sm8450-6.6/data-ipa-cfg-mgr",
       "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr",
@@ -5111,6 +5215,23 @@
           "date": "Mon Nov 30 09:13:34 2026 +0200",
           "timestamp": 1796022814,
           "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr/commit/13e989e"
+        }
+      ]
+    },
+    {
+      "name": "LineageOS/android_vendor_qcom_opensource_core-utils-sys",
+      "path": "vendor/qcom/opensource/core-utils-sys",
+      "repo_url": "https://github.com/LineageOS/android_vendor_qcom_opensource_core-utils-sys",
+      "remote": "lineageos",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "85f1ee5",
+          "message": "Merge tag 'LA.QSSI.17.0.r1-13000-qssi.0' into staging/lineage-24.0_merge-LA.QSSI.17.0.r1-13000-qssi.0",
+          "author": "Michael Bestas",
+          "date": "Mon Nov 30 09:07:32 2026 +0200",
+          "timestamp": 1796022452,
+          "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_core-utils-sys/commit/85f1ee5"
         }
       ]
     },
@@ -5353,23 +5474,6 @@
       ]
     },
     {
-      "name": "PixelOS-AOSP/android_packages_modules_IntentResolver",
-      "path": "packages/modules/IntentResolver",
-      "repo_url": "https://github.com/PixelOS-AOSP/android_packages_modules_IntentResolver",
-      "remote": "github",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "100f358f",
-          "message": "Update CallerUriReadAccessValidator to use the launching package name.",
-          "author": "Andrey Yepin",
-          "date": "Tue Nov 3 01:34:41 2026 +0400",
-          "timestamp": 1793655281,
-          "url": "https://github.com/PixelOS-AOSP/android_packages_modules_IntentResolver/commit/100f358f"
-        }
-      ]
-    },
-    {
       "name": "PixelOS-AOSP/android_packages_modules_Media",
       "path": "packages/modules/Media",
       "repo_url": "https://github.com/PixelOS-AOSP/android_packages_modules_Media",
@@ -5404,19 +5508,19 @@
       ]
     },
     {
-      "name": "PixelOS-AOSP/android_packages_modules_Profiling",
-      "path": "packages/modules/Profiling",
-      "repo_url": "https://github.com/PixelOS-AOSP/android_packages_modules_Profiling",
+      "name": "PixelOS-AOSP/android_packages_modules_IntentResolver",
+      "path": "packages/modules/IntentResolver",
+      "repo_url": "https://github.com/PixelOS-AOSP/android_packages_modules_IntentResolver",
       "remote": "github",
       "commit_count": 1,
       "commits": [
         {
-          "sha": "a9380e6",
-          "message": "Validate resultFileName to prevent path traversal",
-          "author": "Hao Liu",
-          "date": "Tue Nov 3 01:34:50 2026 +0400",
-          "timestamp": 1793655290,
-          "url": "https://github.com/PixelOS-AOSP/android_packages_modules_Profiling/commit/a9380e6"
+          "sha": "100f358f",
+          "message": "Update CallerUriReadAccessValidator to use the launching package name.",
+          "author": "Andrey Yepin",
+          "date": "Tue Nov 3 01:34:41 2026 +0400",
+          "timestamp": 1793655281,
+          "url": "https://github.com/PixelOS-AOSP/android_packages_modules_IntentResolver/commit/100f358f"
         }
       ]
     },
@@ -5438,19 +5542,19 @@
       ]
     },
     {
-      "name": "PixelOS-AOSP/android_packages_services_BuiltInPrintService",
-      "path": "packages/services/BuiltInPrintService",
-      "repo_url": "https://github.com/PixelOS-AOSP/android_packages_services_BuiltInPrintService",
+      "name": "PixelOS-AOSP/android_packages_modules_Profiling",
+      "path": "packages/modules/Profiling",
+      "repo_url": "https://github.com/PixelOS-AOSP/android_packages_modules_Profiling",
       "remote": "github",
       "commit_count": 1,
       "commits": [
         {
-          "sha": "3c5944a",
-          "message": "Add checks for results from pdf_renderer",
-          "author": "Nathan Muggli",
-          "date": "Tue Nov 3 01:35:08 2026 +0400",
-          "timestamp": 1793655308,
-          "url": "https://github.com/PixelOS-AOSP/android_packages_services_BuiltInPrintService/commit/3c5944a"
+          "sha": "a9380e6",
+          "message": "Validate resultFileName to prevent path traversal",
+          "author": "Hao Liu",
+          "date": "Tue Nov 3 01:34:50 2026 +0400",
+          "timestamp": 1793655290,
+          "url": "https://github.com/PixelOS-AOSP/android_packages_modules_Profiling/commit/a9380e6"
         }
       ]
     },
@@ -5468,6 +5572,23 @@
           "date": "Tue Nov 3 01:35:09 2026 +0400",
           "timestamp": 1793655309,
           "url": "https://github.com/PixelOS-AOSP/android_packages_services_Iwlan/commit/5f04794"
+        }
+      ]
+    },
+    {
+      "name": "PixelOS-AOSP/android_packages_services_BuiltInPrintService",
+      "path": "packages/services/BuiltInPrintService",
+      "repo_url": "https://github.com/PixelOS-AOSP/android_packages_services_BuiltInPrintService",
+      "remote": "github",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "3c5944a",
+          "message": "Add checks for results from pdf_renderer",
+          "author": "Nathan Muggli",
+          "date": "Tue Nov 3 01:35:08 2026 +0400",
+          "timestamp": 1793655308,
+          "url": "https://github.com/PixelOS-AOSP/android_packages_services_BuiltInPrintService/commit/3c5944a"
         }
       ]
     },
