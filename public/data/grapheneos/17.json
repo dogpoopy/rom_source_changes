@@ -1,10 +1,10 @@
 {
   "rom_id": "grapheneos",
   "branch": "17",
-  "generated_at": "2026-12-25T04:35:11.365022+00:00",
-  "since_date": "2026-09-26",
-  "total_projects": 89,
-  "total_commits": 1003,
+  "generated_at": "2026-12-26T04:33:25.564947+00:00",
+  "since_date": "2026-09-27",
+  "total_projects": 88,
+  "total_commits": 947,
   "projects": [
     {
       "name": "platform_frameworks_base",
@@ -816,455 +816,6 @@
       ]
     },
     {
-      "name": "platform_bionic",
-      "path": "bionic",
-      "repo_url": "https://github.com/GrapheneOS/platform_bionic",
-      "remote": "grapheneos",
-      "commit_count": 55,
-      "commits": [
-        {
-          "sha": "e93ce48",
-          "message": "fixup! gmscompat: linker: Add support for opening zip files by fd paths",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/e93ce48"
-        },
-        {
-          "sha": "b777629",
-          "message": "fixup! add guard page(s) between static_tls and stack",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/b777629"
-        },
-        {
-          "sha": "43c8d70",
-          "message": "Fix bad free when limit exceeded.",
-          "author": "Christopher Ferris",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/43c8d70"
-        },
-        {
-          "sha": "fcec60d",
-          "message": "fix pointer aliasing in malloc dispatch tables in InitNativeAllocatorDispatch",
-          "author": "rdevshp",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/fcec60d"
-        },
-        {
-          "sha": "3783533",
-          "message": "always use scudo on arm64 debuggable builds with 39-bit VA space",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/3783533"
-        },
-        {
-          "sha": "72978e7",
-          "message": "extend hardened_malloc opt-out support to static binaries",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/72978e7"
-        },
-        {
-          "sha": "3840af7",
-          "message": "keep hardened_malloc opt-out after clean fork+exec",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/3840af7"
-        },
-        {
-          "sha": "d6058f3",
-          "message": "don't rely on ro.debuggable in is_debuggable_build()",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/d6058f3"
-        },
-        {
-          "sha": "55ea111",
-          "message": "fix API level check for %#m format string",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/55ea111"
-        },
-        {
-          "sha": "ce151b8",
-          "message": "disable MTE for Widevine Rikers service",
-          "author": "inthewaves",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/ce151b8"
-        },
-        {
-          "sha": "c5c8969",
-          "message": "fix h_malloc_wrapper integration for Cuttlefish builds",
-          "author": "inthewaves",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/c5c8969"
-        },
-        {
-          "sha": "14d79ed",
-          "message": "disable MTE for shared_modem_platform on Pixel 10a",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/14d79ed"
-        },
-        {
-          "sha": "b62440f",
-          "message": "disable hardened_malloc for shared_modem_platform on Pixel 10a",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/b62440f"
-        },
-        {
-          "sha": "60f1df3",
-          "message": "disable MTE for shared_modem_platform on 10th gen Pixels",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/60f1df3"
-        },
-        {
-          "sha": "e63d0b9",
-          "message": "disable hardened_malloc for shared_modem_platform on 10th gen Pixels",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/e63d0b9"
-        },
-        {
-          "sha": "ff25c27",
-          "message": "add secondary stack randomization",
-          "author": "Renlord",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/ff25c27"
-        },
-        {
-          "sha": "369305a",
-          "message": "move pthread_internal_t behind guard page",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/369305a"
-        },
-        {
-          "sha": "4aefb57",
-          "message": "add guard page(s) between static_tls and stack",
-          "author": "Renlord",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/4aefb57"
-        },
-        {
-          "sha": "f0da277",
-          "message": "disable memory tagging for shared_modem_platform for 9th gen except tegu",
-          "author": "quh4gko8",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/f0da277"
-        },
-        {
-          "sha": "9e4e4ff",
-          "message": "disable hardened_malloc for shared_modem_platform at 9th gen except tegu",
-          "author": "quh4gko8",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/9e4e4ff"
-        },
-        {
-          "sha": "654b0f9",
-          "message": "disable memory tagging for Pixel camera provider service",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/654b0f9"
-        },
-        {
-          "sha": "d2bbdf6",
-          "message": "userdebug: allow overriding hardened_malloc setting for vendor process",
-          "author": "quh4gko8",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/d2bbdf6"
-        },
-        {
-          "sha": "a1ccbbb",
-          "message": "[temporary] disable hardened_malloc for vendor audio service",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/a1ccbbb"
-        },
-        {
-          "sha": "737a3a4",
-          "message": "add libc_globals flag for disabling hardened_malloc",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/737a3a4"
-        },
-        {
-          "sha": "1acbc3d",
-          "message": "disable hardened_malloc for surfaceflinger",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/1acbc3d"
-        },
-        {
-          "sha": "a0e91d5",
-          "message": "disable hardened_malloc for Pixel camera provider service",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/a0e91d5"
-        },
-        {
-          "sha": "2e45d2f",
-          "message": "ignore heap memory tagging setting overrides on user builds",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/2e45d2f"
-        },
-        {
-          "sha": "c07fe8e",
-          "message": "enable heap memory tagging in vendor processes",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/c07fe8e"
-        },
-        {
-          "sha": "7fa3bd3",
-          "message": "add sysprop for enabling heap memory tagging in vendor processes",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/7fa3bd3"
-        },
-        {
-          "sha": "4c57ffc",
-          "message": "make get_property_value() part of internal bionic API",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/4c57ffc"
-        },
-        {
-          "sha": "5eb9017",
-          "message": "add mallopt option for restoring the default SIGABRT handler",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/5eb9017"
-        },
-        {
-          "sha": "294e69c",
-          "message": "add option to force default handling of MTE SEGV signals",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/294e69c"
-        },
-        {
-          "sha": "1c7b849",
-          "message": "add an option to ignore requests to disable heap memory tagging",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/1c7b849"
-        },
-        {
-          "sha": "cee0b14",
-          "message": "never enable GWP-ASan",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/cee0b14"
-        },
-        {
-          "sha": "404e05a",
-          "message": "support disabling memory tagging in hardened_malloc",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/404e05a"
-        },
-        {
-          "sha": "45c132b",
-          "message": "support disabling hardened_malloc for specific program IDs",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/45c132b"
-        },
-        {
-          "sha": "f4c2aae",
-          "message": "support assigning ID to path of current executable",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/f4c2aae"
-        },
-        {
-          "sha": "e219d5e",
-          "message": "add a runtime option to disable hardened_malloc",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/e219d5e"
-        },
-        {
-          "sha": "9704800",
-          "message": "use Scudo on 32-bit and hardened_malloc on 64-bit",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/9704800"
-        },
-        {
-          "sha": "2e81ae3",
-          "message": "add a wrapper for execveat(2)",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/2e81ae3"
-        },
-        {
-          "sha": "c424562",
-          "message": "add clarification about sample IPv4 address",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/c424562"
-        },
-        {
-          "sha": "5d122e2",
-          "message": "gmscompat: linker: Add support for opening zip files by fd paths",
-          "author": "Danny Lin",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/5d122e2"
-        },
-        {
-          "sha": "4eab7fc",
-          "message": "on 64-bit, zero the leading stack canary byte",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/4eab7fc"
-        },
-        {
-          "sha": "73467cc",
-          "message": "make __stack_chk_guard read-only at runtime",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/73467cc"
-        },
-        {
-          "sha": "42cd852",
-          "message": "Revert \"enforce minimum 64kiB stack guard on arm64\"",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/42cd852"
-        },
-        {
-          "sha": "4bc7ff8",
-          "message": "enforce minimum 64kiB stack guard on arm64",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/4bc7ff8"
-        },
-        {
-          "sha": "a613f95",
-          "message": "use a better pthread_attr junk filling pattern",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/a613f95"
-        },
-        {
-          "sha": "69a6ac4",
-          "message": "add XOR mangling mitigation for thread-local dtors",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/69a6ac4"
-        },
-        {
-          "sha": "123a997",
-          "message": "add memory protection for pthread_atfork handlers",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/123a997"
-        },
-        {
-          "sha": "5e9626d",
-          "message": "switch pthread_atfork handler allocation to mmap",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/5e9626d"
-        },
-        {
-          "sha": "d4cf925",
-          "message": "increase default pthread stack to 8MiB on 64-bit",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/d4cf925"
-        },
-        {
-          "sha": "c77a9aa",
-          "message": "use blocking getrandom and avoid urandom fallback",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/c77a9aa"
-        },
-        {
-          "sha": "d3a14f4",
-          "message": "document that fields before cached_pid break it",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/d3a14f4"
-        },
-        {
-          "sha": "6eba975",
-          "message": "replace brk and sbrk with stubs",
-          "author": "Daniel Micay",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/6eba975"
-        },
-        {
-          "sha": "e16c6ce",
-          "message": "add a real explicit_bzero implementation",
-          "author": "anupritaisno1",
-          "date": "Sat Sep 26 22:45:27 2026 -0400",
-          "timestamp": 1790477127,
-          "url": "https://github.com/GrapheneOS/platform_bionic/commit/e16c6ce"
-        }
-      ]
-    },
-    {
       "name": "device_google_laguna-kernels_6.18",
       "path": "device/google/laguna-kernels/6.18",
       "repo_url": "https://github.com/GrapheneOS/device_google_laguna-kernels_6.18",
@@ -2027,311 +1578,6 @@
       ]
     },
     {
-      "name": "script",
-      "path": "script",
-      "repo_url": "https://github.com/GrapheneOS/script",
-      "remote": "grapheneos",
-      "commit_count": 37,
-      "commits": [
-        {
-          "sha": "531b8e3",
-          "message": "add platform_external_rust_android-crates-io",
-          "author": "Daniel Micay",
-          "date": "Sat Nov 21 00:12:48 2026 -0500",
-          "timestamp": 1795237968,
-          "url": "https://github.com/GrapheneOS/script/commit/531b8e3"
-        },
-        {
-          "sha": "01b6eac",
-          "message": "switch to 17-qpr2 branch for Pixel kernels",
-          "author": "Daniel Micay",
-          "date": "Tue Nov 17 04:39:50 2026 -0500",
-          "timestamp": 1794908390,
-          "url": "https://github.com/GrapheneOS/script/commit/01b6eac"
-        },
-        {
-          "sha": "18e0d66",
-          "message": "add 6.18 kernel prebuilts for pre-laguna Pixels",
-          "author": "Daniel Micay",
-          "date": "Sat Nov 14 18:55:43 2026 -0500",
-          "timestamp": 1794700543,
-          "url": "https://github.com/GrapheneOS/script/commit/18e0d66"
-        },
-        {
-          "sha": "8193c55",
-          "message": "support symlinks for kernel-copy scripts",
-          "author": "Daniel Micay",
-          "date": "Mon Nov 9 13:42:15 2026 -0500",
-          "timestamp": 1794249735,
-          "url": "https://github.com/GrapheneOS/script/commit/8193c55"
-        },
-        {
-          "sha": "552f708",
-          "message": "add kernel_pixel_6.18_muzel repository",
-          "author": "Daniel Micay",
-          "date": "Mon Nov 9 13:39:57 2026 -0500",
-          "timestamp": 1794249597,
-          "url": "https://github.com/GrapheneOS/script/commit/552f708"
-        },
-        {
-          "sha": "f38ab14",
-          "message": "add kernel-copy-pixel_6.18",
-          "author": "Daniel Micay",
-          "date": "Mon Nov 9 13:00:30 2026 -0500",
-          "timestamp": 1794247230,
-          "url": "https://github.com/GrapheneOS/script/commit/f38ab14"
-        },
-        {
-          "sha": "474c2cc",
-          "message": "remove unused kernel-copy-pixel_6.6",
-          "author": "Daniel Micay",
-          "date": "Wed Nov 4 16:43:25 2026 -0500",
-          "timestamp": 1793828605,
-          "url": "https://github.com/GrapheneOS/script/commit/474c2cc"
-        },
-        {
-          "sha": "533ce0b",
-          "message": "update Pixel kernel driver repository names for default command",
-          "author": "Daniel Micay",
-          "date": "Mon Nov 2 15:51:31 2026 -0500",
-          "timestamp": 1793652691,
-          "url": "https://github.com/GrapheneOS/script/commit/533ce0b"
-        },
-        {
-          "sha": "27dbaca",
-          "message": "remove 6.6 and 6.12 kernel repositories",
-          "author": "Daniel Micay",
-          "date": "Mon Nov 2 15:27:26 2026 -0500",
-          "timestamp": 1793651246,
-          "url": "https://github.com/GrapheneOS/script/commit/27dbaca"
-        },
-        {
-          "sha": "6513573",
-          "message": "add platform_external_hplip",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/6513573"
-        },
-        {
-          "sha": "9934956",
-          "message": "add trusty_lib",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/9934956"
-        },
-        {
-          "sha": "1080194",
-          "message": "add platform_packages_services_Iwlan",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/1080194"
-        },
-        {
-          "sha": "d300330",
-          "message": "add platform_packages_modules_Profiling",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/d300330"
-        },
-        {
-          "sha": "ece4714",
-          "message": "add platform_packages_modules_NeuralNetworks",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/ece4714"
-        },
-        {
-          "sha": "8cca7e0",
-          "message": "add platform_packages_modules_IntentResolver",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/8cca7e0"
-        },
-        {
-          "sha": "6425938",
-          "message": "add platform_packages_apps_TvSettings",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/6425938"
-        },
-        {
-          "sha": "6785759",
-          "message": "add platform_packages_apps_ManagedProvisioning",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/6785759"
-        },
-        {
-          "sha": "ae400f1",
-          "message": "add platform_packages_apps_Car_Settings",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/ae400f1"
-        },
-        {
-          "sha": "a799875",
-          "message": "add platform_external_tremolo",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/a799875"
-        },
-        {
-          "sha": "869d69d",
-          "message": "add platform_external_libopenapv",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/869d69d"
-        },
-        {
-          "sha": "7302e84",
-          "message": "add platform_external_avb",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/7302e84"
-        },
-        {
-          "sha": "2a39d5f",
-          "message": "add platform_external_aac",
-          "author": "Dmitry Muhomor",
-          "date": "Mon Nov 2 11:15:34 2026 -0500",
-          "timestamp": 1793636134,
-          "url": "https://github.com/GrapheneOS/script/commit/2a39d5f"
-        },
-        {
-          "sha": "3ae8dfa",
-          "message": "rename generic kernel build directories",
-          "author": "Daniel Micay",
-          "date": "Sat Oct 31 15:26:38 2026 -0400",
-          "timestamp": 1793474798,
-          "url": "https://github.com/GrapheneOS/script/commit/3ae8dfa"
-        },
-        {
-          "sha": "2734815",
-          "message": "remove kernel manifests for 6.6 and 6.12",
-          "author": "Daniel Micay",
-          "date": "Mon Oct 26 19:58:40 2026 -0400",
-          "timestamp": 1793059120,
-          "url": "https://github.com/GrapheneOS/script/commit/2734815"
-        },
-        {
-          "sha": "1d1d629",
-          "message": "remove obsolete kernel_manifest-pixel",
-          "author": "Daniel Micay",
-          "date": "Mon Oct 26 19:57:00 2026 -0400",
-          "timestamp": 1793059020,
-          "url": "https://github.com/GrapheneOS/script/commit/1d1d629"
-        },
-        {
-          "sha": "3a79160",
-          "message": "add 6.18 kernel prebuilts for laguna",
-          "author": "Daniel Micay",
-          "date": "Mon Oct 26 19:34:09 2026 -0400",
-          "timestamp": 1793057649,
-          "url": "https://github.com/GrapheneOS/script/commit/3a79160"
-        },
-        {
-          "sha": "6611212",
-          "message": "add kernel-copy-pixel_6.18_muzel",
-          "author": "Daniel Micay",
-          "date": "Sat Oct 24 20:37:39 2026 -0400",
-          "timestamp": 1792888659,
-          "url": "https://github.com/GrapheneOS/script/commit/6611212"
-        },
-        {
-          "sha": "86db5fc",
-          "message": "merge kernel-copy scripts for emulator and microdroid",
-          "author": "Daniel Micay",
-          "date": "Thu Oct 22 11:32:48 2026 -0400",
-          "timestamp": 1792683168,
-          "url": "https://github.com/GrapheneOS/script/commit/86db5fc"
-        },
-        {
-          "sha": "3487b0f",
-          "message": "use Linux 6.18 for Microdroid kernel builds",
-          "author": "Daniel Micay",
-          "date": "Wed Oct 21 00:33:13 2026 -0400",
-          "timestamp": 1792557193,
-          "url": "https://github.com/GrapheneOS/script/commit/3487b0f"
-        },
-        {
-          "sha": "f11c8ae",
-          "message": "remove unused platform_prebuilts_qemu-kernel",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 20 18:56:43 2026 -0400",
-          "timestamp": 1792537003,
-          "url": "https://github.com/GrapheneOS/script/commit/f11c8ae"
-        },
-        {
-          "sha": "482ca2e",
-          "message": "add 6.18 kernel prebuilt repositories",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 20 17:54:58 2026 -0400",
-          "timestamp": 1792533298,
-          "url": "https://github.com/GrapheneOS/script/commit/482ca2e"
-        },
-        {
-          "sha": "b20e419",
-          "message": "use Linux 6.18 for emulator",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 20 14:00:54 2026 -0400",
-          "timestamp": 1792519254,
-          "url": "https://github.com/GrapheneOS/script/commit/b20e419"
-        },
-        {
-          "sha": "f589706",
-          "message": "use fork of platform/external/mesa3d",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 20 13:41:56 2026 -0400",
-          "timestamp": 1792518116,
-          "url": "https://github.com/GrapheneOS/script/commit/f589706"
-        },
-        {
-          "sha": "cb7a2d1",
-          "message": "use fork of device/google/cuttlefish",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 20 13:09:59 2026 -0400",
-          "timestamp": 1792516199,
-          "url": "https://github.com/GrapheneOS/script/commit/cb7a2d1"
-        },
-        {
-          "sha": "61c5c33",
-          "message": "add handling for tagging kernel_manifest-6.18",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 20 12:17:35 2026 -0400",
-          "timestamp": 1792513055,
-          "url": "https://github.com/GrapheneOS/script/commit/61c5c33"
-        },
-        {
-          "sha": "59b9983",
-          "message": "remove handling for tagging legacy kernel_manifest-6.1",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 20 12:17:32 2026 -0400",
-          "timestamp": 1792513052,
-          "url": "https://github.com/GrapheneOS/script/commit/59b9983"
-        },
-        {
-          "sha": "09d6518",
-          "message": "add scripts for updating kernel prebuilts",
-          "author": "Dmitry Muhomor",
-          "date": "Sat Sep 26 08:44:31 2026 -0400",
-          "timestamp": 1790426671,
-          "url": "https://github.com/GrapheneOS/script/commit/09d6518"
-        }
-      ]
-    },
-    {
       "name": "adevtool",
       "path": "vendor/adevtool",
       "repo_url": "https://github.com/GrapheneOS/adevtool",
@@ -2625,6 +1871,303 @@
           "date": "Wed Sep 30 03:33:28 2026 -0400",
           "timestamp": 1790753608,
           "url": "https://github.com/GrapheneOS/adevtool/commit/51abe6b"
+        }
+      ]
+    },
+    {
+      "name": "script",
+      "path": "script",
+      "repo_url": "https://github.com/GrapheneOS/script",
+      "remote": "grapheneos",
+      "commit_count": 36,
+      "commits": [
+        {
+          "sha": "531b8e3",
+          "message": "add platform_external_rust_android-crates-io",
+          "author": "Daniel Micay",
+          "date": "Sat Nov 21 00:12:48 2026 -0500",
+          "timestamp": 1795237968,
+          "url": "https://github.com/GrapheneOS/script/commit/531b8e3"
+        },
+        {
+          "sha": "01b6eac",
+          "message": "switch to 17-qpr2 branch for Pixel kernels",
+          "author": "Daniel Micay",
+          "date": "Tue Nov 17 04:39:50 2026 -0500",
+          "timestamp": 1794908390,
+          "url": "https://github.com/GrapheneOS/script/commit/01b6eac"
+        },
+        {
+          "sha": "18e0d66",
+          "message": "add 6.18 kernel prebuilts for pre-laguna Pixels",
+          "author": "Daniel Micay",
+          "date": "Sat Nov 14 18:55:43 2026 -0500",
+          "timestamp": 1794700543,
+          "url": "https://github.com/GrapheneOS/script/commit/18e0d66"
+        },
+        {
+          "sha": "8193c55",
+          "message": "support symlinks for kernel-copy scripts",
+          "author": "Daniel Micay",
+          "date": "Mon Nov 9 13:42:15 2026 -0500",
+          "timestamp": 1794249735,
+          "url": "https://github.com/GrapheneOS/script/commit/8193c55"
+        },
+        {
+          "sha": "552f708",
+          "message": "add kernel_pixel_6.18_muzel repository",
+          "author": "Daniel Micay",
+          "date": "Mon Nov 9 13:39:57 2026 -0500",
+          "timestamp": 1794249597,
+          "url": "https://github.com/GrapheneOS/script/commit/552f708"
+        },
+        {
+          "sha": "f38ab14",
+          "message": "add kernel-copy-pixel_6.18",
+          "author": "Daniel Micay",
+          "date": "Mon Nov 9 13:00:30 2026 -0500",
+          "timestamp": 1794247230,
+          "url": "https://github.com/GrapheneOS/script/commit/f38ab14"
+        },
+        {
+          "sha": "474c2cc",
+          "message": "remove unused kernel-copy-pixel_6.6",
+          "author": "Daniel Micay",
+          "date": "Wed Nov 4 16:43:25 2026 -0500",
+          "timestamp": 1793828605,
+          "url": "https://github.com/GrapheneOS/script/commit/474c2cc"
+        },
+        {
+          "sha": "533ce0b",
+          "message": "update Pixel kernel driver repository names for default command",
+          "author": "Daniel Micay",
+          "date": "Mon Nov 2 15:51:31 2026 -0500",
+          "timestamp": 1793652691,
+          "url": "https://github.com/GrapheneOS/script/commit/533ce0b"
+        },
+        {
+          "sha": "27dbaca",
+          "message": "remove 6.6 and 6.12 kernel repositories",
+          "author": "Daniel Micay",
+          "date": "Mon Nov 2 15:27:26 2026 -0500",
+          "timestamp": 1793651246,
+          "url": "https://github.com/GrapheneOS/script/commit/27dbaca"
+        },
+        {
+          "sha": "6513573",
+          "message": "add platform_external_hplip",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/6513573"
+        },
+        {
+          "sha": "9934956",
+          "message": "add trusty_lib",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/9934956"
+        },
+        {
+          "sha": "1080194",
+          "message": "add platform_packages_services_Iwlan",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/1080194"
+        },
+        {
+          "sha": "d300330",
+          "message": "add platform_packages_modules_Profiling",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/d300330"
+        },
+        {
+          "sha": "ece4714",
+          "message": "add platform_packages_modules_NeuralNetworks",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/ece4714"
+        },
+        {
+          "sha": "8cca7e0",
+          "message": "add platform_packages_modules_IntentResolver",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/8cca7e0"
+        },
+        {
+          "sha": "6425938",
+          "message": "add platform_packages_apps_TvSettings",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/6425938"
+        },
+        {
+          "sha": "6785759",
+          "message": "add platform_packages_apps_ManagedProvisioning",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/6785759"
+        },
+        {
+          "sha": "ae400f1",
+          "message": "add platform_packages_apps_Car_Settings",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/ae400f1"
+        },
+        {
+          "sha": "a799875",
+          "message": "add platform_external_tremolo",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/a799875"
+        },
+        {
+          "sha": "869d69d",
+          "message": "add platform_external_libopenapv",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/869d69d"
+        },
+        {
+          "sha": "7302e84",
+          "message": "add platform_external_avb",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/7302e84"
+        },
+        {
+          "sha": "2a39d5f",
+          "message": "add platform_external_aac",
+          "author": "Dmitry Muhomor",
+          "date": "Mon Nov 2 11:15:34 2026 -0500",
+          "timestamp": 1793636134,
+          "url": "https://github.com/GrapheneOS/script/commit/2a39d5f"
+        },
+        {
+          "sha": "3ae8dfa",
+          "message": "rename generic kernel build directories",
+          "author": "Daniel Micay",
+          "date": "Sat Oct 31 15:26:38 2026 -0400",
+          "timestamp": 1793474798,
+          "url": "https://github.com/GrapheneOS/script/commit/3ae8dfa"
+        },
+        {
+          "sha": "2734815",
+          "message": "remove kernel manifests for 6.6 and 6.12",
+          "author": "Daniel Micay",
+          "date": "Mon Oct 26 19:58:40 2026 -0400",
+          "timestamp": 1793059120,
+          "url": "https://github.com/GrapheneOS/script/commit/2734815"
+        },
+        {
+          "sha": "1d1d629",
+          "message": "remove obsolete kernel_manifest-pixel",
+          "author": "Daniel Micay",
+          "date": "Mon Oct 26 19:57:00 2026 -0400",
+          "timestamp": 1793059020,
+          "url": "https://github.com/GrapheneOS/script/commit/1d1d629"
+        },
+        {
+          "sha": "3a79160",
+          "message": "add 6.18 kernel prebuilts for laguna",
+          "author": "Daniel Micay",
+          "date": "Mon Oct 26 19:34:09 2026 -0400",
+          "timestamp": 1793057649,
+          "url": "https://github.com/GrapheneOS/script/commit/3a79160"
+        },
+        {
+          "sha": "6611212",
+          "message": "add kernel-copy-pixel_6.18_muzel",
+          "author": "Daniel Micay",
+          "date": "Sat Oct 24 20:37:39 2026 -0400",
+          "timestamp": 1792888659,
+          "url": "https://github.com/GrapheneOS/script/commit/6611212"
+        },
+        {
+          "sha": "86db5fc",
+          "message": "merge kernel-copy scripts for emulator and microdroid",
+          "author": "Daniel Micay",
+          "date": "Thu Oct 22 11:32:48 2026 -0400",
+          "timestamp": 1792683168,
+          "url": "https://github.com/GrapheneOS/script/commit/86db5fc"
+        },
+        {
+          "sha": "3487b0f",
+          "message": "use Linux 6.18 for Microdroid kernel builds",
+          "author": "Daniel Micay",
+          "date": "Wed Oct 21 00:33:13 2026 -0400",
+          "timestamp": 1792557193,
+          "url": "https://github.com/GrapheneOS/script/commit/3487b0f"
+        },
+        {
+          "sha": "f11c8ae",
+          "message": "remove unused platform_prebuilts_qemu-kernel",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 20 18:56:43 2026 -0400",
+          "timestamp": 1792537003,
+          "url": "https://github.com/GrapheneOS/script/commit/f11c8ae"
+        },
+        {
+          "sha": "482ca2e",
+          "message": "add 6.18 kernel prebuilt repositories",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 20 17:54:58 2026 -0400",
+          "timestamp": 1792533298,
+          "url": "https://github.com/GrapheneOS/script/commit/482ca2e"
+        },
+        {
+          "sha": "b20e419",
+          "message": "use Linux 6.18 for emulator",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 20 14:00:54 2026 -0400",
+          "timestamp": 1792519254,
+          "url": "https://github.com/GrapheneOS/script/commit/b20e419"
+        },
+        {
+          "sha": "f589706",
+          "message": "use fork of platform/external/mesa3d",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 20 13:41:56 2026 -0400",
+          "timestamp": 1792518116,
+          "url": "https://github.com/GrapheneOS/script/commit/f589706"
+        },
+        {
+          "sha": "cb7a2d1",
+          "message": "use fork of device/google/cuttlefish",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 20 13:09:59 2026 -0400",
+          "timestamp": 1792516199,
+          "url": "https://github.com/GrapheneOS/script/commit/cb7a2d1"
+        },
+        {
+          "sha": "61c5c33",
+          "message": "add handling for tagging kernel_manifest-6.18",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 20 12:17:35 2026 -0400",
+          "timestamp": 1792513055,
+          "url": "https://github.com/GrapheneOS/script/commit/61c5c33"
+        },
+        {
+          "sha": "59b9983",
+          "message": "remove handling for tagging legacy kernel_manifest-6.1",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 20 12:17:32 2026 -0400",
+          "timestamp": 1792513052,
+          "url": "https://github.com/GrapheneOS/script/commit/59b9983"
         }
       ]
     },
@@ -3416,247 +2959,6 @@
       ]
     },
     {
-      "name": "device_google_caimito-kernels_6.1",
-      "path": "device/google/caimito-kernels/6.1",
-      "repo_url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1",
-      "remote": "grapheneos",
-      "commit_count": 29,
-      "commits": [
-        {
-          "sha": "c70cce1",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sun Nov 29 22:16:43 2026 -0500",
-          "timestamp": 1796008603,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/c70cce1"
-        },
-        {
-          "sha": "9aae5c3",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sun Nov 29 03:07:06 2026 -0500",
-          "timestamp": 1795939626,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/9aae5c3"
-        },
-        {
-          "sha": "ab36701",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sat Nov 28 13:50:52 2026 -0500",
-          "timestamp": 1795891852,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/ab36701"
-        },
-        {
-          "sha": "68e8548",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Fri Nov 27 01:12:24 2026 -0500",
-          "timestamp": 1795759944,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/68e8548"
-        },
-        {
-          "sha": "b912bb8",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Nov 26 17:35:18 2026 -0500",
-          "timestamp": 1795732518,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/b912bb8"
-        },
-        {
-          "sha": "98903ca",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Wed Nov 25 03:04:50 2026 -0500",
-          "timestamp": 1795593890,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/98903ca"
-        },
-        {
-          "sha": "3b33da0",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Wed Nov 25 01:02:22 2026 -0500",
-          "timestamp": 1795586542,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/3b33da0"
-        },
-        {
-          "sha": "7d48e05",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Tue Nov 24 01:05:19 2026 -0500",
-          "timestamp": 1795500319,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/7d48e05"
-        },
-        {
-          "sha": "c6a3e2f",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Mon Nov 23 16:39:23 2026 -0500",
-          "timestamp": 1795469963,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/c6a3e2f"
-        },
-        {
-          "sha": "0caf483",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sun Nov 22 12:20:36 2026 -0500",
-          "timestamp": 1795368036,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/0caf483"
-        },
-        {
-          "sha": "47cccc6",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sat Nov 21 22:26:38 2026 -0500",
-          "timestamp": 1795317998,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/47cccc6"
-        },
-        {
-          "sha": "13a8aa0",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Fri Nov 20 00:12:15 2026 -0500",
-          "timestamp": 1795151535,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/13a8aa0"
-        },
-        {
-          "sha": "815e028",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Nov 19 14:57:31 2026 -0500",
-          "timestamp": 1795118251,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/815e028"
-        },
-        {
-          "sha": "4b9d79b",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Tue Nov 17 21:09:33 2026 -0500",
-          "timestamp": 1794967773,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/4b9d79b"
-        },
-        {
-          "sha": "21d6a2a",
-          "message": "initial Android 17 QPR2 build",
-          "author": "Daniel Micay",
-          "date": "Thu Nov 12 02:25:05 2026 -0500",
-          "timestamp": 1794468305,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/21d6a2a"
-        },
-        {
-          "sha": "cca5c07",
-          "message": "remove unused modules.load",
-          "author": "Daniel Micay",
-          "date": "Thu Nov 12 01:29:52 2026 -0500",
-          "timestamp": 1794464992,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/cca5c07"
-        },
-        {
-          "sha": "ec36802",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Nov 12 01:17:26 2026 -0500",
-          "timestamp": 1794464246,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/ec36802"
-        },
-        {
-          "sha": "28ab7aa",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Wed Nov 4 20:31:57 2026 -0500",
-          "timestamp": 1793842317,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/28ab7aa"
-        },
-        {
-          "sha": "7293944",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Mon Nov 2 13:13:42 2026 -0500",
-          "timestamp": 1793643222,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/7293944"
-        },
-        {
-          "sha": "c293e98",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sun Nov 1 14:31:57 2026 -0500",
-          "timestamp": 1793561517,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/c293e98"
-        },
-        {
-          "sha": "f549a1c",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Fri Oct 30 18:16:59 2026 -0400",
-          "timestamp": 1793398619,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/f549a1c"
-        },
-        {
-          "sha": "1e4737e",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 27 12:21:40 2026 -0400",
-          "timestamp": 1793118100,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/1e4737e"
-        },
-        {
-          "sha": "a8f5937",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Mon Oct 26 23:25:49 2026 -0400",
-          "timestamp": 1793071549,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/a8f5937"
-        },
-        {
-          "sha": "18eeb6f",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Wed Oct 21 07:02:39 2026 -0400",
-          "timestamp": 1792580559,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/18eeb6f"
-        },
-        {
-          "sha": "99332aa",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Oct 15 16:59:04 2026 -0400",
-          "timestamp": 1792097944,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/99332aa"
-        },
-        {
-          "sha": "a3d5929",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Oct 15 12:17:52 2026 -0400",
-          "timestamp": 1792081072,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/a3d5929"
-        },
-        {
-          "sha": "291f2de",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 6 00:02:52 2026 -0400",
-          "timestamp": 1791259372,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/291f2de"
-        },
-        {
-          "sha": "67dea07",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Fri Oct 2 00:56:36 2026 -0400",
-          "timestamp": 1790916996,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/67dea07"
-        },
-        {
-          "sha": "03cc433",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Oct 1 03:41:39 2026 -0400",
-          "timestamp": 1790840499,
-          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/03cc433"
-        }
-      ]
-    },
-    {
       "name": "device_google_comet-kernels_6.1",
       "path": "device/google/comet-kernels/6.1",
       "repo_url": "https://github.com/GrapheneOS/device_google_comet-kernels_6.1",
@@ -3894,6 +3196,247 @@
           "date": "Thu Oct 1 03:54:38 2026 -0400",
           "timestamp": 1790841278,
           "url": "https://github.com/GrapheneOS/device_google_comet-kernels_6.1/commit/3ae7c9d"
+        }
+      ]
+    },
+    {
+      "name": "device_google_caimito-kernels_6.1",
+      "path": "device/google/caimito-kernels/6.1",
+      "repo_url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1",
+      "remote": "grapheneos",
+      "commit_count": 29,
+      "commits": [
+        {
+          "sha": "c70cce1",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sun Nov 29 22:16:43 2026 -0500",
+          "timestamp": 1796008603,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/c70cce1"
+        },
+        {
+          "sha": "9aae5c3",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sun Nov 29 03:07:06 2026 -0500",
+          "timestamp": 1795939626,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/9aae5c3"
+        },
+        {
+          "sha": "ab36701",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sat Nov 28 13:50:52 2026 -0500",
+          "timestamp": 1795891852,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/ab36701"
+        },
+        {
+          "sha": "68e8548",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Fri Nov 27 01:12:24 2026 -0500",
+          "timestamp": 1795759944,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/68e8548"
+        },
+        {
+          "sha": "b912bb8",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Nov 26 17:35:18 2026 -0500",
+          "timestamp": 1795732518,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/b912bb8"
+        },
+        {
+          "sha": "98903ca",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Wed Nov 25 03:04:50 2026 -0500",
+          "timestamp": 1795593890,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/98903ca"
+        },
+        {
+          "sha": "3b33da0",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Wed Nov 25 01:02:22 2026 -0500",
+          "timestamp": 1795586542,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/3b33da0"
+        },
+        {
+          "sha": "7d48e05",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Tue Nov 24 01:05:19 2026 -0500",
+          "timestamp": 1795500319,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/7d48e05"
+        },
+        {
+          "sha": "c6a3e2f",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Mon Nov 23 16:39:23 2026 -0500",
+          "timestamp": 1795469963,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/c6a3e2f"
+        },
+        {
+          "sha": "0caf483",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sun Nov 22 12:20:36 2026 -0500",
+          "timestamp": 1795368036,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/0caf483"
+        },
+        {
+          "sha": "47cccc6",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sat Nov 21 22:26:38 2026 -0500",
+          "timestamp": 1795317998,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/47cccc6"
+        },
+        {
+          "sha": "13a8aa0",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Fri Nov 20 00:12:15 2026 -0500",
+          "timestamp": 1795151535,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/13a8aa0"
+        },
+        {
+          "sha": "815e028",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Nov 19 14:57:31 2026 -0500",
+          "timestamp": 1795118251,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/815e028"
+        },
+        {
+          "sha": "4b9d79b",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Tue Nov 17 21:09:33 2026 -0500",
+          "timestamp": 1794967773,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/4b9d79b"
+        },
+        {
+          "sha": "21d6a2a",
+          "message": "initial Android 17 QPR2 build",
+          "author": "Daniel Micay",
+          "date": "Thu Nov 12 02:25:05 2026 -0500",
+          "timestamp": 1794468305,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/21d6a2a"
+        },
+        {
+          "sha": "cca5c07",
+          "message": "remove unused modules.load",
+          "author": "Daniel Micay",
+          "date": "Thu Nov 12 01:29:52 2026 -0500",
+          "timestamp": 1794464992,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/cca5c07"
+        },
+        {
+          "sha": "ec36802",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Nov 12 01:17:26 2026 -0500",
+          "timestamp": 1794464246,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/ec36802"
+        },
+        {
+          "sha": "28ab7aa",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Wed Nov 4 20:31:57 2026 -0500",
+          "timestamp": 1793842317,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/28ab7aa"
+        },
+        {
+          "sha": "7293944",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Mon Nov 2 13:13:42 2026 -0500",
+          "timestamp": 1793643222,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/7293944"
+        },
+        {
+          "sha": "c293e98",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sun Nov 1 14:31:57 2026 -0500",
+          "timestamp": 1793561517,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/c293e98"
+        },
+        {
+          "sha": "f549a1c",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Fri Oct 30 18:16:59 2026 -0400",
+          "timestamp": 1793398619,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/f549a1c"
+        },
+        {
+          "sha": "1e4737e",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 27 12:21:40 2026 -0400",
+          "timestamp": 1793118100,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/1e4737e"
+        },
+        {
+          "sha": "a8f5937",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Mon Oct 26 23:25:49 2026 -0400",
+          "timestamp": 1793071549,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/a8f5937"
+        },
+        {
+          "sha": "18eeb6f",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Wed Oct 21 07:02:39 2026 -0400",
+          "timestamp": 1792580559,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/18eeb6f"
+        },
+        {
+          "sha": "99332aa",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Oct 15 16:59:04 2026 -0400",
+          "timestamp": 1792097944,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/99332aa"
+        },
+        {
+          "sha": "a3d5929",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Oct 15 12:17:52 2026 -0400",
+          "timestamp": 1792081072,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/a3d5929"
+        },
+        {
+          "sha": "291f2de",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 6 00:02:52 2026 -0400",
+          "timestamp": 1791259372,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/291f2de"
+        },
+        {
+          "sha": "67dea07",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Fri Oct 2 00:56:36 2026 -0400",
+          "timestamp": 1790916996,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/67dea07"
+        },
+        {
+          "sha": "03cc433",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Oct 1 03:41:39 2026 -0400",
+          "timestamp": 1790840499,
+          "url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1/commit/03cc433"
         }
       ]
     },
@@ -4380,247 +3923,6 @@
       ]
     },
     {
-      "name": "device_google_shusky-kernels_6.1",
-      "path": "device/google/shusky-kernels/6.1",
-      "repo_url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1",
-      "remote": "grapheneos",
-      "commit_count": 29,
-      "commits": [
-        {
-          "sha": "752257c",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sun Nov 29 22:06:05 2026 -0500",
-          "timestamp": 1796007965,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/752257c"
-        },
-        {
-          "sha": "b671c7d",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sun Nov 29 03:02:06 2026 -0500",
-          "timestamp": 1795939326,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/b671c7d"
-        },
-        {
-          "sha": "4a06560",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sat Nov 28 14:02:29 2026 -0500",
-          "timestamp": 1795892549,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/4a06560"
-        },
-        {
-          "sha": "129368e",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Fri Nov 27 01:06:08 2026 -0500",
-          "timestamp": 1795759568,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/129368e"
-        },
-        {
-          "sha": "84d8e05",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Nov 26 17:35:12 2026 -0500",
-          "timestamp": 1795732512,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/84d8e05"
-        },
-        {
-          "sha": "6fc4bc8",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Wed Nov 25 03:04:45 2026 -0500",
-          "timestamp": 1795593885,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/6fc4bc8"
-        },
-        {
-          "sha": "5d9af40",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Wed Nov 25 01:02:30 2026 -0500",
-          "timestamp": 1795586550,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/5d9af40"
-        },
-        {
-          "sha": "637da0b",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Tue Nov 24 01:05:30 2026 -0500",
-          "timestamp": 1795500330,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/637da0b"
-        },
-        {
-          "sha": "84e8fdc",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Mon Nov 23 16:39:14 2026 -0500",
-          "timestamp": 1795469954,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/84e8fdc"
-        },
-        {
-          "sha": "299c442",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sun Nov 22 12:20:31 2026 -0500",
-          "timestamp": 1795368031,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/299c442"
-        },
-        {
-          "sha": "5233c2f",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sat Nov 21 22:26:32 2026 -0500",
-          "timestamp": 1795317992,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/5233c2f"
-        },
-        {
-          "sha": "2c75a6f",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Fri Nov 20 00:12:09 2026 -0500",
-          "timestamp": 1795151529,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/2c75a6f"
-        },
-        {
-          "sha": "7f5b9e8",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Nov 19 14:52:37 2026 -0500",
-          "timestamp": 1795117957,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/7f5b9e8"
-        },
-        {
-          "sha": "bef9cd9",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Tue Nov 17 21:09:26 2026 -0500",
-          "timestamp": 1794967766,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/bef9cd9"
-        },
-        {
-          "sha": "33373bb",
-          "message": "initial Android 17 QPR2 build",
-          "author": "Daniel Micay",
-          "date": "Thu Nov 12 02:17:12 2026 -0500",
-          "timestamp": 1794467832,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/33373bb"
-        },
-        {
-          "sha": "7b7a151",
-          "message": "remove unused modules.load",
-          "author": "Daniel Micay",
-          "date": "Thu Nov 12 01:29:39 2026 -0500",
-          "timestamp": 1794464979,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/7b7a151"
-        },
-        {
-          "sha": "afa1b2e",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Nov 12 01:19:10 2026 -0500",
-          "timestamp": 1794464350,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/afa1b2e"
-        },
-        {
-          "sha": "c55d238",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Wed Nov 4 20:31:47 2026 -0500",
-          "timestamp": 1793842307,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/c55d238"
-        },
-        {
-          "sha": "1f2c555",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Mon Nov 2 13:13:36 2026 -0500",
-          "timestamp": 1793643216,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/1f2c555"
-        },
-        {
-          "sha": "c0553da",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Sun Nov 1 14:31:50 2026 -0500",
-          "timestamp": 1793561510,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/c0553da"
-        },
-        {
-          "sha": "f0e536d",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Fri Oct 30 18:16:49 2026 -0400",
-          "timestamp": 1793398609,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/f0e536d"
-        },
-        {
-          "sha": "35695d5",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 27 12:21:37 2026 -0400",
-          "timestamp": 1793118097,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/35695d5"
-        },
-        {
-          "sha": "374a774",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Mon Oct 26 23:25:43 2026 -0400",
-          "timestamp": 1793071543,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/374a774"
-        },
-        {
-          "sha": "a5395e1",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Wed Oct 21 07:02:30 2026 -0400",
-          "timestamp": 1792580550,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/a5395e1"
-        },
-        {
-          "sha": "b989a24",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Oct 15 16:58:55 2026 -0400",
-          "timestamp": 1792097935,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/b989a24"
-        },
-        {
-          "sha": "cf3b3fc",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Oct 15 12:17:43 2026 -0400",
-          "timestamp": 1792081063,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/cf3b3fc"
-        },
-        {
-          "sha": "8526640",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 6 00:02:40 2026 -0400",
-          "timestamp": 1791259360,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/8526640"
-        },
-        {
-          "sha": "22e7469",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Fri Oct 2 00:56:29 2026 -0400",
-          "timestamp": 1790916989,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/22e7469"
-        },
-        {
-          "sha": "1cb910c",
-          "message": "rebuild with latest changes",
-          "author": "Daniel Micay",
-          "date": "Thu Oct 1 03:41:38 2026 -0400",
-          "timestamp": 1790840498,
-          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/1cb910c"
-        }
-      ]
-    },
-    {
       "name": "device_google_pantah-kernels_6.1",
       "path": "device/google/pantah-kernels/6.1",
       "repo_url": "https://github.com/GrapheneOS/device_google_pantah-kernels_6.1",
@@ -4862,243 +4164,243 @@
       ]
     },
     {
-      "name": "device_google_tangorpro-kernels_6.1",
-      "path": "device/google/tangorpro-kernels/6.1",
-      "repo_url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1",
+      "name": "device_google_shusky-kernels_6.1",
+      "path": "device/google/shusky-kernels/6.1",
+      "repo_url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1",
       "remote": "grapheneos",
       "commit_count": 29,
       "commits": [
         {
-          "sha": "52a4417",
+          "sha": "752257c",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Sun Nov 29 22:05:48 2026 -0500",
-          "timestamp": 1796007948,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/52a4417"
+          "date": "Sun Nov 29 22:06:05 2026 -0500",
+          "timestamp": 1796007965,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/752257c"
         },
         {
-          "sha": "4d420e4",
+          "sha": "b671c7d",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Sun Nov 29 03:02:02 2026 -0500",
-          "timestamp": 1795939322,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/4d420e4"
+          "date": "Sun Nov 29 03:02:06 2026 -0500",
+          "timestamp": 1795939326,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/b671c7d"
         },
         {
-          "sha": "085c59b",
+          "sha": "4a06560",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Sat Nov 28 14:02:22 2026 -0500",
-          "timestamp": 1795892542,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/085c59b"
+          "date": "Sat Nov 28 14:02:29 2026 -0500",
+          "timestamp": 1795892549,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/4a06560"
         },
         {
-          "sha": "4d6d1dc",
+          "sha": "129368e",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Fri Nov 27 00:58:35 2026 -0500",
-          "timestamp": 1795759115,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/4d6d1dc"
+          "date": "Fri Nov 27 01:06:08 2026 -0500",
+          "timestamp": 1795759568,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/129368e"
         },
         {
-          "sha": "0ae7831",
+          "sha": "84d8e05",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Thu Nov 26 17:16:03 2026 -0500",
-          "timestamp": 1795731363,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/0ae7831"
+          "date": "Thu Nov 26 17:35:12 2026 -0500",
+          "timestamp": 1795732512,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/84d8e05"
         },
         {
-          "sha": "1daf800",
+          "sha": "6fc4bc8",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Wed Nov 25 03:19:54 2026 -0500",
-          "timestamp": 1795594794,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/1daf800"
+          "date": "Wed Nov 25 03:04:45 2026 -0500",
+          "timestamp": 1795593885,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/6fc4bc8"
         },
         {
-          "sha": "465fc40",
+          "sha": "5d9af40",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Wed Nov 25 01:02:37 2026 -0500",
-          "timestamp": 1795586557,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/465fc40"
+          "date": "Wed Nov 25 01:02:30 2026 -0500",
+          "timestamp": 1795586550,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/5d9af40"
         },
         {
-          "sha": "b8bd6fa",
+          "sha": "637da0b",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Tue Nov 24 01:05:10 2026 -0500",
-          "timestamp": 1795500310,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/b8bd6fa"
+          "date": "Tue Nov 24 01:05:30 2026 -0500",
+          "timestamp": 1795500330,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/637da0b"
         },
         {
-          "sha": "5a61545",
+          "sha": "84e8fdc",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Mon Nov 23 16:39:05 2026 -0500",
-          "timestamp": 1795469945,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/5a61545"
+          "date": "Mon Nov 23 16:39:14 2026 -0500",
+          "timestamp": 1795469954,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/84e8fdc"
         },
         {
-          "sha": "83815fa",
+          "sha": "299c442",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Sun Nov 22 11:53:19 2026 -0500",
-          "timestamp": 1795366399,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/83815fa"
+          "date": "Sun Nov 22 12:20:31 2026 -0500",
+          "timestamp": 1795368031,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/299c442"
         },
         {
-          "sha": "82740d8",
+          "sha": "5233c2f",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Sat Nov 21 22:26:24 2026 -0500",
-          "timestamp": 1795317984,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/82740d8"
+          "date": "Sat Nov 21 22:26:32 2026 -0500",
+          "timestamp": 1795317992,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/5233c2f"
         },
         {
-          "sha": "fb19d78",
+          "sha": "2c75a6f",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Fri Nov 20 00:12:03 2026 -0500",
-          "timestamp": 1795151523,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/fb19d78"
+          "date": "Fri Nov 20 00:12:09 2026 -0500",
+          "timestamp": 1795151529,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/2c75a6f"
         },
         {
-          "sha": "43dfefe",
+          "sha": "7f5b9e8",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Thu Nov 19 14:52:31 2026 -0500",
-          "timestamp": 1795117951,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/43dfefe"
+          "date": "Thu Nov 19 14:52:37 2026 -0500",
+          "timestamp": 1795117957,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/7f5b9e8"
         },
         {
-          "sha": "d662433",
+          "sha": "bef9cd9",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Tue Nov 17 21:07:22 2026 -0500",
-          "timestamp": 1794967642,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/d662433"
+          "date": "Tue Nov 17 21:09:26 2026 -0500",
+          "timestamp": 1794967766,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/bef9cd9"
         },
         {
-          "sha": "1949731",
+          "sha": "33373bb",
           "message": "initial Android 17 QPR2 build",
           "author": "Daniel Micay",
-          "date": "Thu Nov 12 02:17:03 2026 -0500",
-          "timestamp": 1794467823,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/1949731"
+          "date": "Thu Nov 12 02:17:12 2026 -0500",
+          "timestamp": 1794467832,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/33373bb"
         },
         {
-          "sha": "c797845",
+          "sha": "7b7a151",
           "message": "remove unused modules.load",
           "author": "Daniel Micay",
-          "date": "Thu Nov 12 01:29:11 2026 -0500",
-          "timestamp": 1794464951,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/c797845"
+          "date": "Thu Nov 12 01:29:39 2026 -0500",
+          "timestamp": 1794464979,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/7b7a151"
         },
         {
-          "sha": "c365473",
+          "sha": "afa1b2e",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Thu Nov 12 01:18:54 2026 -0500",
-          "timestamp": 1794464334,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/c365473"
+          "date": "Thu Nov 12 01:19:10 2026 -0500",
+          "timestamp": 1794464350,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/afa1b2e"
         },
         {
-          "sha": "a8328a8",
+          "sha": "c55d238",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Wed Nov 4 21:10:42 2026 -0500",
-          "timestamp": 1793844642,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/a8328a8"
+          "date": "Wed Nov 4 20:31:47 2026 -0500",
+          "timestamp": 1793842307,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/c55d238"
         },
         {
-          "sha": "f972a7d",
+          "sha": "1f2c555",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Mon Nov 2 13:13:31 2026 -0500",
-          "timestamp": 1793643211,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/f972a7d"
+          "date": "Mon Nov 2 13:13:36 2026 -0500",
+          "timestamp": 1793643216,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/1f2c555"
         },
         {
-          "sha": "713b9fc",
+          "sha": "c0553da",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Sun Nov 1 14:17:47 2026 -0500",
-          "timestamp": 1793560667,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/713b9fc"
+          "date": "Sun Nov 1 14:31:50 2026 -0500",
+          "timestamp": 1793561510,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/c0553da"
         },
         {
-          "sha": "e373b85",
+          "sha": "f0e536d",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Fri Oct 30 18:00:58 2026 -0400",
-          "timestamp": 1793397658,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/e373b85"
+          "date": "Fri Oct 30 18:16:49 2026 -0400",
+          "timestamp": 1793398609,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/f0e536d"
         },
         {
-          "sha": "c1c4a6a",
+          "sha": "35695d5",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Tue Oct 27 12:20:51 2026 -0400",
-          "timestamp": 1793118051,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/c1c4a6a"
+          "date": "Tue Oct 27 12:21:37 2026 -0400",
+          "timestamp": 1793118097,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/35695d5"
         },
         {
-          "sha": "faddbf7",
+          "sha": "374a774",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Mon Oct 26 22:42:36 2026 -0400",
-          "timestamp": 1793068956,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/faddbf7"
+          "date": "Mon Oct 26 23:25:43 2026 -0400",
+          "timestamp": 1793071543,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/374a774"
         },
         {
-          "sha": "49bf2d5",
+          "sha": "a5395e1",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Wed Oct 21 06:38:02 2026 -0400",
-          "timestamp": 1792579082,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/49bf2d5"
+          "date": "Wed Oct 21 07:02:30 2026 -0400",
+          "timestamp": 1792580550,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/a5395e1"
         },
         {
-          "sha": "db5d4ab",
+          "sha": "b989a24",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Thu Oct 15 16:58:45 2026 -0400",
-          "timestamp": 1792097925,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/db5d4ab"
+          "date": "Thu Oct 15 16:58:55 2026 -0400",
+          "timestamp": 1792097935,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/b989a24"
         },
         {
-          "sha": "75c9267",
+          "sha": "cf3b3fc",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Thu Oct 15 12:17:36 2026 -0400",
-          "timestamp": 1792081056,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/75c9267"
+          "date": "Thu Oct 15 12:17:43 2026 -0400",
+          "timestamp": 1792081063,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/cf3b3fc"
         },
         {
-          "sha": "cde5de1",
+          "sha": "8526640",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Tue Oct 6 00:02:35 2026 -0400",
-          "timestamp": 1791259355,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/cde5de1"
+          "date": "Tue Oct 6 00:02:40 2026 -0400",
+          "timestamp": 1791259360,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/8526640"
         },
         {
-          "sha": "723c5b9",
+          "sha": "22e7469",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Fri Oct 2 00:26:17 2026 -0400",
-          "timestamp": 1790915177,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/723c5b9"
+          "date": "Fri Oct 2 00:56:29 2026 -0400",
+          "timestamp": 1790916989,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/22e7469"
         },
         {
-          "sha": "364b9f0",
+          "sha": "1cb910c",
           "message": "rebuild with latest changes",
           "author": "Daniel Micay",
-          "date": "Thu Oct 1 03:41:23 2026 -0400",
-          "timestamp": 1790840483,
-          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/364b9f0"
+          "date": "Thu Oct 1 03:41:38 2026 -0400",
+          "timestamp": 1790840498,
+          "url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1/commit/1cb910c"
         }
       ]
     },
@@ -5340,6 +4642,247 @@
           "date": "Thu Oct 1 03:54:40 2026 -0400",
           "timestamp": 1790841280,
           "url": "https://github.com/GrapheneOS/device_google_tegu-kernels_6.1/commit/bf52cd4"
+        }
+      ]
+    },
+    {
+      "name": "device_google_tangorpro-kernels_6.1",
+      "path": "device/google/tangorpro-kernels/6.1",
+      "repo_url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1",
+      "remote": "grapheneos",
+      "commit_count": 29,
+      "commits": [
+        {
+          "sha": "52a4417",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sun Nov 29 22:05:48 2026 -0500",
+          "timestamp": 1796007948,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/52a4417"
+        },
+        {
+          "sha": "4d420e4",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sun Nov 29 03:02:02 2026 -0500",
+          "timestamp": 1795939322,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/4d420e4"
+        },
+        {
+          "sha": "085c59b",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sat Nov 28 14:02:22 2026 -0500",
+          "timestamp": 1795892542,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/085c59b"
+        },
+        {
+          "sha": "4d6d1dc",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Fri Nov 27 00:58:35 2026 -0500",
+          "timestamp": 1795759115,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/4d6d1dc"
+        },
+        {
+          "sha": "0ae7831",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Nov 26 17:16:03 2026 -0500",
+          "timestamp": 1795731363,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/0ae7831"
+        },
+        {
+          "sha": "1daf800",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Wed Nov 25 03:19:54 2026 -0500",
+          "timestamp": 1795594794,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/1daf800"
+        },
+        {
+          "sha": "465fc40",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Wed Nov 25 01:02:37 2026 -0500",
+          "timestamp": 1795586557,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/465fc40"
+        },
+        {
+          "sha": "b8bd6fa",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Tue Nov 24 01:05:10 2026 -0500",
+          "timestamp": 1795500310,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/b8bd6fa"
+        },
+        {
+          "sha": "5a61545",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Mon Nov 23 16:39:05 2026 -0500",
+          "timestamp": 1795469945,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/5a61545"
+        },
+        {
+          "sha": "83815fa",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sun Nov 22 11:53:19 2026 -0500",
+          "timestamp": 1795366399,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/83815fa"
+        },
+        {
+          "sha": "82740d8",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sat Nov 21 22:26:24 2026 -0500",
+          "timestamp": 1795317984,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/82740d8"
+        },
+        {
+          "sha": "fb19d78",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Fri Nov 20 00:12:03 2026 -0500",
+          "timestamp": 1795151523,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/fb19d78"
+        },
+        {
+          "sha": "43dfefe",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Nov 19 14:52:31 2026 -0500",
+          "timestamp": 1795117951,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/43dfefe"
+        },
+        {
+          "sha": "d662433",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Tue Nov 17 21:07:22 2026 -0500",
+          "timestamp": 1794967642,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/d662433"
+        },
+        {
+          "sha": "1949731",
+          "message": "initial Android 17 QPR2 build",
+          "author": "Daniel Micay",
+          "date": "Thu Nov 12 02:17:03 2026 -0500",
+          "timestamp": 1794467823,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/1949731"
+        },
+        {
+          "sha": "c797845",
+          "message": "remove unused modules.load",
+          "author": "Daniel Micay",
+          "date": "Thu Nov 12 01:29:11 2026 -0500",
+          "timestamp": 1794464951,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/c797845"
+        },
+        {
+          "sha": "c365473",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Nov 12 01:18:54 2026 -0500",
+          "timestamp": 1794464334,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/c365473"
+        },
+        {
+          "sha": "a8328a8",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Wed Nov 4 21:10:42 2026 -0500",
+          "timestamp": 1793844642,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/a8328a8"
+        },
+        {
+          "sha": "f972a7d",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Mon Nov 2 13:13:31 2026 -0500",
+          "timestamp": 1793643211,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/f972a7d"
+        },
+        {
+          "sha": "713b9fc",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Sun Nov 1 14:17:47 2026 -0500",
+          "timestamp": 1793560667,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/713b9fc"
+        },
+        {
+          "sha": "e373b85",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Fri Oct 30 18:00:58 2026 -0400",
+          "timestamp": 1793397658,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/e373b85"
+        },
+        {
+          "sha": "c1c4a6a",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 27 12:20:51 2026 -0400",
+          "timestamp": 1793118051,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/c1c4a6a"
+        },
+        {
+          "sha": "faddbf7",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Mon Oct 26 22:42:36 2026 -0400",
+          "timestamp": 1793068956,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/faddbf7"
+        },
+        {
+          "sha": "49bf2d5",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Wed Oct 21 06:38:02 2026 -0400",
+          "timestamp": 1792579082,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/49bf2d5"
+        },
+        {
+          "sha": "db5d4ab",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Oct 15 16:58:45 2026 -0400",
+          "timestamp": 1792097925,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/db5d4ab"
+        },
+        {
+          "sha": "75c9267",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Oct 15 12:17:36 2026 -0400",
+          "timestamp": 1792081056,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/75c9267"
+        },
+        {
+          "sha": "cde5de1",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 6 00:02:35 2026 -0400",
+          "timestamp": 1791259355,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/cde5de1"
+        },
+        {
+          "sha": "723c5b9",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Fri Oct 2 00:26:17 2026 -0400",
+          "timestamp": 1790915177,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/723c5b9"
+        },
+        {
+          "sha": "364b9f0",
+          "message": "rebuild with latest changes",
+          "author": "Daniel Micay",
+          "date": "Thu Oct 1 03:41:23 2026 -0400",
+          "timestamp": 1790840483,
+          "url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1/commit/364b9f0"
         }
       ]
     },
@@ -8407,23 +7950,6 @@
       ]
     },
     {
-      "name": "platform_external_avb",
-      "path": "external/avb",
-      "repo_url": "https://github.com/GrapheneOS/platform_external_avb",
-      "remote": "grapheneos",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "f957210",
-          "message": "Fix silent failure in RSA verification on memory allocation error",
-          "author": "Duy Truong",
-          "date": "Mon Nov 2 15:54:49 2026 -0500",
-          "timestamp": 1793652889,
-          "url": "https://github.com/GrapheneOS/platform_external_avb/commit/f957210"
-        }
-      ]
-    },
-    {
       "name": "platform_external_aac",
       "path": "external/aac",
       "repo_url": "https://github.com/GrapheneOS/platform_external_aac",
@@ -8437,6 +7963,23 @@
           "date": "Mon Nov 2 15:54:48 2026 -0500",
           "timestamp": 1793652888,
           "url": "https://github.com/GrapheneOS/platform_external_aac/commit/0e6429d"
+        }
+      ]
+    },
+    {
+      "name": "platform_external_avb",
+      "path": "external/avb",
+      "repo_url": "https://github.com/GrapheneOS/platform_external_avb",
+      "remote": "grapheneos",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "f957210",
+          "message": "Fix silent failure in RSA verification on memory allocation error",
+          "author": "Duy Truong",
+          "date": "Mon Nov 2 15:54:49 2026 -0500",
+          "timestamp": 1793652889,
+          "url": "https://github.com/GrapheneOS/platform_external_avb/commit/f957210"
         }
       ]
     },
@@ -8475,23 +8018,6 @@
       ]
     },
     {
-      "name": "platform_external_mesa3d",
-      "path": "external/mesa3d",
-      "repo_url": "https://github.com/GrapheneOS/platform_external_mesa3d",
-      "remote": "grapheneos",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "1952fe4",
-          "message": "gfxstream: release the resource lock before waiting for the host",
-          "author": "Daniel Micay",
-          "date": "Tue Oct 20 13:45:32 2026 -0400",
-          "timestamp": 1792518332,
-          "url": "https://github.com/GrapheneOS/platform_external_mesa3d/commit/1952fe4"
-        }
-      ]
-    },
-    {
       "name": "platform_external_tremolo",
       "path": "external/tremolo",
       "repo_url": "https://github.com/GrapheneOS/platform_external_tremolo",
@@ -8526,6 +8052,23 @@
       ]
     },
     {
+      "name": "platform_external_mesa3d",
+      "path": "external/mesa3d",
+      "repo_url": "https://github.com/GrapheneOS/platform_external_mesa3d",
+      "remote": "grapheneos",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "1952fe4",
+          "message": "gfxstream: release the resource lock before waiting for the host",
+          "author": "Daniel Micay",
+          "date": "Tue Oct 20 13:45:32 2026 -0400",
+          "timestamp": 1792518332,
+          "url": "https://github.com/GrapheneOS/platform_external_mesa3d/commit/1952fe4"
+        }
+      ]
+    },
+    {
       "name": "platform_hardware_st_nfc",
       "path": "hardware/st/nfc",
       "repo_url": "https://github.com/GrapheneOS/platform_hardware_st_nfc",
@@ -8543,23 +8086,6 @@
       ]
     },
     {
-      "name": "platform_packages_apps_Car_Settings",
-      "path": "packages/apps/Car/Settings",
-      "repo_url": "https://github.com/GrapheneOS/platform_packages_apps_Car_Settings",
-      "remote": "grapheneos",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "13f753be",
-          "message": "Replace DeviceAdminInfo.loadDescription() with loadDescriptionSafe()",
-          "author": "Gabriel Roman",
-          "date": "Mon Nov 2 15:55:06 2026 -0500",
-          "timestamp": 1793652906,
-          "url": "https://github.com/GrapheneOS/platform_packages_apps_Car_Settings/commit/13f753be"
-        }
-      ]
-    },
-    {
       "name": "platform_libcore",
       "path": "libcore",
       "repo_url": "https://github.com/GrapheneOS/platform_libcore",
@@ -8573,6 +8099,23 @@
           "date": "Sat Oct 10 18:49:39 2026 -0400",
           "timestamp": 1791672579,
           "url": "https://github.com/GrapheneOS/platform_libcore/commit/2804897"
+        }
+      ]
+    },
+    {
+      "name": "platform_packages_apps_Car_Settings",
+      "path": "packages/apps/Car/Settings",
+      "repo_url": "https://github.com/GrapheneOS/platform_packages_apps_Car_Settings",
+      "remote": "grapheneos",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "13f753be",
+          "message": "Replace DeviceAdminInfo.loadDescription() with loadDescriptionSafe()",
+          "author": "Gabriel Roman",
+          "date": "Mon Nov 2 15:55:06 2026 -0500",
+          "timestamp": 1793652906,
+          "url": "https://github.com/GrapheneOS/platform_packages_apps_Car_Settings/commit/13f753be"
         }
       ]
     },
@@ -8696,23 +8239,6 @@
       ]
     },
     {
-      "name": "platform_packages_modules_Permission",
-      "path": "packages/modules/Permission",
-      "repo_url": "https://github.com/GrapheneOS/platform_packages_modules_Permission",
-      "remote": "grapheneos",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "1539b4b9",
-          "message": "add GrapheneOS hibernation exemptions",
-          "author": "Daniel Micay",
-          "date": "Mon Oct 19 15:16:17 2026 -0400",
-          "timestamp": 1792437377,
-          "url": "https://github.com/GrapheneOS/platform_packages_modules_Permission/commit/1539b4b9"
-        }
-      ]
-    },
-    {
       "name": "platform_packages_modules_Telephony",
       "path": "packages/modules/Telephony",
       "repo_url": "https://github.com/GrapheneOS/platform_packages_modules_Telephony",
@@ -8730,19 +8256,19 @@
       ]
     },
     {
-      "name": "platform_packages_services_BuiltInPrintService",
-      "path": "packages/services/BuiltInPrintService",
-      "repo_url": "https://github.com/GrapheneOS/platform_packages_services_BuiltInPrintService",
+      "name": "platform_packages_modules_Permission",
+      "path": "packages/modules/Permission",
+      "repo_url": "https://github.com/GrapheneOS/platform_packages_modules_Permission",
       "remote": "grapheneos",
       "commit_count": 1,
       "commits": [
         {
-          "sha": "6d2df37",
-          "message": "Add checks for results from pdf_renderer",
-          "author": "Nathan Muggli",
-          "date": "Mon Nov 2 15:55:28 2026 -0500",
-          "timestamp": 1793652928,
-          "url": "https://github.com/GrapheneOS/platform_packages_services_BuiltInPrintService/commit/6d2df37"
+          "sha": "1539b4b9",
+          "message": "add GrapheneOS hibernation exemptions",
+          "author": "Daniel Micay",
+          "date": "Mon Oct 19 15:16:17 2026 -0400",
+          "timestamp": 1792437377,
+          "url": "https://github.com/GrapheneOS/platform_packages_modules_Permission/commit/1539b4b9"
         }
       ]
     },
@@ -8760,6 +8286,23 @@
           "date": "Mon Nov 2 15:55:29 2026 -0500",
           "timestamp": 1793652929,
           "url": "https://github.com/GrapheneOS/platform_packages_services_Iwlan/commit/9359d1f"
+        }
+      ]
+    },
+    {
+      "name": "platform_packages_services_BuiltInPrintService",
+      "path": "packages/services/BuiltInPrintService",
+      "repo_url": "https://github.com/GrapheneOS/platform_packages_services_BuiltInPrintService",
+      "remote": "grapheneos",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "6d2df37",
+          "message": "Add checks for results from pdf_renderer",
+          "author": "Nathan Muggli",
+          "date": "Mon Nov 2 15:55:28 2026 -0500",
+          "timestamp": 1793652928,
+          "url": "https://github.com/GrapheneOS/platform_packages_services_BuiltInPrintService/commit/6d2df37"
         }
       ]
     },
@@ -8798,23 +8341,6 @@
       ]
     },
     {
-      "name": "trusty_lib",
-      "path": "trusty/user/base",
-      "repo_url": "https://github.com/GrapheneOS/trusty_lib",
-      "remote": "grapheneos",
-      "commit_count": 1,
-      "commits": [
-        {
-          "sha": "4fd60c0",
-          "message": "tipc: Add function to remove service",
-          "author": "Weston Carvalho",
-          "date": "Mon Nov 2 15:56:19 2026 -0500",
-          "timestamp": 1793652979,
-          "url": "https://github.com/GrapheneOS/trusty_lib/commit/4fd60c0"
-        }
-      ]
-    },
-    {
       "name": "vendor_state",
       "path": "vendor/state",
       "repo_url": "https://github.com/GrapheneOS/vendor_state",
@@ -8828,6 +8354,23 @@
           "date": "Mon Nov 16 15:51:15 2026 -0500",
           "timestamp": 1794862275,
           "url": "https://github.com/GrapheneOS/vendor_state/commit/2d62af4"
+        }
+      ]
+    },
+    {
+      "name": "trusty_lib",
+      "path": "trusty/user/base",
+      "repo_url": "https://github.com/GrapheneOS/trusty_lib",
+      "remote": "grapheneos",
+      "commit_count": 1,
+      "commits": [
+        {
+          "sha": "4fd60c0",
+          "message": "tipc: Add function to remove service",
+          "author": "Weston Carvalho",
+          "date": "Mon Nov 2 15:56:19 2026 -0500",
+          "timestamp": 1793652979,
+          "url": "https://github.com/GrapheneOS/trusty_lib/commit/4fd60c0"
         }
       ]
     }
